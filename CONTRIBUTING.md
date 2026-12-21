@@ -1,42 +1,36 @@
-# Come aggiungere o correggere un template
+# Come aggiungere o modificare un meme
 
-1. Crea `templates/<slug>.yml`, dove `<slug>` è il nome in minuscolo con i trattini (`drake`, `distracted-boyfriend`).
-2. Compila i campi qui sotto. Scrivi descrizione, uso e ruoli in italiano.
-3. Apri una pull request con un template per PR, così è facile da controllare.
+## Con il modulo
 
-## Formato
+1. Scarica `index.html` e aprilo nel browser.
+2. Incolla un [token GitHub](https://github.com/settings/personal-access-tokens/new) limitato a questa repo, con permessi **Contents** e **Pull requests** in lettura e scrittura. Resta salvato solo nel tuo browser.
+3. Scegli "Aggiungi un meme nuovo" oppure un meme da modificare, compila i campi e disegna i box sull'immagine.
+4. Premi il pulsante: si apre una pull request, da controllare e unire.
 
-```yaml
-name: Drake Hotline Bling            # nome più conosciuto, in inglese se è quello originale
-aliases:                             # altri nomi con cui la gente lo cerca, anche in italiano
-  - drakeposting
-  - drake no drake sì
-description: >                       # cosa si vede nell'immagine
-  Drake in due riquadri: sopra fa il gesto di rifiuto, sotto approva sorridendo.
-usage: >                             # quando si usa, con parole semplici
-  Per dire che preferisci una cosa rispetto a un'altra.
-image:
-  url: https://i.imgflip.com/30b1gx.jpg   # URL pubblico dell'immagine originale
-  width: 1200                              # dimensioni in pixel
-  height: 1200
-imgflip_id: "181913649"              # facoltativo, ID del template su Imgflip
-boxes:                               # un elemento per box di testo, dall'alto in basso
-  - role: la cosa rifiutata          # cosa ci va scritto, in parole semplici
-    x: 0.5                           # angolo in alto a sinistra e dimensioni,
-    y: 0.0                           # in frazioni dell'immagine (da 0 a 1)
-    w: 0.5
-    h: 0.5
-  - role: la cosa preferita
-    x: 0.5
-    y: 0.5
-    w: 0.5
-    h: 0.5
-source: https://knowyourmeme.com/memes/drakeposting   # facoltativo, pagina che spiega il meme
+Il modulo richiede il permesso di scrittura sulla repo. Se non ce l'hai, fai un fork, modifica i file a mano e apri una pull request.
+
+## A mano
+
+Ogni meme ha due file con lo stesso nome, in minuscolo con i trattini: `templates/<nome>.json` e `images/<nome>.<estensione>`.
+
+```json
+{
+  "name": "Drake Hotline Bling",
+  "aliases": ["drakeposting", "drake no drake sì"],
+  "description": "Cosa si vede nell'immagine.",
+  "usage": "Quando si usa, con parole semplici.",
+  "image": { "file": "images/drake.png", "width": 446, "height": 698 },
+  "boxes": [
+    { "role": "la cosa rifiutata", "x": 0, "y": 0, "w": 1, "h": 0.2 },
+    { "role": "la cosa preferita", "x": 0, "y": 0.8, "w": 1, "h": 0.2 }
+  ]
+}
 ```
 
-`name`, `description`, `usage`, `image` e `boxes` sono obbligatori, il resto è facoltativo.
+- `boxes` va in ordine di lettura. `x`, `y` sono l'angolo in alto a sinistra, `w`, `h` le dimensioni, tutti in frazioni dell'immagine (da 0 a 1).
+- `role` dice cosa ci va scritto.
+- `aliases` è facoltativo, gli altri campi sono obbligatori.
 
 ## Cosa non mettere
 
-- Immagini: solo l'URL dell'originale.
-- Testo copiato da altri siti. Descrizione e uso vanno scritti con parole tue.
+Testo copiato da altri siti: descrizione e uso vanno scritti con parole tue.

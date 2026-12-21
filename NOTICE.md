@@ -1,8 +1,12 @@
-# Attribuzioni
+# Attribuzioni e diritti
 
-I metadati di questa repo sono rilasciati con licenza CC BY 4.0 (vedi `LICENSE`), tranne i campi che vengono dai progetti qui sotto, che mantengono la licenza d'origine.
+## Metadati
 
-- **[memefact-templates](https://huggingface.co/datasets/sergiogpinto/memefact-templates)** di Sergio Pinto, Apache-2.0: nomi e ID Imgflip dei template.
-- **[memegen](https://github.com/jacebrowning/memegen)** di Jace Browning, MIT: posizioni dei box di testo e parole chiave.
+I metadati di questa repo sono rilasciati con licenza CC BY 4.0 (vedi `LICENSE`). Alcuni possono derivare dai progetti qui sotto, che mantengono la licenza d'origine.
 
-Le immagini dei template appartengono ai rispettivi autori e non sono incluse.
+- **[memefact-templates](https://huggingface.co/datasets/sergiogpinto/memefact-templates)** di Sergio Pinto, Apache-2.0.
+- **[memegen](https://github.com/jacebrowning/memegen)** di Jace Browning, MIT: posizioni dei box, parole chiave e alcune immagini (tra cui `images/drake.png`).
+
+## Immagini
+
+I file in `images/` **non** sono coperti dalla licenza CC BY 4.0. I diritti appartengono ai rispettivi autori; sono qui solo per identificare il template e comporre meme. Se sei titolare di un'immagine e vuoi che venga rimossa, apri una issue.
