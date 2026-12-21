@@ -5,7 +5,7 @@
 I metadati di questa repo sono rilasciati con licenza CC BY 4.0 (vedi `LICENSE`). Alcuni possono derivare dai progetti qui sotto, che mantengono la licenza d'origine.
 
 - **[memefact-templates](https://huggingface.co/datasets/sergiogpinto/memefact-templates)** di Sergio Pinto, Apache-2.0.
-- **[memegen](https://github.com/jacebrowning/memegen)** di Jace Browning, MIT: posizioni dei box, parole chiave e alcune immagini (tra cui `images/drake.png`).
+- **[memegen](https://github.com/jacebrowning/memegen)** di Jace Browning, MIT: posizioni dei box, parole chiave e alcune immagini (tra cui `images/drake-yes-no.png`).
 
 ## Immagini
 

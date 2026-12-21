@@ -2,13 +2,13 @@
 
 Catalogo aperto di template di meme, con i metadati che servono per cercarli e riempirli: nome, altri nomi, descrizione, quando si usa, e posizione e ruolo di ogni box di testo.
 
-Pensato per bot e app che cercano o creano meme partendo da una frase in italiano.
+I testi sono in inglese. Pensato per bot e app che cercano o creano meme partendo da una frase.
 
 ## Struttura
 
 ```
-templates/drake.json   # i dati di un meme
-images/drake.png       # la sua immagine
+templates/drake-yes-no.json   # i dati di un meme
+images/drake-yes-no.png       # la sua immagine
 index.html             # il modulo per aggiungere e modificare
 ```
 

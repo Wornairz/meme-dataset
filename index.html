@@ -41,10 +41,10 @@
 <label for="aliases">Altri nomi <small>(uno per riga, facoltativi)</small></label>
 <textarea id="aliases" rows="3"></textarea>
 
-<label for="description">Cosa si vede</label>
+<label for="description">Cosa si vede <small>(in inglese)</small></label>
 <textarea id="description" rows="3"></textarea>
 
-<label for="usage">Quando si usa</label>
+<label for="usage">Quando si usa <small>(in inglese)</small></label>
 <textarea id="usage" rows="3"></textarea>
 
 <label for="file">Immagine</label>
@@ -176,7 +176,7 @@ function drawRows() {
     num.textContent = i + 1;
     const role = document.createElement('input');
     role.value = b.role;
-    role.placeholder = 'Cosa ci va scritto (es. la cosa rifiutata)';
+    role.placeholder = 'What goes here (e.g. the rejected option)';
     role.oninput = () => { b.role = role.value; };
     const del = document.createElement('button');
     del.type = 'button';

@@ -15,20 +15,21 @@ Ogni meme ha due file con lo stesso nome, in minuscolo con i trattini: `template
 
 ```json
 {
-  "name": "Drake Hotline Bling",
-  "aliases": ["drakeposting", "drake no drake sì"],
-  "description": "Cosa si vede nell'immagine.",
-  "usage": "Quando si usa, con parole semplici.",
-  "image": { "file": "images/drake.png", "width": 446, "height": 698 },
+  "name": "Drake Yes No",
+  "aliases": ["drake", "drakeposting"],
+  "description": "What the picture shows.",
+  "usage": "When to use it, in plain words.",
+  "image": { "file": "images/drake-yes-no.png", "width": 446, "height": 698 },
   "boxes": [
-    { "role": "la cosa rifiutata", "x": 0, "y": 0, "w": 1, "h": 0.2 },
-    { "role": "la cosa preferita", "x": 0, "y": 0.8, "w": 1, "h": 0.2 }
+    { "role": "the rejected option", "x": 0, "y": 0, "w": 1, "h": 0.2 },
+    { "role": "the preferred option", "x": 0, "y": 0.8, "w": 1, "h": 0.2 }
   ]
 }
 ```
 
 - `boxes` va in ordine di lettura. `x`, `y` sono l'angolo in alto a sinistra, `w`, `h` le dimensioni, tutti in frazioni dell'immagine (da 0 a 1).
 - `role` dice cosa ci va scritto.
+- Nome, altri nomi, descrizione, uso e ruoli vanno scritti **in inglese**, così il dataset è utilizzabile da chiunque.
 - `aliases` è facoltativo, gli altri campi sono obbligatori.
 
 ## Cosa non mettere
