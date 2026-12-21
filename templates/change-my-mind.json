@@ -1,0 +1,23 @@
+{
+  "name": "Change My Mind",
+  "aliases": [
+    "steven crowder",
+    "change my mind campus"
+  ],
+  "description": "A man in a blue sweatshirt sits at a small table outdoors, holding a mug and smiling. A banner on the front of the table reads 'Change my mind' with empty space above it for a statement.",
+  "usage": "To present a bold or controversial opinion and challenge anyone to argue against it: the opinion goes on the sign.",
+  "image": {
+    "file": "images/change-my-mind.jpg",
+    "width": 482,
+    "height": 361
+  },
+  "boxes": [
+    {
+      "role": "the opinion written on the sign",
+      "x": 0.45,
+      "y": 0.6,
+      "w": 0.42,
+      "h": 0.2
+    }
+  ]
+}

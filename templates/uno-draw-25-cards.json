@@ -1,0 +1,31 @@
+{
+  "name": "UNO Draw 25 Cards",
+  "aliases": [
+    "uno draw 25",
+    "draw 25",
+    "or draw 25"
+  ],
+  "description": "Two side-by-side photos. On the left, a UNO card with the handwritten words 'or draw 25'. On the right, a man holds a fan of cards and looks to the side, calmly, as if already decided.",
+  "usage": "To show someone who would rather take a big penalty than do something they dislike: the unpleasant demand on the card, and who refuses on the right.",
+  "image": {
+    "file": "images/uno-draw-25-cards.jpg",
+    "width": 500,
+    "height": 494
+  },
+  "boxes": [
+    {
+      "role": "the thing demanded of you (on the card)",
+      "x": 0.18,
+      "y": 0.27,
+      "w": 0.28,
+      "h": 0.24
+    },
+    {
+      "role": "who is refusing and takes the cards instead",
+      "x": 0.54,
+      "y": 0.62,
+      "w": 0.44,
+      "h": 0.2
+    }
+  ]
+}

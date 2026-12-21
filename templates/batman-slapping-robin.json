@@ -1,0 +1,31 @@
+{
+  "name": "Batman Slapping Robin",
+  "aliases": [
+    "batman slap",
+    "slapping robin",
+    "bruh batman"
+  ],
+  "description": "A vintage comic panel on a red background. Robin has just said something and Batman, with an angry face, slaps him across the cheek. Both characters have an empty speech bubble above them.",
+  "usage": "To show a silly or wrong statement being shut down right away: the foolish remark in the first bubble and the harsh correction in the second.",
+  "image": {
+    "file": "images/batman-slapping-robin.jpg",
+    "width": 400,
+    "height": 387
+  },
+  "boxes": [
+    {
+      "role": "what Robin says (left speech bubble)",
+      "x": 0.04,
+      "y": 0.03,
+      "w": 0.42,
+      "h": 0.19
+    },
+    {
+      "role": "what Batman replies (right speech bubble)",
+      "x": 0.53,
+      "y": 0.02,
+      "w": 0.44,
+      "h": 0.16
+    }
+  ]
+}

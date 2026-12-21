@@ -1,0 +1,31 @@
+{
+  "name": "Waiting Skeleton",
+  "aliases": [
+    "skeleton waiting",
+    "still waiting",
+    "waiting forever"
+  ],
+  "description": "A skeleton sits on a wooden bench outdoors in front of grass, with its skull tilted up and its arms resting at its sides, as if it has been there for a very long time.",
+  "usage": "To joke about waiting an absurdly long time for something that never comes: what is awaited at the top, and the sad result at the bottom.",
+  "image": {
+    "file": "images/waiting-skeleton.jpg",
+    "width": 298,
+    "height": 403
+  },
+  "boxes": [
+    {
+      "role": "the thing being waited for",
+      "x": 0.02,
+      "y": 0.02,
+      "w": 0.34,
+      "h": 0.3
+    },
+    {
+      "role": "the result of waiting so long",
+      "x": 0.02,
+      "y": 0.85,
+      "w": 0.96,
+      "h": 0.13
+    }
+  ]
+}
