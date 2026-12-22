@@ -1,0 +1,30 @@
+{
+  "name": "What a Country",
+  "aliases": [
+    "what a country",
+    "inflammable"
+  ],
+  "description": "A cartoon scene of firefighters and a man in a white coat standing in front of a fire truck, with a toppled barrel at the bottom.",
+  "usage": "To end an absurd fact or contradiction with a sarcastic remark: 'What a country!'.",
+  "image": {
+    "file": "images/what-a-country.jpg",
+    "width": 640,
+    "height": 480
+  },
+  "boxes": [
+    {
+      "role": "the absurd fact",
+      "x": 0,
+      "y": 0,
+      "w": 1.0,
+      "h": 0.2
+    },
+    {
+      "role": "the ironic exclamation",
+      "x": 0,
+      "y": 0.8,
+      "w": 1.0,
+      "h": 0.2
+    }
+  ]
+}

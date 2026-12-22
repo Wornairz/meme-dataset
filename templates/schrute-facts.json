@@ -1,0 +1,30 @@
+{
+  "name": "Schrute Facts",
+  "aliases": [
+    "dwight facts",
+    "dwight serious"
+  ],
+  "description": "A man in glasses and a collared shirt looks straight at the camera with a stern, serious expression.",
+  "usage": "To state a blunt, slightly absurd fact in a deadly serious tone.",
+  "image": {
+    "file": "images/schrute-facts.jpg",
+    "width": 561,
+    "height": 368
+  },
+  "boxes": [
+    {
+      "role": "the question or popular belief",
+      "x": 0,
+      "y": 0,
+      "w": 1.0,
+      "h": 0.2
+    },
+    {
+      "role": "the stern correction",
+      "x": 0,
+      "y": 0.8,
+      "w": 1.0,
+      "h": 0.2
+    }
+  ]
+}

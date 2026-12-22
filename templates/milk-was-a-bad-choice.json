@@ -1,0 +1,30 @@
+{
+  "name": "Milk Was a Bad Choice",
+  "aliases": [
+    "milk bad choice",
+    "anchorman milk"
+  ],
+  "description": "A man with a beard and milk on his face winces as he holds a carton of milk.",
+  "usage": "To regret a drink or food that turned out terrible.",
+  "image": {
+    "file": "images/milk-was-a-bad-choice.jpg",
+    "width": 573,
+    "height": 457
+  },
+  "boxes": [
+    {
+      "role": "what he chose",
+      "x": 0,
+      "y": 0,
+      "w": 1.0,
+      "h": 0.2
+    },
+    {
+      "role": "the regret",
+      "x": 0,
+      "y": 0.8,
+      "w": 1.0,
+      "h": 0.2
+    }
+  ]
+}

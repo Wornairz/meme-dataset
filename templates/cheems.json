@@ -1,0 +1,31 @@
+{
+  "name": "Cheems",
+  "aliases": [
+    "sad doge",
+    "cheems the dog",
+    "balltze"
+  ],
+  "description": "A fluffy dog sits sadly with its head tilted, drawn out on a white background.",
+  "usage": "To show timid, unlucky or foolishly optimistic thoughts: what the dog says on top, the follow-up below.",
+  "image": {
+    "file": "images/cheems.jpg",
+    "width": 960,
+    "height": 913
+  },
+  "boxes": [
+    {
+      "role": "the nervous statement",
+      "x": 0,
+      "y": 0,
+      "w": 1.0,
+      "h": 0.2
+    },
+    {
+      "role": "the follow-up",
+      "x": 0,
+      "y": 0.8,
+      "w": 1.0,
+      "h": 0.2
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "name": "Facepalm",
+  "aliases": [
+    "picard facepalm",
+    "captain picard facepalm"
+  ],
+  "description": "A bald man in a red uniform sits in a command chair and covers his face with his hand in despair.",
+  "usage": "To show disappointment or embarrassment at someone else's mistake.",
+  "image": {
+    "file": "images/facepalm.jpg",
+    "width": 1223,
+    "height": 1080
+  },
+  "boxes": [
+    {
+      "role": "the foolish thing that happened",
+      "x": 0,
+      "y": 0,
+      "w": 1.0,
+      "h": 0.2
+    },
+    {
+      "role": "the despairing remark",
+      "x": 0,
+      "y": 0.8,
+      "w": 1.0,
+      "h": 0.2
+    }
+  ]
+}

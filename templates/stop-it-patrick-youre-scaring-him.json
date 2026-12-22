@@ -1,0 +1,58 @@
+{
+  "name": "Stop It Patrick You're Scaring Him",
+  "aliases": [
+    "patrick scaring him",
+    "santa claus claustrophobia"
+  ],
+  "description": "Six cartoon panels of a squid, a starfish and a sponge in a dark blue room: a confusing definition, an argument, and a loud scream.",
+  "usage": "To tell a small story of a misunderstanding that ends in a scare.",
+  "image": {
+    "file": "images/stop-it-patrick-youre-scaring-him.jpg",
+    "width": 778,
+    "height": 720
+  },
+  "boxes": [
+    {
+      "role": "the first line",
+      "x": 0,
+      "y": 0,
+      "w": 0.5,
+      "h": 0.06
+    },
+    {
+      "role": "the second line",
+      "x": 0.5,
+      "y": 0,
+      "w": 0.5,
+      "h": 0.075
+    },
+    {
+      "role": "the third line",
+      "x": 0.18,
+      "y": 0.335,
+      "w": 0.32,
+      "h": 0.18
+    },
+    {
+      "role": "the denial",
+      "x": 0.5,
+      "y": 0.335,
+      "w": 0.5,
+      "h": 0.07
+    },
+    {
+      "role": "the outburst",
+      "x": 0,
+      "y": 0.67,
+      "w": 0.5,
+      "h": 0.075
+    },
+    {
+      "role": "the final reaction",
+      "x": 0.5,
+      "y": 0.67,
+      "w": 0.5,
+      "h": 0.075
+    }
+  ]
+}

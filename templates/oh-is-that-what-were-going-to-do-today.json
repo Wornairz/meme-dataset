@@ -1,0 +1,30 @@
+{
+  "name": "Oh, Is That What We're Going to Do Today?",
+  "aliases": [
+    "red forman",
+    "are we going to fight"
+  ],
+  "description": "A bald man in a maroon shirt stands in a kitchen, speaking with a raised hand in a sarcastic way.",
+  "usage": "To mock someone who is trying to start a pointless argument.",
+  "image": {
+    "file": "images/oh-is-that-what-were-going-to-do-today.jpg",
+    "width": 413,
+    "height": 384
+  },
+  "boxes": [
+    {
+      "role": "the bait",
+      "x": 0,
+      "y": 0,
+      "w": 1.0,
+      "h": 0.2
+    },
+    {
+      "role": "the sarcastic reply",
+      "x": 0,
+      "y": 0.8,
+      "w": 1.0,
+      "h": 0.2
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "name": "Stop Trying to Make Fetch Happen",
+  "aliases": [
+    "fetch",
+    "it's not going to happen fetch"
+  ],
+  "description": "A blonde girl in a Santa hat looks at the camera with an annoyed expression in a dim room.",
+  "usage": "To tell someone that an obviously failed idea is not going to catch on.",
+  "image": {
+    "file": "images/stop-trying-to-make-fetch-happen.jpg",
+    "width": 620,
+    "height": 465
+  },
+  "boxes": [
+    {
+      "role": "the failed idea",
+      "x": 0,
+      "y": 0,
+      "w": 1.0,
+      "h": 0.2
+    },
+    {
+      "role": "the blunt answer",
+      "x": 0,
+      "y": 0.8,
+      "w": 1.0,
+      "h": 0.2
+    }
+  ]
+}

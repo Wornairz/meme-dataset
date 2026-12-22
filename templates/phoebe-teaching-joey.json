@@ -1,0 +1,72 @@
+{
+  "name": "Phoebe Teaching Joey",
+  "aliases": [
+    "phoebe and joey",
+    "teaching joey"
+  ],
+  "description": "Eight frames of a sitcom couch scene: a woman teaches a man something, and he repeats it back with growing confidence.",
+  "usage": "To show a slow lesson in which the student gets it right only at the end.",
+  "image": {
+    "file": "images/phoebe-teaching-joey.jpg",
+    "width": 3840,
+    "height": 3956
+  },
+  "boxes": [
+    {
+      "role": "lesson step one",
+      "x": 0,
+      "y": 0.175,
+      "w": 0.5,
+      "h": 0.05
+    },
+    {
+      "role": "the student repeats it",
+      "x": 0.5,
+      "y": 0.175,
+      "w": 0.5,
+      "h": 0.05
+    },
+    {
+      "role": "lesson step two",
+      "x": 0,
+      "y": 0.425,
+      "w": 0.5,
+      "h": 0.05
+    },
+    {
+      "role": "the student repeats it",
+      "x": 0.5,
+      "y": 0.425,
+      "w": 0.5,
+      "h": 0.05
+    },
+    {
+      "role": "lesson step three",
+      "x": 0,
+      "y": 0.675,
+      "w": 0.5,
+      "h": 0.05
+    },
+    {
+      "role": "the student repeats it",
+      "x": 0.5,
+      "y": 0.675,
+      "w": 0.5,
+      "h": 0.05
+    },
+    {
+      "role": "the full lesson",
+      "x": 0,
+      "y": 0.925,
+      "w": 0.5,
+      "h": 0.05
+    },
+    {
+      "role": "the proud conclusion",
+      "x": 0.5,
+      "y": 0.925,
+      "w": 0.5,
+      "h": 0.05
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "name": "Jim Halpert Pointing to Whiteboard",
+  "aliases": [
+    "jim whiteboard",
+    "office presentation"
+  ],
+  "description": "Two stacked photos of a man in an office presenting. In the first, he points at a blank whiteboard; in the second he leans next to the board with a calm smile.",
+  "usage": "To present a point and its rebuttal as in a business presentation.",
+  "image": {
+    "file": "images/jim-halpert-pointing-to-whiteboard.png",
+    "width": 680,
+    "height": 766
+  },
+  "boxes": [
+    {
+      "role": "the first point",
+      "x": 0.029,
+      "y": 0.051,
+      "w": 0.61,
+      "h": 0.22
+    },
+    {
+      "role": "the second point",
+      "x": 0.02,
+      "y": 0.56,
+      "w": 0.55,
+      "h": 0.35
+    }
+  ]
+}

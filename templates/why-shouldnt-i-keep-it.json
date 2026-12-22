@@ -1,0 +1,30 @@
+{
+  "name": "Why Shouldn't I Keep It",
+  "aliases": [
+    "bilbo why not",
+    "my precious bilbo"
+  ],
+  "description": "Two frames of an older man with white hair holding something precious in his hands, first looking at it, then staring sadly.",
+  "usage": "To justify keeping something you should give up: 'After all ... why shouldn't I keep it?'.",
+  "image": {
+    "file": "images/why-shouldnt-i-keep-it.jpg",
+    "width": 500,
+    "height": 499
+  },
+  "boxes": [
+    {
+      "role": "the justification",
+      "x": 0,
+      "y": 0.4,
+      "w": 1.0,
+      "h": 0.1
+    },
+    {
+      "role": "the defensive question",
+      "x": 0,
+      "y": 0.9,
+      "w": 1.0,
+      "h": 0.1
+    }
+  ]
+}

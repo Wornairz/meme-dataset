@@ -1,0 +1,30 @@
+{
+  "name": "Genie Lamp",
+  "aliases": [
+    "phenomenal cosmic power",
+    "aladdin genie"
+  ],
+  "description": "Top: a giant pink genie in outer space. Bottom: a hand holds a tiny magic lamp with the genie inside.",
+  "usage": "To contrast enormous power or potential with a tiny, cramped situation.",
+  "image": {
+    "file": "images/genie-lamp.png",
+    "width": 500,
+    "height": 542
+  },
+  "boxes": [
+    {
+      "role": "the huge power",
+      "x": 0,
+      "y": 0,
+      "w": 1.0,
+      "h": 0.2
+    },
+    {
+      "role": "the tiny space",
+      "x": 0,
+      "y": 0.8,
+      "w": 1.0,
+      "h": 0.2
+    }
+  ]
+}

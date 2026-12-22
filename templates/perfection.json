@@ -1,0 +1,58 @@
+{
+  "name": "Perfection",
+  "aliases": [
+    "darth vader perfection",
+    "real darth vader"
+  ],
+  "description": "Three film stills of a man in dark clothes, each next to a blank white block for text.",
+  "usage": "To compare three versions of the same thing, ending with the one that is 'perfect'.",
+  "image": {
+    "file": "images/perfection.jpg",
+    "width": 800,
+    "height": 751
+  },
+  "boxes": [
+    {
+      "role": "the first option",
+      "x": 0,
+      "y": 0,
+      "w": 0.5,
+      "h": 0.333
+    },
+    {
+      "role": "the reaction to it",
+      "x": 0.5,
+      "y": 0.225,
+      "w": 0.5,
+      "h": 0.1
+    },
+    {
+      "role": "the second option",
+      "x": 0,
+      "y": 0.333,
+      "w": 0.5,
+      "h": 0.333
+    },
+    {
+      "role": "the reaction to it",
+      "x": 0.5,
+      "y": 0.56,
+      "w": 0.5,
+      "h": 0.1
+    },
+    {
+      "role": "the third option",
+      "x": 0,
+      "y": 0.666,
+      "w": 0.5,
+      "h": 0.333
+    },
+    {
+      "role": "the final verdict",
+      "x": 0.5,
+      "y": 0.895,
+      "w": 0.5,
+      "h": 0.1
+    }
+  ]
+}

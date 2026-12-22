@@ -1,0 +1,72 @@
+{
+  "name": "Patrick Star's Wallet",
+  "aliases": [
+    "patrick wallet",
+    "it's not my wallet"
+  ],
+  "description": "Eight cartoon panels in which a pink starfish is asked about his wallet and an ID, with a muscular character questioning him.",
+  "usage": "To tell a story where someone proves ownership but still refuses to take something back.",
+  "image": {
+    "file": "images/patrick-stars-wallet.jpg",
+    "width": 659,
+    "height": 1000
+  },
+  "boxes": [
+    {
+      "role": "the first question",
+      "x": 0,
+      "y": 0.17,
+      "w": 0.5,
+      "h": 0.08
+    },
+    {
+      "role": "the first answer",
+      "x": 0.5,
+      "y": 0.18,
+      "w": 0.5,
+      "h": 0.07
+    },
+    {
+      "role": "the follow-up",
+      "x": 0,
+      "y": 0.4,
+      "w": 0.5,
+      "h": 0.1
+    },
+    {
+      "role": "the second answer",
+      "x": 0.5,
+      "y": 0.43,
+      "w": 0.5,
+      "h": 0.07
+    },
+    {
+      "role": "the argument",
+      "x": 0,
+      "y": 0.65,
+      "w": 0.5,
+      "h": 0.1
+    },
+    {
+      "role": "the conclusion",
+      "x": 0.5,
+      "y": 0.67,
+      "w": 0.5,
+      "h": 0.08
+    },
+    {
+      "role": "the offer",
+      "x": 0,
+      "y": 0.92,
+      "w": 0.5,
+      "h": 0.08
+    },
+    {
+      "role": "the refusal",
+      "x": 0.5,
+      "y": 0.92,
+      "w": 0.5,
+      "h": 0.08
+    }
+  ]
+}

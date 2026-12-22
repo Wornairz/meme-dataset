@@ -1,0 +1,30 @@
+{
+  "name": "Life... Finds a Way",
+  "aliases": [
+    "life finds a way",
+    "jurassic park scientist"
+  ],
+  "description": "A man with glasses and a black leather jacket talks in a lab, with a thoughtful and slightly ironic look.",
+  "usage": "To remark that nature or people will always find a way around a barrier.",
+  "image": {
+    "file": "images/life-finds-a-way.jpg",
+    "width": 1280,
+    "height": 720
+  },
+  "boxes": [
+    {
+      "role": "the obstacle",
+      "x": 0,
+      "y": 0,
+      "w": 1.0,
+      "h": 0.2
+    },
+    {
+      "role": "the unstoppable result",
+      "x": 0,
+      "y": 0.8,
+      "w": 1.0,
+      "h": 0.2
+    }
+  ]
+}

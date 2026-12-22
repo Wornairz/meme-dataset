@@ -1,0 +1,30 @@
+{
+  "name": "Stop It, Get Some Help",
+  "aliases": [
+    "get some help",
+    "michael jordan stop it"
+  ],
+  "description": "A man in a suit smiles calmly at the camera in a vintage-looking video frame.",
+  "usage": "To tell someone gently that what they do is a problem: 'Stop it, get some help'.",
+  "image": {
+    "file": "images/stop-it-get-some-help.jpg",
+    "width": 1280,
+    "height": 720
+  },
+  "boxes": [
+    {
+      "role": "the bad habit",
+      "x": 0,
+      "y": 0,
+      "w": 1.0,
+      "h": 0.2
+    },
+    {
+      "role": "the advice",
+      "x": 0,
+      "y": 0.8,
+      "w": 1.0,
+      "h": 0.2
+    }
+  ]
+}

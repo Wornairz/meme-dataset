@@ -1,0 +1,30 @@
+{
+  "name": "Probably Not a Good Idea",
+  "aliases": [
+    "jurassic world not a good idea",
+    "new dinosaur"
+  ],
+  "description": "A man looks sternly at a woman who stands in front of a window, in a dim hallway.",
+  "usage": "To react to a reckless decision someone just announced.",
+  "image": {
+    "file": "images/probably-not-a-good-idea.png",
+    "width": 3834,
+    "height": 2563
+  },
+  "boxes": [
+    {
+      "role": "the reckless thing they did",
+      "x": 0,
+      "y": 0,
+      "w": 1.0,
+      "h": 0.2
+    },
+    {
+      "role": "the warning",
+      "x": 0,
+      "y": 0.8,
+      "w": 1.0,
+      "h": 0.2
+    }
+  ]
+}

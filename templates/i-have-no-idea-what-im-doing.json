@@ -1,0 +1,30 @@
+{
+  "name": "I Have No Idea What I'm Doing",
+  "aliases": [
+    "dog at computer",
+    "no idea what i'm doing"
+  ],
+  "description": "A golden dog in a tie sits at a desk with its paws on a laptop keyboard, in front of two screens.",
+  "usage": "To admit that you are faking competence at work.",
+  "image": {
+    "file": "images/i-have-no-idea-what-im-doing.jpg",
+    "width": 455,
+    "height": 290
+  },
+  "boxes": [
+    {
+      "role": "the job being done",
+      "x": 0,
+      "y": 0,
+      "w": 1.0,
+      "h": 0.2
+    },
+    {
+      "role": "the confession",
+      "x": 0,
+      "y": 0.8,
+      "w": 1.0,
+      "h": 0.2
+    }
+  ]
+}

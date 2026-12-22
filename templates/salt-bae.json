@@ -1,0 +1,30 @@
+{
+  "name": "Salt Bae",
+  "aliases": [
+    "salt bae",
+    "sprinkle salt"
+  ],
+  "description": "A man in sunglasses and a white sleeveless shirt sprinkles salt with a dramatic flick of his fingers.",
+  "usage": "To show a confident finishing touch added to something.",
+  "image": {
+    "file": "images/salt-bae.jpg",
+    "width": 358,
+    "height": 360
+  },
+  "boxes": [
+    {
+      "role": "what he is seasoning",
+      "x": 0,
+      "y": 0,
+      "w": 1.0,
+      "h": 0.2
+    },
+    {
+      "role": "the flourish",
+      "x": 0,
+      "y": 0.8,
+      "w": 1.0,
+      "h": 0.2
+    }
+  ]
+}

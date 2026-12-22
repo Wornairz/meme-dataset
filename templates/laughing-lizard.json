@@ -1,0 +1,30 @@
+{
+  "name": "Laughing Lizard",
+  "aliases": [
+    "lizard laugh",
+    "horned lizard"
+  ],
+  "description": "A spiny lizard with its mouth open appears to be chuckling.",
+  "usage": "To show quiet, mischievous laughter at something.",
+  "image": {
+    "file": "images/laughing-lizard.png",
+    "width": 636,
+    "height": 423
+  },
+  "boxes": [
+    {
+      "role": "the funny situation",
+      "x": 0,
+      "y": 0,
+      "w": 1.0,
+      "h": 0.2
+    },
+    {
+      "role": "the giggle",
+      "x": 0,
+      "y": 0.8,
+      "w": 1.0,
+      "h": 0.2
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "name": "Jony Ive Redesigns Things",
+  "aliases": [
+    "we think you'll love it",
+    "product announcement"
+  ],
+  "description": "A bald man with stubble in a grey shirt speaks to the camera against a white background, gesturing with both hands.",
+  "usage": "To announce a questionable 'improvement': what was changed and the confident sales pitch.",
+  "image": {
+    "file": "images/jony-ive-redesigns-things.png",
+    "width": 578,
+    "height": 487
+  },
+  "boxes": [
+    {
+      "role": "the new design announcement",
+      "x": 0,
+      "y": 0,
+      "w": 1.0,
+      "h": 0.2
+    },
+    {
+      "role": "the confident promise",
+      "x": 0,
+      "y": 0.8,
+      "w": 1.0,
+      "h": 0.2
+    }
+  ]
+}

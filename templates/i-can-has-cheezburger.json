@@ -1,0 +1,31 @@
+{
+  "name": "I Can Has Cheezburger?",
+  "aliases": [
+    "i can has",
+    "lolcat",
+    "happy grey cat"
+  ],
+  "description": "A gray British Shorthair cat sits with its mouth open and its eyes wide, looking cheerfully hopeful.",
+  "usage": "To ask for a treat in funny, baby-talk English: 'I can has ...?'.",
+  "image": {
+    "file": "images/i-can-has-cheezburger.jpg",
+    "width": 273,
+    "height": 398
+  },
+  "boxes": [
+    {
+      "role": "the first words of the request",
+      "x": 0,
+      "y": 0,
+      "w": 1.0,
+      "h": 0.2
+    },
+    {
+      "role": "the thing wanted",
+      "x": 0,
+      "y": 0.8,
+      "w": 1.0,
+      "h": 0.2
+    }
+  ]
+}

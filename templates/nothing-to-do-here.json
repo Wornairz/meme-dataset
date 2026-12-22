@@ -1,0 +1,30 @@
+{
+  "name": "Nothing To Do Here",
+  "aliases": [
+    "jetpack guy",
+    "nothing to do here"
+  ],
+  "description": "A crude drawing of a stick-figure man with a straight face using a jetpack that blasts fire.",
+  "usage": "To show someone leaving a boring or pointless situation in style.",
+  "image": {
+    "file": "images/nothing-to-do-here.jpg",
+    "width": 500,
+    "height": 375
+  },
+  "boxes": [
+    {
+      "role": "the boring situation",
+      "x": 0,
+      "y": 0,
+      "w": 1.0,
+      "h": 0.2
+    },
+    {
+      "role": "the dramatic exit",
+      "x": 0,
+      "y": 0.8,
+      "w": 1.0,
+      "h": 0.2
+    }
+  ]
+}

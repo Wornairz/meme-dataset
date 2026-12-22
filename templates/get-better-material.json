@@ -1,0 +1,30 @@
+{
+  "name": "Get Better Material",
+  "aliases": [
+    "boo get better material",
+    "crow comedian"
+  ],
+  "description": "A four-panel comic: a crow tells a joke on stage, the audience boos and shouts 'Get better material!', the crow sinks sadly, then takes out its notes.",
+  "usage": "To show a performer failing at a joke: the line the crow tells and what is written on its notes.",
+  "image": {
+    "file": "images/get-better-material.jpg",
+    "width": 700,
+    "height": 703
+  },
+  "boxes": [
+    {
+      "role": "the joke told on stage",
+      "x": 0.325,
+      "y": 0.02,
+      "w": 0.15,
+      "h": 0.15
+    },
+    {
+      "role": "what is written in the notes",
+      "x": 0.634,
+      "y": 0.75,
+      "w": 0.3,
+      "h": 0.2
+    }
+  ]
+}

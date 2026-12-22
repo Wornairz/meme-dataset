@@ -1,0 +1,30 @@
+{
+  "name": "Baby, You've Got a Stew Going",
+  "aliases": [
+    "stew going",
+    "carl weathers stew"
+  ],
+  "description": "A man holds up a bone with meat and smiles at another man standing with his back to the camera, in a party scene.",
+  "usage": "To praise something unexpected, such as a person's odd cooking or a messy mix of events.",
+  "image": {
+    "file": "images/baby-youve-got-a-stew-going.jpg",
+    "width": 1083,
+    "height": 810
+  },
+  "boxes": [
+    {
+      "role": "the unexpected thing",
+      "x": 0,
+      "y": 0,
+      "w": 1.0,
+      "h": 0.2
+    },
+    {
+      "role": "the compliment",
+      "x": 0,
+      "y": 0.8,
+      "w": 1.0,
+      "h": 0.2
+    }
+  ]
+}

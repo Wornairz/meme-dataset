@@ -1,0 +1,31 @@
+{
+  "name": "Doge",
+  "aliases": [
+    "such meme",
+    "shiba inu doge",
+    "wow doge"
+  ],
+  "description": "A close-up of a Shiba Inu dog glancing sideways with a worried expression.",
+  "usage": "To write broken, excited sentences like 'such X, very Y' above and below the dog.",
+  "image": {
+    "file": "images/doge.jpg",
+    "width": 620,
+    "height": 620
+  },
+  "boxes": [
+    {
+      "role": "the first doge phrase",
+      "x": 0,
+      "y": 0,
+      "w": 1.0,
+      "h": 0.2
+    },
+    {
+      "role": "the second doge phrase",
+      "x": 0,
+      "y": 0.8,
+      "w": 1.0,
+      "h": 0.2
+    }
+  ]
+}

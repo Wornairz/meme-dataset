@@ -1,0 +1,30 @@
+{
+  "name": "Stonks",
+  "aliases": [
+    "stonks guy",
+    "meme man stonks"
+  ],
+  "description": "A smooth-faced cartoon man in a suit stands in front of a rising stock chart, arms crossed.",
+  "usage": "To celebrate a dubious 'investment' or a silly plan that is bound to go well, in a sarcastic way.",
+  "image": {
+    "file": "images/stonks.png",
+    "width": 1858,
+    "height": 1304
+  },
+  "boxes": [
+    {
+      "role": "the plan",
+      "x": 0,
+      "y": 0,
+      "w": 1.0,
+      "h": 0.2
+    },
+    {
+      "role": "the word 'stonks' or the result",
+      "x": 0,
+      "y": 0.8,
+      "w": 1.0,
+      "h": 0.2
+    }
+  ]
+}

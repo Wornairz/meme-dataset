@@ -1,0 +1,30 @@
+{
+  "name": "What is this, a Center for Ants?!",
+  "aliases": [
+    "center for ants",
+    "zoolander model"
+  ],
+  "description": "A man in a silver suit gestures at a tiny architectural model, looking aghast at how small it is.",
+  "usage": "To complain that something is far too small: 'What is this, a center for ...?'.",
+  "image": {
+    "file": "images/what-is-this-a-center-for-ants.jpg",
+    "width": 582,
+    "height": 359
+  },
+  "boxes": [
+    {
+      "role": "what is being complained about",
+      "x": 0,
+      "y": 0,
+      "w": 1.0,
+      "h": 0.2
+    },
+    {
+      "role": "the exasperated comparison",
+      "x": 0,
+      "y": 0.8,
+      "w": 1.0,
+      "h": 0.2
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "name": "I Would Be So Happy",
+  "aliases": [
+    "south park happy",
+    "i would be so happy"
+  ],
+  "description": "A cartoon boy in a blue hat holds a small red notebook and looks up with a hopeful smile, while another boy frowns beside him.",
+  "usage": "To make an earnest wish for something small: 'If I could ..., I would be so happy'.",
+  "image": {
+    "file": "images/i-would-be-so-happy.png",
+    "width": 358,
+    "height": 418
+  },
+  "boxes": [
+    {
+      "role": "the wish",
+      "x": 0,
+      "y": 0,
+      "w": 1.0,
+      "h": 0.2
+    },
+    {
+      "role": "the promised joy",
+      "x": 0,
+      "y": 0.8,
+      "w": 1.0,
+      "h": 0.2
+    }
+  ]
+}

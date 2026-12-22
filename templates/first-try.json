@@ -1,0 +1,30 @@
+{
+  "name": "First Try!",
+  "aliases": [
+    "lego batman first try",
+    "first try"
+  ],
+  "description": "A toy hero in a dark suit and a smiling toy astronaut stand close together in a dim room.",
+  "usage": "To brag about getting something right on the first attempt.",
+  "image": {
+    "file": "images/first-try.png",
+    "width": 732,
+    "height": 538
+  },
+  "boxes": [
+    {
+      "role": "the difficult task",
+      "x": 0,
+      "y": 0,
+      "w": 1.0,
+      "h": 0.2
+    },
+    {
+      "role": "the proud claim",
+      "x": 0,
+      "y": 0.8,
+      "w": 1.0,
+      "h": 0.2
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "name": "No Take, Only Throw",
+  "aliases": [
+    "no take only throw",
+    "dog and stick"
+  ],
+  "description": "A three-panel hand-drawn comic of a dog with a determined look, in boxes, with space for dog-speak text.",
+  "usage": "To write a stubborn demand from a dog about playing fetch or any one-sided rule.",
+  "image": {
+    "file": "images/no-take-only-throw.png",
+    "width": 893,
+    "height": 500
+  },
+  "boxes": [
+    {
+      "role": "the first request",
+      "x": 0.061,
+      "y": 0.119,
+      "w": 0.21,
+      "h": 0.15
+    },
+    {
+      "role": "the second demand",
+      "x": 0.46,
+      "y": 0.15,
+      "w": 0.18,
+      "h": 0.15
+    },
+    {
+      "role": "the final rule",
+      "x": 0.7,
+      "y": 0.135,
+      "w": 0.25,
+      "h": 0.15
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "name": "You Sit on a Throne of Lies",
+  "aliases": [
+    "throne of lies",
+    "buddy the elf"
+  ],
+  "description": "A man dressed as an elf with a stern face stares at the camera in a Christmas-decorated room.",
+  "usage": "To accuse someone of deceit in a dramatic way: 'You sit on a throne of lies'.",
+  "image": {
+    "file": "images/you-sit-on-a-throne-of-lies.jpg",
+    "width": 650,
+    "height": 400
+  },
+  "boxes": [
+    {
+      "role": "the accusation",
+      "x": 0,
+      "y": 0,
+      "w": 1.0,
+      "h": 0.2
+    },
+    {
+      "role": "the dramatic verdict",
+      "x": 0,
+      "y": 0.8,
+      "w": 1.0,
+      "h": 0.2
+    }
+  ]
+}

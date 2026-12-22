@@ -1,0 +1,30 @@
+{
+  "name": "Winter is coming",
+  "aliases": [
+    "winter is coming",
+    "ned stark warning"
+  ],
+  "description": "A bearded man in a fur coat holds a pole and looks to the side with a grim expression, cut out against a white background.",
+  "usage": "To announce a looming threat in a dramatic way.",
+  "image": {
+    "file": "images/winter-is-coming.jpg",
+    "width": 622,
+    "height": 477
+  },
+  "boxes": [
+    {
+      "role": "the warning",
+      "x": 0,
+      "y": 0,
+      "w": 1.0,
+      "h": 0.2
+    },
+    {
+      "role": "the ominous statement",
+      "x": 0,
+      "y": 0.8,
+      "w": 1.0,
+      "h": 0.2
+    }
+  ]
+}

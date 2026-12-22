@@ -1,0 +1,30 @@
+{
+  "name": "Leo Strutting",
+  "aliases": [
+    "leo walking",
+    "confident walk"
+  ],
+  "description": "A man in a jacket walks confidently down a crowded street while checking his watch.",
+  "usage": "To show someone who acts self-assured while having no clue what they are doing.",
+  "image": {
+    "file": "images/leo-strutting.jpg",
+    "width": 634,
+    "height": 1024
+  },
+  "boxes": [
+    {
+      "role": "what they claim to know",
+      "x": 0,
+      "y": 0,
+      "w": 1.0,
+      "h": 0.2
+    },
+    {
+      "role": "the reality",
+      "x": 0,
+      "y": 0.8,
+      "w": 1.0,
+      "h": 0.2
+    }
+  ]
+}

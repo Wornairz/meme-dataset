@@ -1,0 +1,30 @@
+{
+  "name": "Khaby Lame Shrug",
+  "aliases": [
+    "khaby shrug",
+    "obvious solution"
+  ],
+  "description": "Two photos of a man in a blue and black jacket in front of a window: first he looks calmly at the camera, then he opens his hands in a shrug.",
+  "usage": "To point out that there was a far simpler solution all along: the complicated way first, the obvious way next.",
+  "image": {
+    "file": "images/khaby-lame-shrug.jpg",
+    "width": 680,
+    "height": 678
+  },
+  "boxes": [
+    {
+      "role": "the complicated approach",
+      "x": 0.02,
+      "y": 0.02,
+      "w": 0.45,
+      "h": 0.47
+    },
+    {
+      "role": "the simple solution",
+      "x": 0.02,
+      "y": 0.51,
+      "w": 0.45,
+      "h": 0.47
+    }
+  ]
+}

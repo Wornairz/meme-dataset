@@ -1,0 +1,44 @@
+{
+  "name": "What the Hell is This?",
+  "aliases": [
+    "stroad",
+    "noah's ark road street"
+  ],
+  "description": "A cartoon ark scene: a man in robes spreads his arms to two elephants and a penguin that stand in odd pairings.",
+  "usage": "To point at a confusing hybrid of two things: two clear categories, then the mismatched mix.",
+  "image": {
+    "file": "images/what-the-hell-is-this.jpg",
+    "width": 499,
+    "height": 366
+  },
+  "boxes": [
+    {
+      "role": "the first category",
+      "x": 0.79,
+      "y": 0.3,
+      "w": 0.2,
+      "h": 0.1
+    },
+    {
+      "role": "the second category",
+      "x": 0.68,
+      "y": 0.7,
+      "w": 0.2,
+      "h": 0.1
+    },
+    {
+      "role": "the hybrid",
+      "x": 0.06,
+      "y": 0.68,
+      "w": 0.2,
+      "h": 0.1
+    },
+    {
+      "role": "the baffled exclamation",
+      "x": 0,
+      "y": 0.9,
+      "w": 1.0,
+      "h": 0.1
+    }
+  ]
+}

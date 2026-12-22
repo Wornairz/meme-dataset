@@ -1,0 +1,30 @@
+{
+  "name": "Agnes Harkness Winking",
+  "aliases": [
+    "wandavision wink",
+    "winking witch"
+  ],
+  "description": "A woman with long dark hair winks at the camera with a wide-open mouth, as if she shares a naughty secret.",
+  "usage": "To wink at something sly or cheeky: the setup on top, the knowing admission below.",
+  "image": {
+    "file": "images/agnes-harkness-winking.jpg",
+    "width": 618,
+    "height": 412
+  },
+  "boxes": [
+    {
+      "role": "the setup",
+      "x": 0,
+      "y": 0,
+      "w": 1.0,
+      "h": 0.2
+    },
+    {
+      "role": "the cheeky confession",
+      "x": 0,
+      "y": 0.8,
+      "w": 1.0,
+      "h": 0.2
+    }
+  ]
+}

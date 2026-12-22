@@ -1,0 +1,30 @@
+{
+  "name": "An Older Code Sir, But It Checks Out",
+  "aliases": [
+    "it checks out",
+    "older meme sir"
+  ],
+  "description": "A uniformed officer in a peaked cap stares ahead, as if inspecting something old and finding that it is valid.",
+  "usage": "To admit that something old-fashioned or suspicious is nevertheless genuine.",
+  "image": {
+    "file": "images/an-older-code-sir-but-it-checks-out.jpg",
+    "width": 584,
+    "height": 315
+  },
+  "boxes": [
+    {
+      "role": "the suspicious thing",
+      "x": 0,
+      "y": 0,
+      "w": 1.0,
+      "h": 0.2
+    },
+    {
+      "role": "the grudging approval",
+      "x": 0,
+      "y": 0.8,
+      "w": 1.0,
+      "h": 0.2
+    }
+  ]
+}

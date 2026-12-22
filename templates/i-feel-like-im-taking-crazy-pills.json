@@ -1,0 +1,30 @@
+{
+  "name": "I Feel Like I'm Taking Crazy Pills",
+  "aliases": [
+    "crazy pills",
+    "mugatu crazy pills"
+  ],
+  "description": "A man with wild white hair and a pointed beard shouts, staring at the camera in front of a stage.",
+  "usage": "To express disbelief that no one else sees the obvious: 'I feel like I'm taking crazy pills'.",
+  "image": {
+    "file": "images/i-feel-like-im-taking-crazy-pills.png",
+    "width": 1326,
+    "height": 902
+  },
+  "boxes": [
+    {
+      "role": "the obvious thing nobody sees",
+      "x": 0,
+      "y": 0,
+      "w": 1.0,
+      "h": 0.2
+    },
+    {
+      "role": "the shouted reaction",
+      "x": 0,
+      "y": 0.8,
+      "w": 1.0,
+      "h": 0.2
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Genie Rules",
+  "aliases": [
+    "wish rules",
+    "three wishes"
+  ],
+  "description": "A comic with a man in a turban listing 'Three rules' for wishes and then claiming there are four, with an empty box in the lower panel.",
+  "usage": "To write an extra, absurd rule after a list of limits.",
+  "image": {
+    "file": "images/genie-rules.png",
+    "width": 635,
+    "height": 709
+  },
+  "boxes": [
+    {
+      "role": "the fourth rule",
+      "x": 0,
+      "y": 0.48,
+      "w": 0.45,
+      "h": 0.15
+    }
+  ]
+}

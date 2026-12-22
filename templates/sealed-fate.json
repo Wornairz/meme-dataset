@@ -1,0 +1,30 @@
+{
+  "name": "Sealed Fate",
+  "aliases": [
+    "seal in basket",
+    "doomed seal"
+  ],
+  "description": "A small seal looks out from inside a wicker basket with big, worried eyes.",
+  "usage": "To describe a moment when you realize you are in trouble.",
+  "image": {
+    "file": "images/sealed-fate.jpg",
+    "width": 1200,
+    "height": 752
+  },
+  "boxes": [
+    {
+      "role": "the mistake",
+      "x": 0,
+      "y": 0,
+      "w": 1.0,
+      "h": 0.2
+    },
+    {
+      "role": "the realization of the consequences",
+      "x": 0,
+      "y": 0.8,
+      "w": 1.0,
+      "h": 0.2
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "name": "At Least You Tried",
+  "aliases": [
+    "you tried",
+    "wolf pups"
+  ],
+  "description": "Two white puppies on snow: one pats the other's head sympathetically.",
+  "usage": "To comfort someone, half-seriously, after a failure.",
+  "image": {
+    "file": "images/at-least-you-tried.jpg",
+    "width": 403,
+    "height": 403
+  },
+  "boxes": [
+    {
+      "role": "the failed attempt",
+      "x": 0,
+      "y": 0,
+      "w": 1.0,
+      "h": 0.2
+    },
+    {
+      "role": "the comforting words",
+      "x": 0,
+      "y": 0.8,
+      "w": 1.0,
+      "h": 0.2
+    }
+  ]
+}

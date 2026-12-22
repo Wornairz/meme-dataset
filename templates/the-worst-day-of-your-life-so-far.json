@@ -1,0 +1,30 @@
+{
+  "name": "The Worst Day Of Your Life So Far",
+  "aliases": [
+    "worst day of your life",
+    "bart and homer"
+  ],
+  "description": "Two cartoon panels: a boy stands sadly beside a post, and then a man leans toward him and speaks seriously.",
+  "usage": "To reply to someone's bad day with the cruel truth that it will get worse.",
+  "image": {
+    "file": "images/the-worst-day-of-your-life-so-far.jpg",
+    "width": 831,
+    "height": 710
+  },
+  "boxes": [
+    {
+      "role": "what the kid says is bad",
+      "x": 0,
+      "y": 0.4,
+      "w": 1.0,
+      "h": 0.1
+    },
+    {
+      "role": "the adult's grim answer",
+      "x": 0,
+      "y": 0.9,
+      "w": 1.0,
+      "h": 0.1
+    }
+  ]
+}

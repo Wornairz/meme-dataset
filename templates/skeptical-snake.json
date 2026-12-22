@@ -1,0 +1,30 @@
+{
+  "name": "Skeptical Snake",
+  "aliases": [
+    "suspicious snake",
+    "snek"
+  ],
+  "description": "A green snake raises its head and stares straight into the camera with a skeptical look.",
+  "usage": "To react with suspicion when something starts moving or behaves strangely.",
+  "image": {
+    "file": "images/skeptical-snake.png",
+    "width": 586,
+    "height": 502
+  },
+  "boxes": [
+    {
+      "role": "the situation",
+      "x": 0,
+      "y": 0,
+      "w": 1.0,
+      "h": 0.2
+    },
+    {
+      "role": "the suspicious twist",
+      "x": 0,
+      "y": 0.8,
+      "w": 1.0,
+      "h": 0.2
+    }
+  ]
+}

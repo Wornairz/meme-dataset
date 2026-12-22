@@ -1,0 +1,51 @@
+{
+  "name": "I Made This",
+  "aliases": [
+    "i made this comic",
+    "stolen credit"
+  ],
+  "description": "A hand-drawn comic of little round-headed figures: one shows a ball-shaped creation, another claims it, and the original maker looks on.",
+  "usage": "To show someone taking credit for another person's work: the creator, the thief, and what each one says.",
+  "image": {
+    "file": "images/i-made-this.png",
+    "width": 700,
+    "height": 935
+  },
+  "boxes": [
+    {
+      "role": "the creator",
+      "x": 0.01,
+      "y": 0.28,
+      "w": 0.25,
+      "h": 0.1
+    },
+    {
+      "role": "the audience",
+      "x": 0.74,
+      "y": 0.28,
+      "w": 0.25,
+      "h": 0.1
+    },
+    {
+      "role": "the creator's claim",
+      "x": 0.27,
+      "y": 0.04,
+      "w": 0.15,
+      "h": 0.1
+    },
+    {
+      "role": "the thief's claim",
+      "x": 0.525,
+      "y": 0.03,
+      "w": 0.15,
+      "h": 0.1
+    },
+    {
+      "role": "the creator's reply",
+      "x": 0.345,
+      "y": 0.725,
+      "w": 0.15,
+      "h": 0.1
+    }
+  ]
+}

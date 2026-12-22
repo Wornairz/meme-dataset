@@ -1,0 +1,30 @@
+{
+  "name": "I Should Not Have Said That",
+  "aliases": [
+    "hagrid oops",
+    "should not have said that"
+  ],
+  "description": "A large, bearded man with long hair looks tense and worried, as if he has just let out a secret.",
+  "usage": "To realize you blurted out something you should have kept quiet.",
+  "image": {
+    "file": "images/i-should-not-have-said-that.jpg",
+    "width": 625,
+    "height": 465
+  },
+  "boxes": [
+    {
+      "role": "what was said",
+      "x": 0,
+      "y": 0,
+      "w": 1.0,
+      "h": 0.2
+    },
+    {
+      "role": "the regret",
+      "x": 0,
+      "y": 0.8,
+      "w": 1.0,
+      "h": 0.2
+    }
+  ]
+}

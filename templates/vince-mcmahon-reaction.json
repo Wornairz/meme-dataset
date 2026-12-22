@@ -1,0 +1,37 @@
+{
+  "name": "Vince McMahon Reaction",
+  "aliases": [
+    "vince reaction",
+    "growing excitement"
+  ],
+  "description": "Three frames of the same man in an arena crowd: surprised, thrilled, and finally shouting with an open mouth, each next to a blank text column.",
+  "usage": "To rank things by how excited they make you, from interested to overjoyed.",
+  "image": {
+    "file": "images/vince-mcmahon-reaction.jpg",
+    "width": 990,
+    "height": 1024
+  },
+  "boxes": [
+    {
+      "role": "the mild case",
+      "x": 0,
+      "y": 0,
+      "w": 0.495,
+      "h": 0.315
+    },
+    {
+      "role": "the better case",
+      "x": 0,
+      "y": 0.32,
+      "w": 0.495,
+      "h": 0.357
+    },
+    {
+      "role": "the best case",
+      "x": 0,
+      "y": 0.68,
+      "w": 0.495,
+      "h": 0.32
+    }
+  ]
+}

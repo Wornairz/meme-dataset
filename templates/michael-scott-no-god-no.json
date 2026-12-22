@@ -1,0 +1,30 @@
+{
+  "name": "Michael Scott No God No",
+  "aliases": [
+    "no god please no",
+    "michael scott screaming"
+  ],
+  "description": "A man in a suit screams with his mouth wide open in an office.",
+  "usage": "To express horror at an awful event: the bad news on top, the scream below.",
+  "image": {
+    "file": "images/michael-scott-no-god-no.jpg",
+    "width": 1280,
+    "height": 720
+  },
+  "boxes": [
+    {
+      "role": "the horrible news",
+      "x": 0,
+      "y": 0,
+      "w": 1.0,
+      "h": 0.2
+    },
+    {
+      "role": "the scream",
+      "x": 0,
+      "y": 0.8,
+      "w": 1.0,
+      "h": 0.2
+    }
+  ]
+}

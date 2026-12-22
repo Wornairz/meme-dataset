@@ -1,0 +1,23 @@
+{
+  "name": "What Color Do You Want Your Dragon",
+  "aliases": [
+    "red dragon santa",
+    "unrealistic wish"
+  ],
+  "description": "A four-panel comic. A girl asks Santa for a dragon, he tells her to be realistic, she makes a smaller request, and he cheerfully asks what color she wants her dragon.",
+  "usage": "To show someone asking for something far-fetched, then settling for a smaller wish that gets granted in the wrong way.",
+  "image": {
+    "file": "images/what-color-do-you-want-your-dragon.png",
+    "width": 508,
+    "height": 505
+  },
+  "boxes": [
+    {
+      "role": "the girl's modest request",
+      "x": 0.22,
+      "y": 0.505,
+      "w": 0.25,
+      "h": 0.119
+    }
+  ]
+}

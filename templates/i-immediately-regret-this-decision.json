@@ -1,0 +1,30 @@
+{
+  "name": "I Immediately Regret This Decision!",
+  "aliases": [
+    "regret this decision",
+    "burgundy regret"
+  ],
+  "description": "A man in a red jacket and tie looks upward with a startled, regretful face.",
+  "usage": "To describe a choice that goes wrong the moment you make it.",
+  "image": {
+    "file": "images/i-immediately-regret-this-decision.jpg",
+    "width": 1145,
+    "height": 1023
+  },
+  "boxes": [
+    {
+      "role": "the bad decision",
+      "x": 0,
+      "y": 0,
+      "w": 1.0,
+      "h": 0.2
+    },
+    {
+      "role": "the instant regret",
+      "x": 0,
+      "y": 0.8,
+      "w": 1.0,
+      "h": 0.2
+    }
+  ]
+}

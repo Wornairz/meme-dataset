@@ -1,0 +1,37 @@
+{
+  "name": "Are You Two Friends?",
+  "aliases": [
+    "star trek are you two friends",
+    "friends yes no"
+  ],
+  "description": "A scene in three frames: a woman asks a question with a subtitle reading 'Are you two friends?', and two men in uniforms answer 'No' and 'Yes'.",
+  "usage": "To show two people or groups who give opposite answers to the same question: the questioner first, then each answer.",
+  "image": {
+    "file": "images/are-you-two-friends.png",
+    "width": 680,
+    "height": 917
+  },
+  "boxes": [
+    {
+      "role": "the person asking",
+      "x": 0.257,
+      "y": 0.212,
+      "w": 0.6,
+      "h": 0.2
+    },
+    {
+      "role": "the first one answering",
+      "x": 0.062,
+      "y": 0.663,
+      "w": 0.4,
+      "h": 0.2
+    },
+    {
+      "role": "the second one answering",
+      "x": 0.46,
+      "y": 0.69,
+      "w": 0.45,
+      "h": 0.2
+    }
+  ]
+}

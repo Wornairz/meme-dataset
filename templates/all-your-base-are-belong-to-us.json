@@ -1,0 +1,23 @@
+{
+  "name": "All Your Base Are Belong to Us",
+  "aliases": [
+    "all your base",
+    "zero wing"
+  ],
+  "description": "A pixel-art screen from an old video game shows a villain with a cybernetic eye and a dialog box underneath.",
+  "usage": "To write a line of badly translated, overconfident villain speech in the dialog box.",
+  "image": {
+    "file": "images/all-your-base-are-belong-to-us.jpg",
+    "width": 620,
+    "height": 467
+  },
+  "boxes": [
+    {
+      "role": "the villain's line",
+      "x": 0.025,
+      "y": 0.7,
+      "w": 0.95,
+      "h": 0.265
+    }
+  ]
+}

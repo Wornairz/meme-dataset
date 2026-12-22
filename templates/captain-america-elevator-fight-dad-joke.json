@@ -1,0 +1,37 @@
+{
+  "name": "Captain America Elevator Fight Dad Joke",
+  "aliases": [
+    "elevator dad joke",
+    "captain america dad joke"
+  ],
+  "description": "Four film stills from an elevator scene: a hero faces a group of men in suits, they exchange looks, and then a fight breaks out.",
+  "usage": "To tell a short dad-joke dialogue: a question, a puzzled answer, and the punchline.",
+  "image": {
+    "file": "images/captain-america-elevator-fight-dad-joke.jpg",
+    "width": 614,
+    "height": 765
+  },
+  "boxes": [
+    {
+      "role": "the setup question",
+      "x": 0,
+      "y": 0.23,
+      "w": 1.0,
+      "h": 0.1
+    },
+    {
+      "role": "the puzzled reply",
+      "x": 0,
+      "y": 0.57,
+      "w": 0.4,
+      "h": 0.08
+    },
+    {
+      "role": "the punchline",
+      "x": 0.5,
+      "y": 0.56,
+      "w": 0.5,
+      "h": 0.1
+    }
+  ]
+}

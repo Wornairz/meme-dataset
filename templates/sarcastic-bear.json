@@ -1,0 +1,30 @@
+{
+  "name": "Sarcastic Bear",
+  "aliases": [
+    "sarcastic bear",
+    "bear looking up"
+  ],
+  "description": "A brown bear sits among rocks and looks up with its mouth open.",
+  "usage": "To give a sarcastic reply, as if the bear is rolling its eyes: 'oh, I'm so sorry ...'.",
+  "image": {
+    "file": "images/sarcastic-bear.jpg",
+    "width": 660,
+    "height": 495
+  },
+  "boxes": [
+    {
+      "role": "the sarcastic apology",
+      "x": 0,
+      "y": 0,
+      "w": 1.0,
+      "h": 0.2
+    },
+    {
+      "role": "the insulting reason",
+      "x": 0,
+      "y": 0.8,
+      "w": 1.0,
+      "h": 0.2
+    }
+  ]
+}
