@@ -1,0 +1,24 @@
+{
+  "name": "Monkey Puppet",
+  "aliases": [
+    "awkward monkey",
+    "monkey side eye",
+    "monkey looking away"
+  ],
+  "description": "Two shots of a puppet monkey looking sideways with an awkward, nervous expression. The upper part of the image is blank white space.",
+  "usage": "To show someone awkwardly avoiding a situation: the situation is described in the white area above.",
+  "image": {
+    "file": "images/monkey-puppet.jpg",
+    "width": 923,
+    "height": 768
+  },
+  "boxes": [
+    {
+      "role": "the awkward situation to look away from",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.27
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "name": "But That's None Of My Business",
+  "aliases": [
+    "kermit tea",
+    "kermit sipping tea",
+    "none of my business"
+  ],
+  "description": "A green puppet frog sips a cup of tea with a tea bag, looking sideways as if he knows something but says nothing.",
+  "usage": "To make a snarky remark while pretending not to care: the comment on top, 'but that's none of my business' at the bottom.",
+  "image": {
+    "file": "images/but-thats-none-of-my-business.jpg",
+    "width": 600,
+    "height": 600
+  },
+  "boxes": [
+    {
+      "role": "the shady observation",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.2
+    },
+    {
+      "role": "the innocent shrug",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

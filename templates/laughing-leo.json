@@ -1,0 +1,31 @@
+{
+  "name": "Laughing Leo",
+  "aliases": [
+    "django laughing",
+    "leo laughing",
+    "laughing at you"
+  ],
+  "description": "A man in a vest and jacket laughs and holds a glass, with a flower on his lapel and a warm, golden background.",
+  "usage": "To laugh at someone's expense or at an absurd situation.",
+  "image": {
+    "file": "images/laughing-leo.png",
+    "width": 470,
+    "height": 470
+  },
+  "boxes": [
+    {
+      "role": "what he is laughing at",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.17
+    },
+    {
+      "role": "the mocking comment",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

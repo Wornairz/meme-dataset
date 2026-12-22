@@ -1,0 +1,31 @@
+{
+  "name": "Tuxedo Winnie The Pooh",
+  "aliases": [
+    "fancy pooh",
+    "classy pooh",
+    "pooh and tuxedo pooh"
+  ],
+  "description": "Two panels of a cartoon bear. At the top, the bear in his usual red shirt looks plain. Below, he wears a tuxedo and looks smug and refined. The right half of the image is blank for text.",
+  "usage": "To contrast a plain, everyday phrase with a fancier way of saying the same thing.",
+  "image": {
+    "file": "images/tuxedo-winnie-the-pooh.png",
+    "width": 800,
+    "height": 582
+  },
+  "boxes": [
+    {
+      "role": "the plain version",
+      "x": 0.45,
+      "y": 0.02,
+      "w": 0.53,
+      "h": 0.46
+    },
+    {
+      "role": "the fancy version",
+      "x": 0.45,
+      "y": 0.52,
+      "w": 0.53,
+      "h": 0.46
+    }
+  ]
+}

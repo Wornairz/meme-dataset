@@ -1,0 +1,23 @@
+{
+  "name": "Marked Safe From",
+  "aliases": [
+    "safe from today",
+    "facebook safety check"
+  ],
+  "description": "A white image with a small blue flag and the words 'Marked Safe From' and 'Today', like a safety check notification.",
+  "usage": "To joke that you survived or avoided something: put it in the blank.",
+  "image": {
+    "file": "images/marked-safe-from.jpg",
+    "width": 618,
+    "height": 499
+  },
+  "boxes": [
+    {
+      "role": "what you got through",
+      "x": 0.08,
+      "y": 0.52,
+      "w": 0.84,
+      "h": 0.17
+    }
+  ]
+}

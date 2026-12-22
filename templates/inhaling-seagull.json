@@ -1,0 +1,45 @@
+{
+  "name": "Inhaling Seagull",
+  "aliases": [
+    "seagull screaming",
+    "inhale then scream",
+    "escalating seagull"
+  ],
+  "description": "Four stacked photos of a seagull: calm on a railing, beak open, leaning back as it takes in air, and finally shrieking against a red background.",
+  "usage": "To show a reaction that builds slowly into an explosion: four steps from calm to screaming.",
+  "image": {
+    "file": "images/inhaling-seagull.jpg",
+    "width": 1269,
+    "height": 2825
+  },
+  "boxes": [
+    {
+      "role": "the calm start",
+      "x": 0.02,
+      "y": 0.015,
+      "w": 0.96,
+      "h": 0.075
+    },
+    {
+      "role": "the first sign of trouble",
+      "x": 0.02,
+      "y": 0.26,
+      "w": 0.96,
+      "h": 0.07
+    },
+    {
+      "role": "the tension builds",
+      "x": 0.02,
+      "y": 0.515,
+      "w": 0.96,
+      "h": 0.07
+    },
+    {
+      "role": "the explosive outburst",
+      "x": 0.02,
+      "y": 0.76,
+      "w": 0.96,
+      "h": 0.09
+    }
+  ]
+}

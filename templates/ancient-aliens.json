@@ -1,0 +1,31 @@
+{
+  "name": "Ancient Aliens",
+  "aliases": [
+    "history channel guy",
+    "aliens guy",
+    "giorgio tsoukalos"
+  ],
+  "description": "A man with wild hair and a half-smile gestures with both hands as if proposing an outlandish explanation.",
+  "usage": "To give an absurd, far-fetched explanation for something: the topic on top, 'aliens' (or similar) at the bottom.",
+  "image": {
+    "file": "images/ancient-aliens.jpg",
+    "width": 500,
+    "height": 436
+  },
+  "boxes": [
+    {
+      "role": "the mystery to be explained",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.2
+    },
+    {
+      "role": "the ridiculous explanation",
+      "x": 0.03,
+      "y": 0.75,
+      "w": 0.7,
+      "h": 0.2
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "name": "A train hitting a school bus",
+  "aliases": [
+    "train hits bus",
+    "train and bus",
+    "bus before and after"
+  ],
+  "description": "Two photos of a staged crash. In the first, a school bus stops on a railway line with a train behind it. In the second, the locomotive hits the bus.",
+  "usage": "To show an unstoppable force meeting something that thought it was safe: before on top, the impact below.",
+  "image": {
+    "file": "images/a-train-hitting-a-school-bus.png",
+    "width": 920,
+    "height": 1086
+  },
+  "boxes": [
+    {
+      "role": "the calm moment before",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.08
+    },
+    {
+      "role": "the disaster arriving",
+      "x": 0.03,
+      "y": 0.89,
+      "w": 0.94,
+      "h": 0.09
+    }
+  ]
+}

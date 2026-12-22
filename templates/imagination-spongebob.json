@@ -1,0 +1,31 @@
+{
+  "name": "Imagination Spongebob",
+  "aliases": [
+    "spongebob rainbow",
+    "imagination",
+    "spongebob imagination"
+  ],
+  "description": "A cartoon sponge smiles with wide eyes and raised hands under a sparkling rainbow, as if he is dreaming something up.",
+  "usage": "To show an overly optimistic fantasy: the word imagination or the idea on top, what is imagined at the bottom.",
+  "image": {
+    "file": "images/imagination-spongebob.jpg",
+    "width": 500,
+    "height": 366
+  },
+  "boxes": [
+    {
+      "role": "the idea being imagined",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.15
+    },
+    {
+      "role": "the fantasy result",
+      "x": 0.03,
+      "y": 0.82,
+      "w": 0.94,
+      "h": 0.16
+    }
+  ]
+}

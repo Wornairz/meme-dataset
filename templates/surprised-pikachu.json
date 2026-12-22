@@ -1,0 +1,23 @@
+{
+  "name": "Surprised Pikachu",
+  "aliases": [
+    "pikachu shocked",
+    "shocked pikachu"
+  ],
+  "description": "A close-up of a cartoon yellow creature with wide eyes and an open mouth, looking stunned. The top part of the image is blank white space.",
+  "usage": "To feign surprise at an outcome that was completely predictable: describe the setup and the obvious consequence.",
+  "image": {
+    "file": "images/surprised-pikachu.jpg",
+    "width": 1893,
+    "height": 1892
+  },
+  "boxes": [
+    {
+      "role": "the predictable situation and its outcome",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.35
+    }
+  ]
+}

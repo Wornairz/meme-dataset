@@ -1,0 +1,24 @@
+{
+  "name": "The Scroll Of Truth",
+  "aliases": [
+    "scroll of truth",
+    "the scroll of truth",
+    "hand-drawn scroll comic"
+  ],
+  "description": "A four-panel hand-drawn comic. A green character finds a treasure chest in a cave, unrolls a magical scroll, finds it empty, and screams.",
+  "usage": "To set up a grand reveal that ends in disappointment: the scroll shows the shocking or underwhelming truth.",
+  "image": {
+    "file": "images/the-scroll-of-truth.jpg",
+    "width": 1280,
+    "height": 1236
+  },
+  "boxes": [
+    {
+      "role": "what is written on the scroll",
+      "x": 0.18,
+      "y": 0.56,
+      "w": 0.2,
+      "h": 0.3
+    }
+  ]
+}

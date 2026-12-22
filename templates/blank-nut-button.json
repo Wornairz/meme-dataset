@@ -1,0 +1,31 @@
+{
+  "name": "Blank Nut Button",
+  "aliases": [
+    "blue button",
+    "slamming the button",
+    "hand pressing button"
+  ],
+  "description": "A hand rushes in from the right to slam a large blue button against a black background.",
+  "usage": "To show that someone cannot resist pressing a tempting button, usually a bad idea: the situation, then what the button represents.",
+  "image": {
+    "file": "images/blank-nut-button.jpg",
+    "width": 600,
+    "height": 446
+  },
+  "boxes": [
+    {
+      "role": "the tempting situation",
+      "x": 0.03,
+      "y": 0.03,
+      "w": 0.4,
+      "h": 0.4
+    },
+    {
+      "role": "what the button does",
+      "x": 0.12,
+      "y": 0.55,
+      "w": 0.35,
+      "h": 0.22
+    }
+  ]
+}

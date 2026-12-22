@@ -1,0 +1,31 @@
+{
+  "name": "This Is Fine",
+  "aliases": [
+    "this is fine dog",
+    "fire dog",
+    "everything is fine"
+  ],
+  "description": "A cartoon dog in a hat sits calmly at a table with a cup of coffee while the room burns around him, and he says 'This is fine'.",
+  "usage": "To show someone ignoring a growing disaster and pretending everything is okay.",
+  "image": {
+    "file": "images/this-is-fine.jpg",
+    "width": 580,
+    "height": 282
+  },
+  "boxes": [
+    {
+      "role": "the disaster around you",
+      "x": 0.03,
+      "y": 0.03,
+      "w": 0.45,
+      "h": 0.13
+    },
+    {
+      "role": "the denial of the problem",
+      "x": 0.03,
+      "y": 0.84,
+      "w": 0.94,
+      "h": 0.14
+    }
+  ]
+}

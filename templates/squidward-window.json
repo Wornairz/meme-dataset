@@ -1,0 +1,31 @@
+{
+  "name": "Squidward window",
+  "aliases": [
+    "squidward looking out window",
+    "jealous squidward",
+    "spongebob and patrick outside"
+  ],
+  "description": "A grumpy cartoon octopus looks out of a round window with blinds at two friends playing happily outside.",
+  "usage": "To show someone watching others have fun without being included: the watcher on the left, the happy group outside on the right.",
+  "image": {
+    "file": "images/squidward-window.jpg",
+    "width": 598,
+    "height": 420
+  },
+  "boxes": [
+    {
+      "role": "the one watching from inside",
+      "x": 0.02,
+      "y": 0.75,
+      "w": 0.5,
+      "h": 0.22
+    },
+    {
+      "role": "the ones having fun outside",
+      "x": 0.54,
+      "y": 0.75,
+      "w": 0.44,
+      "h": 0.2
+    }
+  ]
+}

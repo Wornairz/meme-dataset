@@ -1,0 +1,31 @@
+{
+  "name": "Evil Kermit",
+  "aliases": [
+    "me to me",
+    "dark kermit",
+    "kermit hood"
+  ],
+  "description": "A green puppet frog faces a darker, hooded version of himself, as if tempting him.",
+  "usage": "To show the inner voice that tempts you into doing the thing you shouldn't.",
+  "image": {
+    "file": "images/evil-kermit.jpg",
+    "width": 700,
+    "height": 325
+  },
+  "boxes": [
+    {
+      "role": "the good thought",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.17
+    },
+    {
+      "role": "the tempting suggestion",
+      "x": 0.03,
+      "y": 0.78,
+      "w": 0.94,
+      "h": 0.2
+    }
+  ]
+}

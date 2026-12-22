@@ -1,0 +1,31 @@
+{
+  "name": "Roll Safe Think About It",
+  "aliases": [
+    "roll safe",
+    "tapping head",
+    "smart guy tapping temple"
+  ],
+  "description": "A smiling man taps his finger against his temple as if he has found a clever trick.",
+  "usage": "To present a 'smart' idea that is actually silly or loophole-based: the problem on top, the cheeky solution at the bottom.",
+  "image": {
+    "file": "images/roll-safe-think-about-it.jpg",
+    "width": 702,
+    "height": 395
+  },
+  "boxes": [
+    {
+      "role": "the problem",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.2
+    },
+    {
+      "role": "the too-clever solution",
+      "x": 0.03,
+      "y": 0.78,
+      "w": 0.94,
+      "h": 0.2
+    }
+  ]
+}

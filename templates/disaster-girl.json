@@ -1,0 +1,30 @@
+{
+  "name": "Disaster Girl",
+  "aliases": [
+    "girl in front of burning house",
+    "smirking girl fire"
+  ],
+  "description": "A little girl turns to the camera with a sly, knowing smile while a house burns behind her and people stand around watching.",
+  "usage": "To admit with a smirk that you are responsible for a mess, or that you are enjoying a chaos you caused.",
+  "image": {
+    "file": "images/disaster-girl.jpg",
+    "width": 500,
+    "height": 375
+  },
+  "boxes": [
+    {
+      "role": "the disaster in the background",
+      "x": 0.02,
+      "y": 0.02,
+      "w": 0.96,
+      "h": 0.2
+    },
+    {
+      "role": "the girl's smug role in it",
+      "x": 0.02,
+      "y": 0.8,
+      "w": 0.5,
+      "h": 0.18
+    }
+  ]
+}

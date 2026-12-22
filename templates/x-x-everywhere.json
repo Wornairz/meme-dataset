@@ -1,0 +1,31 @@
+{
+  "name": "X, X Everywhere",
+  "aliases": [
+    "buzz and woody",
+    "x x everywhere",
+    "buzz lightyear everywhere"
+  ],
+  "description": "Two toy characters side by side: a space ranger with an arm stretched out, showing off something wide, and a cowboy beside him looking worried.",
+  "usage": "To point out that something is absolutely everywhere: 'X' goes at the top, the same word repeated at the bottom.",
+  "image": {
+    "file": "images/x-x-everywhere.jpg",
+    "width": 2118,
+    "height": 1440
+  },
+  "boxes": [
+    {
+      "role": "the thing that is everywhere",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the same thing again, repeated",
+      "x": 0.03,
+      "y": 0.82,
+      "w": 0.94,
+      "h": 0.16
+    }
+  ]
+}

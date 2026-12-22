@@ -1,0 +1,38 @@
+{
+  "name": "Panik Kalm Panik",
+  "aliases": [
+    "panic calm panic",
+    "panik kalm",
+    "three stage panic"
+  ],
+  "description": "Three rows with a blank left side. On the right, a smooth-faced character shows 'Panik' with hands on its head, then 'Kalm' with a relaxed face, then 'Panik' again with a blurred shaking head.",
+  "usage": "To tell a short story of a problem, a false relief and a worse problem.",
+  "image": {
+    "file": "images/panik-kalm-panik.png",
+    "width": 640,
+    "height": 881
+  },
+  "boxes": [
+    {
+      "role": "the first problem",
+      "x": 0.02,
+      "y": 0.02,
+      "w": 0.44,
+      "h": 0.3
+    },
+    {
+      "role": "the reason to relax",
+      "x": 0.02,
+      "y": 0.36,
+      "w": 0.44,
+      "h": 0.3
+    },
+    {
+      "role": "the new, bigger problem",
+      "x": 0.02,
+      "y": 0.7,
+      "w": 0.44,
+      "h": 0.28
+    }
+  ]
+}

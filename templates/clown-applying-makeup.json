@@ -1,0 +1,45 @@
+{
+  "name": "Clown Applying Makeup",
+  "aliases": [
+    "clown makeup",
+    "becoming a clown",
+    "putting on makeup clown"
+  ],
+  "description": "Four photos of a man putting on clown makeup, from bare face to full clown outfit with a red nose and wig. The left side is blank for text.",
+  "usage": "To show how someone gradually becomes a fool through a series of bad decisions.",
+  "image": {
+    "file": "images/clown-applying-makeup.jpg",
+    "width": 750,
+    "height": 798
+  },
+  "boxes": [
+    {
+      "role": "the first small mistake",
+      "x": 0.02,
+      "y": 0.03,
+      "w": 0.52,
+      "h": 0.21
+    },
+    {
+      "role": "a worse choice",
+      "x": 0.02,
+      "y": 0.27,
+      "w": 0.52,
+      "h": 0.21
+    },
+    {
+      "role": "doubling down",
+      "x": 0.02,
+      "y": 0.52,
+      "w": 0.52,
+      "h": 0.22
+    },
+    {
+      "role": "completely committed",
+      "x": 0.02,
+      "y": 0.77,
+      "w": 0.52,
+      "h": 0.21
+    }
+  ]
+}

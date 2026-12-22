@@ -1,0 +1,31 @@
+{
+  "name": "Grant Gustin over grave",
+  "aliases": [
+    "happy at grave",
+    "smiling over grave",
+    "gravestone pose"
+  ],
+  "description": "A man in a dark coat crouches next to a gravestone with fresh earth, smiling and making a peace sign while others stand behind him.",
+  "usage": "To show someone delighted that something ended: the thing buried on the stone, the person celebrating next to it.",
+  "image": {
+    "file": "images/grant-gustin-over-grave.png",
+    "width": 500,
+    "height": 475
+  },
+  "boxes": [
+    {
+      "role": "the thing that died or ended",
+      "x": 0.12,
+      "y": 0.2,
+      "w": 0.24,
+      "h": 0.3
+    },
+    {
+      "role": "the person who is glad about it",
+      "x": 0.52,
+      "y": 0.62,
+      "w": 0.3,
+      "h": 0.22
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "name": "Futurama Fry",
+  "aliases": [
+    "not sure if",
+    "fry squint",
+    "suspicious fry"
+  ],
+  "description": "A cartoon young man with orange hair squints with narrowed eyes, unsure whether to believe something.",
+  "usage": "To express doubt between two possibilities, usually 'Not sure if X or Y'.",
+  "image": {
+    "file": "images/futurama-fry.jpg",
+    "width": 552,
+    "height": 414
+  },
+  "boxes": [
+    {
+      "role": "the first possibility",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.22
+    },
+    {
+      "role": "the second possibility",
+      "x": 0.03,
+      "y": 0.78,
+      "w": 0.94,
+      "h": 0.2
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "name": "This Is Where I'd Put My Trophy If I Had One",
+  "aliases": [
+    "trophy",
+    "if i had one",
+    "empty pedestal"
+  ],
+  "description": "A cartoon man points proudly at an empty pedestal under a spotlight in a hall, then shouts in the second panel.",
+  "usage": "To brag about something you do not actually have: the thing you would place on the pedestal, then the sad 'if I had one'.",
+  "image": {
+    "file": "images/this-is-where-id-put-my-trophy.jpg",
+    "width": 300,
+    "height": 418
+  },
+  "boxes": [
+    {
+      "role": "what you would show off",
+      "x": 0.02,
+      "y": 0.02,
+      "w": 0.96,
+      "h": 0.1
+    },
+    {
+      "role": "the sad truth that you don't have it",
+      "x": 0.02,
+      "y": 0.88,
+      "w": 0.96,
+      "h": 0.1
+    }
+  ]
+}

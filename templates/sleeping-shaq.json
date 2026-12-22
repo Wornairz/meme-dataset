@@ -1,0 +1,31 @@
+{
+  "name": "Sleeping Shaq",
+  "aliases": [
+    "i sleep real shit",
+    "sleeping man",
+    "shaq sleep"
+  ],
+  "description": "Two photos of a sleeping man. In the first, he is calm and the words 'i sleep' appear. In the second, an overexposed, intense version has the words 'real shit'. The left half is blank white space.",
+  "usage": "To contrast something that gets no reaction with something that gets an extreme reaction.",
+  "image": {
+    "file": "images/sleeping-shaq.jpg",
+    "width": 640,
+    "height": 631
+  },
+  "boxes": [
+    {
+      "role": "the thing that gets a calm response",
+      "x": 0.02,
+      "y": 0.02,
+      "w": 0.45,
+      "h": 0.43
+    },
+    {
+      "role": "the thing that triggers an intense reaction",
+      "x": 0.02,
+      "y": 0.52,
+      "w": 0.45,
+      "h": 0.45
+    }
+  ]
+}

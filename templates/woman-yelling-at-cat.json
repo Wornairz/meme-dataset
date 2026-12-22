@@ -1,0 +1,31 @@
+{
+  "name": "Woman Yelling At Cat",
+  "aliases": [
+    "woman yelling at cat",
+    "smudge the cat",
+    "cat at the dinner table"
+  ],
+  "description": "Left: a woman in a dark top points and shouts with a tearful face while another woman holds her back. Right: a white cat with a confused look sits at a table in front of a plate of salad.",
+  "usage": "To show an angry accusation on one side and a calm, unbothered reaction on the other.",
+  "image": {
+    "file": "images/woman-yelling-at-cat.jpg",
+    "width": 680,
+    "height": 438
+  },
+  "boxes": [
+    {
+      "role": "the angry accuser",
+      "x": 0.02,
+      "y": 0.01,
+      "w": 0.46,
+      "h": 0.19
+    },
+    {
+      "role": "the unimpressed target (the cat)",
+      "x": 0.52,
+      "y": 0.01,
+      "w": 0.46,
+      "h": 0.19
+    }
+  ]
+}

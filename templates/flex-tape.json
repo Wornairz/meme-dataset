@@ -1,0 +1,38 @@
+{
+  "name": "Flex Tape",
+  "aliases": [
+    "flex seal",
+    "slapping tape",
+    "that's a lot of damage"
+  ],
+  "description": "Two shots from an ad: a salesman gestures next to a product, and a hand slaps a patch over a leaking container full of water.",
+  "usage": "To show an overconfident quick fix for a big problem.",
+  "image": {
+    "file": "images/flex-tape.png",
+    "width": 510,
+    "height": 572
+  },
+  "boxes": [
+    {
+      "role": "the huge problem",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.1
+    },
+    {
+      "role": "the quick fix",
+      "x": 0.03,
+      "y": 0.52,
+      "w": 0.94,
+      "h": 0.1
+    },
+    {
+      "role": "the bold promise that it works",
+      "x": 0.03,
+      "y": 0.88,
+      "w": 0.94,
+      "h": 0.1
+    }
+  ]
+}

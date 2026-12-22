@@ -1,0 +1,31 @@
+{
+  "name": "Always Has Been",
+  "aliases": [
+    "wait its all x",
+    "astronaut gun",
+    "wait it's all"
+  ],
+  "description": "Two astronauts in space in front of the Earth. One looks at the planet in surprise while the other points a gun at him from behind.",
+  "usage": "For a sudden discovery that something was always the case: the shocked question first, then the deadpan answer.",
+  "image": {
+    "file": "images/always-has-been.png",
+    "width": 960,
+    "height": 540
+  },
+  "boxes": [
+    {
+      "role": "the shocked realization",
+      "x": 0.08,
+      "y": 0.15,
+      "w": 0.36,
+      "h": 0.3
+    },
+    {
+      "role": "the calm confirmation 'always has been'",
+      "x": 0.5,
+      "y": 0.05,
+      "w": 0.27,
+      "h": 0.25
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "name": "Buff Doge vs. Cheems",
+  "aliases": [
+    "swole doge vs cheems",
+    "strong doge weak doge",
+    "doge then and now"
+  ],
+  "description": "A very muscular dog on the left and a small, sad-looking dog on the right, both on a white background.",
+  "usage": "To compare something strong, past or idealized with a weak, present or modest version of the same thing.",
+  "image": {
+    "file": "images/buff-doge-vs-cheems.png",
+    "width": 937,
+    "height": 720
+  },
+  "boxes": [
+    {
+      "role": "the strong or past version",
+      "x": 0.03,
+      "y": 0.75,
+      "w": 0.4,
+      "h": 0.22
+    },
+    {
+      "role": "the weak or present version",
+      "x": 0.55,
+      "y": 0.75,
+      "w": 0.43,
+      "h": 0.22
+    }
+  ]
+}

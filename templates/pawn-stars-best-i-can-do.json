@@ -1,0 +1,30 @@
+{
+  "name": "Pawn Stars Best I Can Do",
+  "aliases": [
+    "best i can do",
+    "pawn shop"
+  ],
+  "description": "Two men in black shirts stand behind a counter in a shop, one with a firm, regretful face as if he is about to give a low offer.",
+  "usage": "To show someone being stubborn in a negotiation: the request on top, the unmoving offer at the bottom.",
+  "image": {
+    "file": "images/pawn-stars-best-i-can-do.jpg",
+    "width": 624,
+    "height": 352
+  },
+  "boxes": [
+    {
+      "role": "what the customer asks for",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.15
+    },
+    {
+      "role": "the lowball answer 'best I can do'",
+      "x": 0.03,
+      "y": 0.82,
+      "w": 0.94,
+      "h": 0.15
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "name": "Is This A Pigeon",
+  "aliases": [
+    "butterfly guy",
+    "is this a butterfly",
+    "anime guy butterfly"
+  ],
+  "description": "An anime-style young man with glasses holds his hand out towards a butterfly and asks about it, as if he cannot tell what it is.",
+  "usage": "To show someone who misreads or misnames something: the observer, the thing, and the wrong question.",
+  "image": {
+    "file": "images/is-this-a-pigeon.jpg",
+    "width": 1587,
+    "height": 1425
+  },
+  "boxes": [
+    {
+      "role": "the person misreading things",
+      "x": 0.03,
+      "y": 0.72,
+      "w": 0.3,
+      "h": 0.23
+    },
+    {
+      "role": "the thing being misidentified",
+      "x": 0.72,
+      "y": 0.03,
+      "w": 0.26,
+      "h": 0.28
+    },
+    {
+      "role": "the wrong question",
+      "x": 0.35,
+      "y": 0.85,
+      "w": 0.6,
+      "h": 0.13
+    }
+  ]
+}

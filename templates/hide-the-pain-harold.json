@@ -1,0 +1,31 @@
+{
+  "name": "Hide the Pain Harold",
+  "aliases": [
+    "harold",
+    "smiling through the pain",
+    "stock photo grandpa"
+  ],
+  "description": "Two photos of an older man at a laptop with a mug: in the first he smiles, in the second he smiles with tired, teary eyes.",
+  "usage": "To show someone smiling to hide discomfort: the situation, then the forced smile.",
+  "image": {
+    "file": "images/hide-the-pain-harold.jpg",
+    "width": 480,
+    "height": 601
+  },
+  "boxes": [
+    {
+      "role": "the situation causing pain",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.55,
+      "h": 0.2
+    },
+    {
+      "role": "the forced smile",
+      "x": 0.03,
+      "y": 0.52,
+      "w": 0.55,
+      "h": 0.2
+    }
+  ]
+}

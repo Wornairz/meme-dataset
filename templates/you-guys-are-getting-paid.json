@@ -1,0 +1,31 @@
+{
+  "name": "You Guys are Getting Paid",
+  "aliases": [
+    "are you getting paid",
+    "wait they pay you",
+    "confused teen"
+  ],
+  "description": "A teenage boy with a puzzled frown looks off camera while standing in front of a bus with a large logo.",
+  "usage": "To react in surprise to something others take for granted, like a perk or an unexpected rule.",
+  "image": {
+    "file": "images/you-guys-are-getting-paid.png",
+    "width": 520,
+    "height": 358
+  },
+  "boxes": [
+    {
+      "role": "the thing others take for granted",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.15
+    },
+    {
+      "role": "the confused question",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.17
+    }
+  ]
+}

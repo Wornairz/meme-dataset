@@ -1,0 +1,38 @@
+{
+  "name": "Bike Fall",
+  "aliases": [
+    "bike stick",
+    "guy puts stick in wheel",
+    "bicycle accident"
+  ],
+  "description": "A comic in three panels: a cyclist rides happily, then pokes a stick into his own front wheel, and then crashes to the ground.",
+  "usage": "To show someone who causes their own problem and then blames someone else.",
+  "image": {
+    "file": "images/bike-fall.jpg",
+    "width": 500,
+    "height": 680
+  },
+  "boxes": [
+    {
+      "role": "the cyclist (the person)",
+      "x": 0.05,
+      "y": 0.02,
+      "w": 0.9,
+      "h": 0.09
+    },
+    {
+      "role": "the stick they put in their own wheel",
+      "x": 0.05,
+      "y": 0.38,
+      "w": 0.38,
+      "h": 0.1
+    },
+    {
+      "role": "the fall they blame on others",
+      "x": 0.1,
+      "y": 0.7,
+      "w": 0.5,
+      "h": 0.08
+    }
+  ]
+}

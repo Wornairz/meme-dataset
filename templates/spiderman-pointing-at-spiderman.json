@@ -1,0 +1,31 @@
+{
+  "name": "Spiderman Pointing At Spiderman",
+  "aliases": [
+    "spiderman meme",
+    "two spidermen",
+    "pointing spidermen"
+  ],
+  "description": "Two cartoon heroes in red-and-blue suits point at each other in a street, as if each is blaming or recognizing the other.",
+  "usage": "To show two similar things, people or groups accusing or mistaking each other.",
+  "image": {
+    "file": "images/spiderman-pointing-at-spiderman.jpg",
+    "width": 800,
+    "height": 450
+  },
+  "boxes": [
+    {
+      "role": "the first one pointing",
+      "x": 0.02,
+      "y": 0.01,
+      "w": 0.38,
+      "h": 0.1
+    },
+    {
+      "role": "the one pointing back",
+      "x": 0.52,
+      "y": 0.01,
+      "w": 0.4,
+      "h": 0.08
+    }
+  ]
+}

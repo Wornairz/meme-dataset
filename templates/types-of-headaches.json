@@ -1,0 +1,23 @@
+{
+  "name": "Types of Headaches",
+  "aliases": [
+    "headache types",
+    "four headaches"
+  ],
+  "description": "A chart titled 'Types of Headaches' with four side-view heads. Migraine, hypertension and stress have red areas on different parts, and the fourth has a fully red head.",
+  "usage": "To rank different troubles by describing the worst one as the last, fully red head.",
+  "image": {
+    "file": "images/types-of-headaches.jpg",
+    "width": 483,
+    "height": 497
+  },
+  "boxes": [
+    {
+      "role": "the worst kind of headache",
+      "x": 0.5,
+      "y": 0.64,
+      "w": 0.45,
+      "h": 0.08
+    }
+  ]
+}

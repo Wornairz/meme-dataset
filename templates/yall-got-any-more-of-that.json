@@ -1,0 +1,31 @@
+{
+  "name": "Y'all Got Any More Of That",
+  "aliases": [
+    "any more of that",
+    "tired man hoodie",
+    "y'all got any more"
+  ],
+  "description": "A weary, anxious-looking man in a red knit hat and a hooded jacket stares into the camera, as if asking for more of something he needs.",
+  "usage": "To show someone desperately craving more of something they shouldn't want: the thing at the top, the plea at the bottom.",
+  "image": {
+    "file": "images/yall-got-any-more-of-that.jpg",
+    "width": 600,
+    "height": 471
+  },
+  "boxes": [
+    {
+      "role": "what the character wants",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.2
+    },
+    {
+      "role": "the desperate request",
+      "x": 0.03,
+      "y": 0.78,
+      "w": 0.94,
+      "h": 0.2
+    }
+  ]
+}

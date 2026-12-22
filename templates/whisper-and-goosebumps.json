@@ -1,0 +1,31 @@
+{
+  "name": "Whisper and Goosebumps",
+  "aliases": [
+    "whisper goosebumps",
+    "ear whisper",
+    "skin reaction"
+  ],
+  "description": "Top: a close-up of a mouth whispering into an ear. Bottom: a close-up of arm skin with goosebumps.",
+  "usage": "To describe something that gives you shivers: the thing whispered, and how your body reacts.",
+  "image": {
+    "file": "images/whisper-and-goosebumps.jpg",
+    "width": 600,
+    "height": 600
+  },
+  "boxes": [
+    {
+      "role": "what is being whispered",
+      "x": 0.03,
+      "y": 0.43,
+      "w": 0.94,
+      "h": 0.1
+    },
+    {
+      "role": "the physical reaction",
+      "x": 0.03,
+      "y": 0.85,
+      "w": 0.94,
+      "h": 0.12
+    }
+  ]
+}

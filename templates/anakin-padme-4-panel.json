@@ -1,0 +1,38 @@
+{
+  "name": "Anakin Padme 4 Panel",
+  "aliases": [
+    "for the better right",
+    "anakin and padme",
+    "for the better"
+  ],
+  "description": "Four close-ups in a field: a young man with a serious look, a smiling woman, the man again, and the woman now worried.",
+  "usage": "To show one person with a questionable plan, another person hopefully agreeing, and then a silent doubt.",
+  "image": {
+    "file": "images/anakin-padme-4-panel.png",
+    "width": 768,
+    "height": 768
+  },
+  "boxes": [
+    {
+      "role": "the first person's plan",
+      "x": 0.02,
+      "y": 0.02,
+      "w": 0.46,
+      "h": 0.12
+    },
+    {
+      "role": "the hopeful question",
+      "x": 0.52,
+      "y": 0.4,
+      "w": 0.46,
+      "h": 0.09
+    },
+    {
+      "role": "the same question, now worried",
+      "x": 0.52,
+      "y": 0.89,
+      "w": 0.46,
+      "h": 0.1
+    }
+  ]
+}

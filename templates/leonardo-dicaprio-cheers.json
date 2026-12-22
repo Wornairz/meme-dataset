@@ -1,0 +1,31 @@
+{
+  "name": "Leonardo DiCaprio Cheers",
+  "aliases": [
+    "gatsby toast",
+    "cheers",
+    "toasting man"
+  ],
+  "description": "A man in a tuxedo smiles and lifts a glass towards the camera in a toast, with party lights in the background.",
+  "usage": "To celebrate something with a knowing smile, or to toast to a shared situation.",
+  "image": {
+    "file": "images/leonardo-dicaprio-cheers.jpg",
+    "width": 600,
+    "height": 400
+  },
+  "boxes": [
+    {
+      "role": "what we are toasting",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the punchline of the toast",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

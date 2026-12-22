@@ -1,0 +1,23 @@
+{
+  "name": "Bernie I Am Once Again Asking For Your Support",
+  "aliases": [
+    "bernie sanders asking",
+    "i am once again asking"
+  ],
+  "description": "An older man with white hair in a thick winter coat speaks to the camera outdoors. A subtitle already reads 'I am once again asking'.",
+  "usage": "To finish the sentence with whatever you are begging for, as if you were making a public plea.",
+  "image": {
+    "file": "images/bernie-i-am-once-again-asking.jpg",
+    "width": 750,
+    "height": 750
+  },
+  "boxes": [
+    {
+      "role": "what is being asked for",
+      "x": 0.1,
+      "y": 0.86,
+      "w": 0.8,
+      "h": 0.12
+    }
+  ]
+}

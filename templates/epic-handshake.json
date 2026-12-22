@@ -1,0 +1,38 @@
+{
+  "name": "Epic Handshake",
+  "aliases": [
+    "arm wrestling handshake",
+    "predator handshake",
+    "two arms shaking"
+  ],
+  "description": "A painting-style close-up of two strong arms clasping hands in the air: one in a pale sleeve on the left, one in a red sleeve on the right.",
+  "usage": "To show two different groups that agree on one thing despite their differences.",
+  "image": {
+    "file": "images/epic-handshake.jpg",
+    "width": 900,
+    "height": 645
+  },
+  "boxes": [
+    {
+      "role": "the first group",
+      "x": 0.01,
+      "y": 0.22,
+      "w": 0.27,
+      "h": 0.3
+    },
+    {
+      "role": "the second group",
+      "x": 0.68,
+      "y": 0.2,
+      "w": 0.3,
+      "h": 0.3
+    },
+    {
+      "role": "what they agree on",
+      "x": 0.35,
+      "y": 0.62,
+      "w": 0.3,
+      "h": 0.28
+    }
+  ]
+}
