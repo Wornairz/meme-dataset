@@ -2,10 +2,12 @@
   "name": "It's A Trap!",
   "aliases": [
     "admiral ackbar",
+    "ackbar",
+    "it's a trap",
     "trap"
   ],
   "description": "An alien officer with a big domed head and large eyes, in a white uniform, looks alarmed.",
-  "usage": "To warn that something is a trap: the thing that looks tempting on top, the warning below.",
+  "usage": "To call out a trap of any kind: an offer that is too good, a trick question, a setup you can see coming.",
   "image": {
     "file": "images/its-a-trap.jpg",
     "width": 277,
@@ -13,7 +15,7 @@
   },
   "boxes": [
     {
-      "role": "the tempting offer",
+      "role": "the trap that looks harmless or tempting",
       "x": 0,
       "y": 0,
       "w": 1.0,

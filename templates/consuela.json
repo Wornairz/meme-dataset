@@ -5,7 +5,7 @@
     "no no no consuela"
   ],
   "description": "A cartoon housekeeper in a pink uniform and yellow gloves talks on a phone.",
-  "usage": "To reply with a dismissive, silly phrase about something nobody wants to do.",
+  "usage": "To refuse politely but stubbornly, over and over: 'No, no, no...'.",
   "image": {
     "file": "images/consuela.jpg",
     "width": 480,
@@ -13,14 +13,14 @@
   },
   "boxes": [
     {
-      "role": "the setup",
+      "role": "the request",
       "x": 0.03,
       "y": 0.02,
       "w": 0.94,
       "h": 0.18
     },
     {
-      "role": "the punchline",
+      "role": "the stubborn refusal",
       "x": 0.03,
       "y": 0.8,
       "w": 0.94,

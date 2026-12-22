@@ -4,8 +4,8 @@
     "crashed truck",
     "truck okay"
   ],
-  "description": "A white box truck sits in a field with its front smashed in.",
-  "usage": "To show something that has been visibly broken but is 'fine'.",
+  "description": "A white box truck whose tilted cab and open door look like the resigned 'okay' rage face.",
+  "usage": "To accept something disappointing with resignation: 'Okay...'.",
   "image": {
     "file": "images/okay-truck.jpg",
     "width": 300,
@@ -13,14 +13,14 @@
   },
   "boxes": [
     {
-      "role": "the situation",
+      "role": "the disappointing news",
       "x": 0.03,
       "y": 0.02,
       "w": 0.94,
       "h": 0.18
     },
     {
-      "role": "the 'okay' remark",
+      "role": "the resigned 'okay'",
       "x": 0.03,
       "y": 0.8,
       "w": 0.94,

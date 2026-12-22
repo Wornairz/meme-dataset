@@ -5,7 +5,7 @@
     "you merely adopted the dark"
   ],
   "description": "A masked man in a dark place, only his eyes and the mask visible.",
-  "usage": "To announce a confident, villainous statement about a group.",
+  "usage": "To grant someone mock-solemn permission, riffing on the villain's line 'You have my permission to die'.",
   "image": {
     "file": "images/permission-bane.jpg",
     "width": 500,
@@ -13,14 +13,14 @@
   },
   "boxes": [
     {
-      "role": "the claim",
+      "role": "the situation",
       "x": 0.03,
       "y": 0.02,
       "w": 0.94,
       "h": 0.18
     },
     {
-      "role": "the villain's twist",
+      "role": "the permission granted",
       "x": 0.03,
       "y": 0.8,
       "w": 0.94,
