@@ -14,7 +14,7 @@ index.html                    # form to add and edit memes
 
 ## Adding or editing a meme
 
-Download `index.html` and open it in your browser: there is nothing to install. The data format and the details are in [CONTRIBUTING.md](CONTRIBUTING.md).
+Use the [meme form](https://wornairz.github.io/meme-dataset/): there is nothing to install. The data format and the details are in [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## License
 

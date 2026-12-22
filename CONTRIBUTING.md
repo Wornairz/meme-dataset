@@ -2,7 +2,7 @@
 
 ## With the form
 
-1. Download `index.html` and open it in your browser.
+1. Open the [meme form](https://wornairz.github.io/meme-dataset/).
 2. Paste a [GitHub token](https://github.com/settings/personal-access-tokens/new) limited to this repository, with **Contents** and **Pull requests** read and write permissions. It is stored only in your browser.
 3. Choose "Add a new meme" or a meme to edit, fill in the fields and say where the text goes.
 4. Press the button: it opens a pull request, to be reviewed and merged.
