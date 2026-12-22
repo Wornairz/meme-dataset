@@ -1,0 +1,30 @@
+{
+  "name": "Member Berries",
+  "aliases": [
+    "member when",
+    "i member"
+  ],
+  "description": "A short cartoon clip of a cluster of purple berries with faces, speaking in a classroom.",
+  "usage": "To bring up a fond memory: 'Member when ...?'.",
+  "image": {
+    "file": "images/member-berries.gif",
+    "width": 455,
+    "height": 262
+  },
+  "boxes": [
+    {
+      "role": "the memory",
+      "x": 0,
+      "y": 0,
+      "w": 1.0,
+      "h": 0.2
+    },
+    {
+      "role": "the berries' comment",
+      "x": 0,
+      "y": 0.8,
+      "w": 1.0,
+      "h": 0.19999999999999996
+    }
+  ]
+}

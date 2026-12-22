@@ -1,0 +1,30 @@
+{
+  "name": "Shut Up And Take My Money",
+  "aliases": [
+    "fry take my money",
+    "take my money"
+  ],
+  "description": "A short cartoon clip of a young man with orange hair shouting with his mouth open and his eyes wide.",
+  "usage": "To say that you immediately want to buy something.",
+  "image": {
+    "file": "images/shut-up-and-take-my-money.gif",
+    "width": 628,
+    "height": 360
+  },
+  "boxes": [
+    {
+      "role": "the amazing product",
+      "x": 0,
+      "y": 0,
+      "w": 1.0,
+      "h": 0.2
+    },
+    {
+      "role": "the shout of desire",
+      "x": 0,
+      "y": 0.8,
+      "w": 1.0,
+      "h": 0.19999999999999996
+    }
+  ]
+}

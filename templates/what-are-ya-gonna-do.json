@@ -1,0 +1,30 @@
+{
+  "name": "What Are Ya Gonna Do?",
+  "aliases": [
+    "what are you gonna do about it",
+    "bedroom monster talk"
+  ],
+  "description": "A short cartoon clip: a boy talks to a hairy old creature leaning on a cane in a bedroom, ending with a shrug.",
+  "usage": "To describe a helpless situation that nobody can fix: 'What are ya gonna do?'.",
+  "image": {
+    "file": "images/what-are-ya-gonna-do.gif",
+    "width": 320,
+    "height": 180
+  },
+  "boxes": [
+    {
+      "role": "the situation",
+      "x": 0,
+      "y": 0,
+      "w": 1.0,
+      "h": 0.2
+    },
+    {
+      "role": "the shrug",
+      "x": 0,
+      "y": 0.8,
+      "w": 1.0,
+      "h": 0.19999999999999996
+    }
+  ]
+}

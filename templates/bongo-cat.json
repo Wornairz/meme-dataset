@@ -1,0 +1,30 @@
+{
+  "name": "Bongo Cat",
+  "aliases": [
+    "bongo cat drumming",
+    "cat drumming on table"
+  ],
+  "description": "An animation of a white cartoon cat that raises its paws and drums on a table, next to a blank column for text.",
+  "usage": "To show eager, rhythmic celebration: what goes on beside the cat's two poses.",
+  "image": {
+    "file": "images/bongo-cat.gif",
+    "width": 986,
+    "height": 986
+  },
+  "boxes": [
+    {
+      "role": "the first pose",
+      "x": 0,
+      "y": 0,
+      "w": 0.48,
+      "h": 0.5
+    },
+    {
+      "role": "the second pose",
+      "x": 0,
+      "y": 0.5,
+      "w": 0.48,
+      "h": 0.5
+    }
+  ]
+}
