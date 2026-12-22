@@ -1,0 +1,30 @@
+{
+  "name": "Mozart Not Sure",
+  "aliases": [
+    "mozart",
+    "skeptical mozart"
+  ],
+  "description": "A painted portrait of a man with a powdered wig and a red coat, who looks unsure.",
+  "usage": "To voice a cultured doubt about something.",
+  "image": {
+    "file": "images/mozart-not-sure.jpg",
+    "width": 500,
+    "height": 520
+  },
+  "boxes": [
+    {
+      "role": "the claim",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the doubt",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

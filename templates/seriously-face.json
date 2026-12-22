@@ -1,0 +1,30 @@
+{
+  "name": "Seriously Face",
+  "aliases": [
+    "are you serious",
+    "are you kidding me"
+  ],
+  "description": "A black and white drawing of a man with a raised eyebrow and a goatee frowning at the viewer.",
+  "usage": "To react in disbelief: 'Seriously?!'.",
+  "image": {
+    "file": "images/seriously-face.jpg",
+    "width": 500,
+    "height": 479
+  },
+  "boxes": [
+    {
+      "role": "the absurd claim",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the disbelief",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

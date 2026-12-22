@@ -1,0 +1,30 @@
+{
+  "name": "Chainsaw Bear",
+  "aliases": [
+    "polar bear chainsaw",
+    "bear with chainsaw"
+  ],
+  "description": "A polar bear stands upright holding a chainsaw in a rocky landscape.",
+  "usage": "To make a joke about overdoing something that was already extreme.",
+  "image": {
+    "file": "images/chainsaw-bear.jpg",
+    "width": 403,
+    "height": 403
+  },
+  "boxes": [
+    {
+      "role": "the setup",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the punchline",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

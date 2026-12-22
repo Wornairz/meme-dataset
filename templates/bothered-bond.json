@@ -1,0 +1,30 @@
+{
+  "name": "Bothered Bond",
+  "aliases": [
+    "bond annoyed",
+    "annoyed agent"
+  ],
+  "description": "A man in a dark shirt stares at something off-screen with a serious, bothered look.",
+  "usage": "To show annoyance at someone's behaviour.",
+  "image": {
+    "file": "images/bothered-bond.jpg",
+    "width": 420,
+    "height": 439
+  },
+  "boxes": [
+    {
+      "role": "what is annoying him",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the dry reaction",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

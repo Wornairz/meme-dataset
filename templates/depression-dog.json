@@ -1,0 +1,30 @@
+{
+  "name": "Depression Dog",
+  "aliases": [
+    "sad brown dog",
+    "gloomy dog"
+  ],
+  "description": "A dog's head with droopy ears and a sad look, centered in a dark vignette.",
+  "usage": "To express sadness about an everyday thing.",
+  "image": {
+    "file": "images/depression-dog.jpg",
+    "width": 500,
+    "height": 500
+  },
+  "boxes": [
+    {
+      "role": "the setup",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the punchline",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

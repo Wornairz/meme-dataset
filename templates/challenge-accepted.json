@@ -1,0 +1,29 @@
+{
+  "name": "Challenge Accepted",
+  "aliases": [
+    "challenge accepted rage face"
+  ],
+  "description": "A hand-drawn face with a smug, determined half-smile and a raised eyebrow.",
+  "usage": "To take up a dare in a confident way.",
+  "image": {
+    "file": "images/challenge-accepted.jpg",
+    "width": 400,
+    "height": 300
+  },
+  "boxes": [
+    {
+      "role": "the dare",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the answer",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

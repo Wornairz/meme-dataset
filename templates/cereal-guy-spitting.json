@@ -1,0 +1,30 @@
+{
+  "name": "Cereal Guy Spitting",
+  "aliases": [
+    "cereal guy spit",
+    "spit take"
+  ],
+  "description": "A line drawing of a man spraying his cereal out of his mouth over a table.",
+  "usage": "To react with shock to something he heard while eating.",
+  "image": {
+    "file": "images/cereal-guy-spitting.jpg",
+    "width": 278,
+    "height": 181
+  },
+  "boxes": [
+    {
+      "role": "what he heard",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the spit-take",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

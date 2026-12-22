@@ -1,0 +1,30 @@
+{
+  "name": "Surprised Frodo",
+  "aliases": [
+    "frodo shocked",
+    "frodo wide eyes"
+  ],
+  "description": "A young man with curly hair stares ahead with big blue eyes, surprised and slightly scared.",
+  "usage": "To show alarmed surprise at an unexpected turn of events.",
+  "image": {
+    "file": "images/surprised-frodo.jpg",
+    "width": 500,
+    "height": 341
+  },
+  "boxes": [
+    {
+      "role": "the surprising situation",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the shocked reaction",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "name": "Rarity",
+  "aliases": [
+    "my little pony rarity",
+    "white pony"
+  ],
+  "description": "A white pony with a curled purple mane stands in a graceful pose.",
+  "usage": "To make a dramatic, fancy remark.",
+  "image": {
+    "file": "images/rarity.jpg",
+    "width": 430,
+    "height": 303
+  },
+  "boxes": [
+    {
+      "role": "the setup",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the punchline",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

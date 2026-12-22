@@ -1,0 +1,30 @@
+{
+  "name": "Jersey Santa",
+  "aliases": [
+    "muscle santa",
+    "buff santa"
+  ],
+  "description": "A muscular man in a Santa hat and red vest flexes his arm on a red background.",
+  "usage": "To make a holiday joke with a lot of swagger.",
+  "image": {
+    "file": "images/jersey-santa.jpg",
+    "width": 500,
+    "height": 500
+  },
+  "boxes": [
+    {
+      "role": "the setup",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the punchline",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "name": "Ceiling Cat",
+  "aliases": [
+    "ceiling cat",
+    "watching you cat"
+  ],
+  "description": "A ginger cat peeks through a hole in a ceiling with wide eyes.",
+  "usage": "To say something about being watched or a secret observer.",
+  "image": {
+    "file": "images/ceiling-cat.jpg",
+    "width": 320,
+    "height": 320
+  },
+  "boxes": [
+    {
+      "role": "the observation",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the watchful punchline",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

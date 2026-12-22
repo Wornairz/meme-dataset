@@ -1,0 +1,30 @@
+{
+  "name": "Merida Brave",
+  "aliases": [
+    "brave merida",
+    "redhead archer"
+  ],
+  "description": "A cartoon girl with wild red hair holds a bow and stands in front of mountains.",
+  "usage": "To declare you can do something yourself.",
+  "image": {
+    "file": "images/merida-brave.jpg",
+    "width": 493,
+    "height": 414
+  },
+  "boxes": [
+    {
+      "role": "the setup",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the punchline",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

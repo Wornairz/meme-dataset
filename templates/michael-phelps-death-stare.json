@@ -1,0 +1,30 @@
+{
+  "name": "Michael Phelps Death Stare",
+  "aliases": [
+    "phelps stare",
+    "swimmer stare"
+  ],
+  "description": "A swimmer in a hooded jacket glares forward in an arena.",
+  "usage": "To glare at someone who is being annoying.",
+  "image": {
+    "file": "images/michael-phelps-death-stare.jpg",
+    "width": 320,
+    "height": 334
+  },
+  "boxes": [
+    {
+      "role": "what annoys him",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the death stare",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

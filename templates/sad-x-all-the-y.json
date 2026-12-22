@@ -1,0 +1,29 @@
+{
+  "name": "Sad X All The Y",
+  "aliases": [
+    "sad all the things"
+  ],
+  "description": "A hand-drawn character slumps with a sad face, a variation on 'X all the Y' with a gloomy tone.",
+  "usage": "To say that you want to cry over every task: 'Sad X all the Y'.",
+  "image": {
+    "file": "images/sad-x-all-the-y.jpg",
+    "width": 300,
+    "height": 300
+  },
+  "boxes": [
+    {
+      "role": "the sad verb",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the thing in question",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

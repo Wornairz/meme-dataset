@@ -1,0 +1,30 @@
+{
+  "name": "Angry Koala",
+  "aliases": [
+    "wet koala",
+    "aggressive koala"
+  ],
+  "description": "A soggy koala with its mouth open looks fierce against a leafy background.",
+  "usage": "To show a ridiculous burst of anger from a cute animal.",
+  "image": {
+    "file": "images/angry-koala.jpg",
+    "width": 500,
+    "height": 282
+  },
+  "boxes": [
+    {
+      "role": "the setup",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the punchline",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

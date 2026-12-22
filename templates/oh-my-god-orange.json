@@ -1,0 +1,30 @@
+{
+  "name": "Oh My God, Orange",
+  "aliases": [
+    "hal 9000 orange",
+    "orange screen face"
+  ],
+  "description": "A man's face is lit in orange through a pattern of lines, showing a mix of curiosity and fear.",
+  "usage": "To react to a creepy, unexpected sight.",
+  "image": {
+    "file": "images/oh-my-god-orange.jpg",
+    "width": 400,
+    "height": 280
+  },
+  "boxes": [
+    {
+      "role": "the sight",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the horrified reaction",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

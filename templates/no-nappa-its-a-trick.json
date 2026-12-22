@@ -1,0 +1,30 @@
+{
+  "name": "No Nappa, It's a Trick",
+  "aliases": [
+    "nappa it's a trick",
+    "vegeta nappa"
+  ],
+  "description": "Two anime panels: a spiky-haired warrior shouts in alarm, and a bald giant glares back.",
+  "usage": "To shout a warning that gets ignored: the warning on top, the stubborn answer below.",
+  "image": {
+    "file": "images/no-nappa-its-a-trick.jpg",
+    "width": 500,
+    "height": 806
+  },
+  "boxes": [
+    {
+      "role": "the warning",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the stubborn reply",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

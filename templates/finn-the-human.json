@@ -1,0 +1,30 @@
+{
+  "name": "Finn The Human",
+  "aliases": [
+    "finn adventure time",
+    "finn screaming"
+  ],
+  "description": "A cartoon boy in a white hat screams with a wide-open mouth full of teeth.",
+  "usage": "To show screaming excitement or anger.",
+  "image": {
+    "file": "images/finn-the-human.jpg",
+    "width": 459,
+    "height": 337
+  },
+  "boxes": [
+    {
+      "role": "the event",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the scream",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

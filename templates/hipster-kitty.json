@@ -1,0 +1,30 @@
+{
+  "name": "Hipster Kitty",
+  "aliases": [
+    "hipster cat",
+    "cat in a hoodie with glasses"
+  ],
+  "description": "A cat in round glasses wearing a lilac hood on a yellow background.",
+  "usage": "To make a snobby hipster remark.",
+  "image": {
+    "file": "images/hipster-kitty.jpg",
+    "width": 500,
+    "height": 500
+  },
+  "boxes": [
+    {
+      "role": "the mainstream thing",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the hipster judgment",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "name": "Professor Oak",
+  "aliases": [
+    "oak",
+    "pokemon professor"
+  ],
+  "description": "A cartoon scientist with spiky grey hair and a stern face on a red and blue starburst.",
+  "usage": "To give a wise warning: 'There's a time and a place for everything, but not now'.",
+  "image": {
+    "file": "images/professor-oak.jpg",
+    "width": 259,
+    "height": 194
+  },
+  "boxes": [
+    {
+      "role": "the situation",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the wise warning",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

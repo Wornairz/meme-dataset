@@ -1,0 +1,30 @@
+{
+  "name": "Kyon Facepalm",
+  "aliases": [
+    "anime facepalm",
+    "kyon"
+  ],
+  "description": "A boy with brown hair in a school jacket covers his face with his palm in despair.",
+  "usage": "To show despair at someone else's silly behaviour.",
+  "image": {
+    "file": "images/kyon-face-palm.jpg",
+    "width": 405,
+    "height": 289
+  },
+  "boxes": [
+    {
+      "role": "the silly thing",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the exasperated sigh",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

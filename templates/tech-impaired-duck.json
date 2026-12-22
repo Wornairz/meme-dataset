@@ -1,0 +1,30 @@
+{
+  "name": "Tech Impaired Duck",
+  "aliases": [
+    "duck technology",
+    "confused duck"
+  ],
+  "description": "A white duck stands on a bright orange and yellow background.",
+  "usage": "To describe being bad with technology.",
+  "image": {
+    "file": "images/tech-impaired-duck.jpg",
+    "width": 500,
+    "height": 500
+  },
+  "boxes": [
+    {
+      "role": "the task",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the confused outcome",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

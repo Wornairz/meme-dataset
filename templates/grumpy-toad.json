@@ -1,0 +1,30 @@
+{
+  "name": "Grumpy Toad",
+  "aliases": [
+    "grumpy frog",
+    "bad-tempered toad"
+  ],
+  "description": "A toad with rough skin sits on the ground and scowls.",
+  "usage": "To complain about something petty.",
+  "image": {
+    "file": "images/grumpy-toad.jpg",
+    "width": 620,
+    "height": 413
+  },
+  "boxes": [
+    {
+      "role": "the setup",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the punchline",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "name": "Art Student Owl",
+  "aliases": [
+    "owl with cigarette",
+    "pretentious owl"
+  ],
+  "description": "An owl with a cigarette in its beak on a multicoloured background.",
+  "usage": "To make a pretentious, artsy remark.",
+  "image": {
+    "file": "images/art-student-owl.jpg",
+    "width": 500,
+    "height": 500
+  },
+  "boxes": [
+    {
+      "role": "the pretentious statement",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the artsy follow-up",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "name": "Monkey Business",
+  "aliases": [
+    "office monkey",
+    "computer monkey"
+  ],
+  "description": "A monkey in a yellow shirt sits at a computer in a cubicle.",
+  "usage": "To make a joke about mindless office work.",
+  "image": {
+    "file": "images/monkey-business.jpg",
+    "width": 469,
+    "height": 469
+  },
+  "boxes": [
+    {
+      "role": "the task",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the monkey's take",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

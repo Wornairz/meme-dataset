@@ -1,0 +1,30 @@
+{
+  "name": "Crying Because Of Cute",
+  "aliases": [
+    "so cute",
+    "cute tears"
+  ],
+  "description": "A hand-drawn face tears up with big blue tears and a wide smile.",
+  "usage": "To react to something so cute or sweet that you cry.",
+  "image": {
+    "file": "images/crying-because-of-cute.jpg",
+    "width": 284,
+    "height": 177
+  },
+  "boxes": [
+    {
+      "role": "the cute thing",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the emotional reaction",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

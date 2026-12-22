@@ -1,0 +1,30 @@
+{
+  "name": "Turkey",
+  "aliases": [
+    "tom turkey",
+    "turkey fan tail"
+  ],
+  "description": "A turkey stands in a meadow with its tail feathers spread wide in a fan.",
+  "usage": "To describe puffing yourself up with pride.",
+  "image": {
+    "file": "images/turkey.jpg",
+    "width": 380,
+    "height": 414
+  },
+  "boxes": [
+    {
+      "role": "the setup",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the punchline",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

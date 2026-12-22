@@ -1,0 +1,30 @@
+{
+  "name": "Forever Alone Happy",
+  "aliases": [
+    "happy forever alone",
+    "forever alone smile"
+  ],
+  "description": "A hand-drawn face with a huge, awkward grin.",
+  "usage": "To describe an unexpectedly happy but lonely moment.",
+  "image": {
+    "file": "images/forever-alone-happy.jpg",
+    "width": 500,
+    "height": 503
+  },
+  "boxes": [
+    {
+      "role": "the good thing that happened",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the lonely twist",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "name": "Simpsons Grandpa",
+  "aliases": [
+    "abe simpson",
+    "grandpa simpson"
+  ],
+  "description": "An elderly cartoon man in a brown suit stands in a doorway while two neighbors look at him.",
+  "usage": "To tell a rambling story that goes nowhere.",
+  "image": {
+    "file": "images/simpsons-grandpa.jpg",
+    "width": 500,
+    "height": 365
+  },
+  "boxes": [
+    {
+      "role": "the beginning of the story",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the unexpected ending",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

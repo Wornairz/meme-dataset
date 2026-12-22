@@ -1,0 +1,30 @@
+{
+  "name": "Woah Kitty",
+  "aliases": [
+    "shocked black cat",
+    "surprised black cat"
+  ],
+  "description": "A black cat with wide eyes and a stray tooth sticking out looks startled.",
+  "usage": "To react to a shocking claim.",
+  "image": {
+    "file": "images/woah-kitty.jpg",
+    "width": 500,
+    "height": 543
+  },
+  "boxes": [
+    {
+      "role": "the shocking claim",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the startled reaction",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

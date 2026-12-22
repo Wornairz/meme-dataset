@@ -1,0 +1,30 @@
+{
+  "name": "Overjoyed",
+  "aliases": [
+    "jump for joy",
+    "jumping silhouette"
+  ],
+  "description": "A dark figure leaps for joy in front of a sunset by the sea.",
+  "usage": "To express pure happiness after good news.",
+  "image": {
+    "file": "images/overjoyed.jpg",
+    "width": 500,
+    "height": 666
+  },
+  "boxes": [
+    {
+      "role": "the good news",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the joyful reaction",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

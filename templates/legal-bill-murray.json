@@ -1,0 +1,30 @@
+{
+  "name": "Legal Bill Murray",
+  "aliases": [
+    "bill murray car",
+    "bill murray old"
+  ],
+  "description": "A man with tousled hair sits in a car and looks at the camera with a dazed expression.",
+  "usage": "To talk casually about something questionable.",
+  "image": {
+    "file": "images/legal-bill-murray.jpg",
+    "width": 500,
+    "height": 317
+  },
+  "boxes": [
+    {
+      "role": "the setup",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the punchline",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

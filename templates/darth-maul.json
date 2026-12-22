@@ -1,0 +1,30 @@
+{
+  "name": "Darth Maul",
+  "aliases": [
+    "sith maul",
+    "maul face"
+  ],
+  "description": "A red-faced alien with black tattoos and small horns stares coldly forward.",
+  "usage": "To threaten with a dramatic, villainous statement.",
+  "image": {
+    "file": "images/darth-maul.jpg",
+    "width": 500,
+    "height": 637
+  },
+  "boxes": [
+    {
+      "role": "the setup",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the punchline",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

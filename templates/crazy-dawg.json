@@ -1,0 +1,30 @@
+{
+  "name": "Crazy Dawg",
+  "aliases": [
+    "crazy dog",
+    "wild eyes dog"
+  ],
+  "description": "A black and brown dog stares with wide eyes into the camera in a snowy landscape.",
+  "usage": "To describe going wild over a small matter.",
+  "image": {
+    "file": "images/crazy-dawg.jpg",
+    "width": 500,
+    "height": 334
+  },
+  "boxes": [
+    {
+      "role": "the setup",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the punchline",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

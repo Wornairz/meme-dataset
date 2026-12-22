@@ -1,0 +1,30 @@
+{
+  "name": "Permission Bane",
+  "aliases": [
+    "bane mask",
+    "you merely adopted the dark"
+  ],
+  "description": "A masked man in a dark place, only his eyes and the mask visible.",
+  "usage": "To announce a confident, villainous statement about a group.",
+  "image": {
+    "file": "images/permission-bane.jpg",
+    "width": 500,
+    "height": 277
+  },
+  "boxes": [
+    {
+      "role": "the claim",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the villain's twist",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

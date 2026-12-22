@@ -1,0 +1,30 @@
+{
+  "name": "Insanity Puppy",
+  "aliases": [
+    "husky puppies",
+    "wild puppy"
+  ],
+  "description": "Two stacked photos of a husky puppy: one standing on a lawn and one close-up with big blue eyes.",
+  "usage": "To describe a small thing that has a wild side.",
+  "image": {
+    "file": "images/insanity-puppy.jpg",
+    "width": 500,
+    "height": 747
+  },
+  "boxes": [
+    {
+      "role": "the cute setup",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the wild twist",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

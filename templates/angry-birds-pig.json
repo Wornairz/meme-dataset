@@ -1,0 +1,30 @@
+{
+  "name": "Angry Birds Pig",
+  "aliases": [
+    "green pig",
+    "bad piggies"
+  ],
+  "description": "A green round cartoon pig with a wide snout looks surprised.",
+  "usage": "To describe smugness in the face of difficulty.",
+  "image": {
+    "file": "images/angry-birds-pig.jpg",
+    "width": 206,
+    "height": 245
+  },
+  "boxes": [
+    {
+      "role": "the setup",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the punchline",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

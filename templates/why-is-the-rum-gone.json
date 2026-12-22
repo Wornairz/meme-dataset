@@ -1,0 +1,30 @@
+{
+  "name": "Why Is The Rum Gone?",
+  "aliases": [
+    "rum gone",
+    "jack sparrow rum"
+  ],
+  "description": "A pirate in a red bandana gestures with both hands and looks confused.",
+  "usage": "To ask why something vital has vanished.",
+  "image": {
+    "file": "images/why-is-the-rum-gone.jpg",
+    "width": 500,
+    "height": 261
+  },
+  "boxes": [
+    {
+      "role": "what happened",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the confused question",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

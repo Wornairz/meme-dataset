@@ -1,0 +1,30 @@
+{
+  "name": "Helpful Tyler Durden",
+  "aliases": [
+    "tyler durden advice",
+    "fight club advice"
+  ],
+  "description": "A man in a leather jacket and sunglasses with a cigarette on a green and cream starburst.",
+  "usage": "To give cool, no-nonsense advice.",
+  "image": {
+    "file": "images/helpful-tyler-durden.jpg",
+    "width": 500,
+    "height": 500
+  },
+  "boxes": [
+    {
+      "role": "the situation",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the advice",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "name": "Today Was A Good Day",
+  "aliases": [
+    "good day",
+    "ice cube good day"
+  ],
+  "description": "A man in a patterned jacket sits in the driver's seat with a relaxed, peaceful look.",
+  "usage": "To celebrate a day with unusually good luck.",
+  "image": {
+    "file": "images/today-was-a-good-day.jpg",
+    "width": 480,
+    "height": 360
+  },
+  "boxes": [
+    {
+      "role": "the good things that happened",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the satisfied comment",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

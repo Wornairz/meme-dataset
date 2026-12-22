@@ -1,0 +1,30 @@
+{
+  "name": "Hedonism Bot",
+  "aliases": [
+    "futurama hedonism",
+    "lounging robot"
+  ],
+  "description": "A yellow robot lounges on a chair eating grapes with a grin.",
+  "usage": "To describe a life of luxury and indulgence.",
+  "image": {
+    "file": "images/hedonism-bot.jpg",
+    "width": 367,
+    "height": 268
+  },
+  "boxes": [
+    {
+      "role": "what he has",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "what he does with it",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

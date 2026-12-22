@@ -1,0 +1,30 @@
+{
+  "name": "Tears Of Joy",
+  "aliases": [
+    "happy tears",
+    "emotional rage face"
+  ],
+  "description": "A hand-drawn face crying blue tears with a wide, joyous smile.",
+  "usage": "To react to something heartwarming.",
+  "image": {
+    "file": "images/tears-of-joy.jpg",
+    "width": 171,
+    "height": 183
+  },
+  "boxes": [
+    {
+      "role": "what happened",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the emotional reaction",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

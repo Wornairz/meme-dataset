@@ -1,0 +1,30 @@
+{
+  "name": "Bonobo Lyfe",
+  "aliases": [
+    "laughing monkeys",
+    "monkeys laughing"
+  ],
+  "description": "Two bonobos with wide-open mouths seem to laugh at a shared joke.",
+  "usage": "To show a shared inside joke.",
+  "image": {
+    "file": "images/bonobo-lyfe.jpg",
+    "width": 473,
+    "height": 355
+  },
+  "boxes": [
+    {
+      "role": "the setup",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the punchline",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

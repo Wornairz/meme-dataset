@@ -1,0 +1,30 @@
+{
+  "name": "Samuel Jackson Glance",
+  "aliases": [
+    "samuel jackson stare",
+    "jules stare"
+  ],
+  "description": "A man with a dark afro stares intensely at someone out of frame.",
+  "usage": "To stare down someone who has said something absurd.",
+  "image": {
+    "file": "images/samuel-jackson-glance.jpg",
+    "width": 500,
+    "height": 327
+  },
+  "boxes": [
+    {
+      "role": "the statement",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the glare",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

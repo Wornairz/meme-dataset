@@ -1,0 +1,29 @@
+{
+  "name": "Zorg",
+  "aliases": [
+    "zorg fifth element"
+  ],
+  "description": "A man with a high mohawk and a cigarette in his hand sneers in front of an orange backdrop.",
+  "usage": "To make a cold, ruthless statement.",
+  "image": {
+    "file": "images/zorg.jpg",
+    "width": 600,
+    "height": 600
+  },
+  "boxes": [
+    {
+      "role": "the setup",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the punchline",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

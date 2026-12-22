@@ -1,0 +1,30 @@
+{
+  "name": "Big Ego Man",
+  "aliases": [
+    "bass drum man",
+    "huge drum"
+  ],
+  "description": "A man sits next to a gigantic bass drum on a stage.",
+  "usage": "To make a joke about someone with an oversized ego or a tiny contribution.",
+  "image": {
+    "file": "images/big-ego-man.jpg",
+    "width": 472,
+    "height": 595
+  },
+  "boxes": [
+    {
+      "role": "the huge thing",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the small man",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

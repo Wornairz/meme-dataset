@@ -1,0 +1,30 @@
+{
+  "name": "Bad Advice Cat",
+  "aliases": [
+    "bad advice kitty",
+    "terrible advice cat"
+  ],
+  "description": "A tabby cat with a wide-eyed grin on an orange and yellow starburst.",
+  "usage": "To give terrible advice.",
+  "image": {
+    "file": "images/bad-advice-cat.jpg",
+    "width": 500,
+    "height": 500
+  },
+  "boxes": [
+    {
+      "role": "the situation",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the bad advice",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

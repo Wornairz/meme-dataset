@@ -1,0 +1,30 @@
+{
+  "name": "Alarm Clock",
+  "aliases": [
+    "clock",
+    "morning alarm"
+  ],
+  "description": "A black and white alarm clock showing a time just after one.",
+  "usage": "To joke about time passing or waking up.",
+  "image": {
+    "file": "images/alarm-clock.jpg",
+    "width": 500,
+    "height": 519
+  },
+  "boxes": [
+    {
+      "role": "the time",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the comment",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

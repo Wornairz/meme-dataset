@@ -1,0 +1,30 @@
+{
+  "name": "Okay Guy With Glasses",
+  "aliases": [
+    "harry potter ok",
+    "ok rage face"
+  ],
+  "description": "A hand-drawn man with glasses and a tie looks hurt and resigned.",
+  "usage": "To say 'ok' while feeling sad or disappointed.",
+  "image": {
+    "file": "images/harry-potter-ok.jpg",
+    "width": 389,
+    "height": 488
+  },
+  "boxes": [
+    {
+      "role": "what happened",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the resigned reply",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

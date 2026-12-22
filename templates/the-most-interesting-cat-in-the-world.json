@@ -1,0 +1,29 @@
+{
+  "name": "The Most Interesting Cat In The World",
+  "aliases": [
+    "interesting cat"
+  ],
+  "description": "A tabby cat lies on a cat tree and looks at the camera with a cool, composed face.",
+  "usage": "To say something smug about a cat's rare habits.",
+  "image": {
+    "file": "images/the-most-interesting-cat-in-the-world.jpg",
+    "width": 553,
+    "height": 739
+  },
+  "boxes": [
+    {
+      "role": "I don't always",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "but when I do",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

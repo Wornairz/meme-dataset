@@ -1,0 +1,30 @@
+{
+  "name": "High Dog",
+  "aliases": [
+    "sleepy dog",
+    "dog on couch"
+  ],
+  "description": "A grey dog looks sleepy and a bit dazed.",
+  "usage": "To say something sleepy or spaced out.",
+  "image": {
+    "file": "images/high-dog.jpg",
+    "width": 500,
+    "height": 375
+  },
+  "boxes": [
+    {
+      "role": "the setup",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the punchline",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

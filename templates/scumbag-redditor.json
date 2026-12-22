@@ -1,0 +1,30 @@
+{
+  "name": "Scumbag Redditor",
+  "aliases": [
+    "scumbag reddit",
+    "reddit alien hat"
+  ],
+  "description": "A little alien mascot wearing a brown knit cap and a smug smile.",
+  "usage": "To describe the bad behaviour of a typical forum user.",
+  "image": {
+    "file": "images/scumbag-redditor.jpg",
+    "width": 427,
+    "height": 505
+  },
+  "boxes": [
+    {
+      "role": "what he does",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the scumbag twist",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

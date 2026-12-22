@@ -1,0 +1,30 @@
+{
+  "name": "Nailed It",
+  "aliases": [
+    "waterski fail",
+    "water skier falling"
+  ],
+  "description": "A water skier face-plants behind a speed boat in a splash of water.",
+  "usage": "To show a spectacular failure of something that looked easy.",
+  "image": {
+    "file": "images/nailed-it.jpg",
+    "width": 445,
+    "height": 395
+  },
+  "boxes": [
+    {
+      "role": "what you tried",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the failure",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

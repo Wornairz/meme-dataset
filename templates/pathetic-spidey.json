@@ -1,0 +1,30 @@
+{
+  "name": "Pathetic Spidey",
+  "aliases": [
+    "spider-man gets money",
+    "superheroes and money"
+  ],
+  "description": "A cartoon scene of superheroes catching dollar bills in the air while a spider hero crawls on the floor.",
+  "usage": "To describe someone struggling for scraps while others get rich.",
+  "image": {
+    "file": "images/pathetic-spidey.jpg",
+    "width": 415,
+    "height": 300
+  },
+  "boxes": [
+    {
+      "role": "what the others get",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "what you get",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

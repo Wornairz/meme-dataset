@@ -1,0 +1,30 @@
+{
+  "name": "Deadpool Surprised",
+  "aliases": [
+    "deadpool shocked",
+    "deadpool hands on face"
+  ],
+  "description": "A masked hero in a red and black suit holds both hands to his face in shock.",
+  "usage": "To show comic shock at what just happened.",
+  "image": {
+    "file": "images/deadpool-surprised.jpg",
+    "width": 442,
+    "height": 439
+  },
+  "boxes": [
+    {
+      "role": "the surprising event",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the dramatic reaction",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

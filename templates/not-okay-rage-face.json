@@ -1,0 +1,30 @@
+{
+  "name": "Not Okay Rage Face",
+  "aliases": [
+    "not okay",
+    "upset rage face"
+  ],
+  "description": "A grey, grainy comic face with a sad frown and teary eyes.",
+  "usage": "To express serious displeasure about something.",
+  "image": {
+    "file": "images/not-okay-rage-face.jpg",
+    "width": 299,
+    "height": 360
+  },
+  "boxes": [
+    {
+      "role": "what happened",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the upset reaction",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

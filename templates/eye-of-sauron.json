@@ -1,0 +1,30 @@
+{
+  "name": "Eye of Sauron",
+  "aliases": [
+    "sauron",
+    "one does not simply eye"
+  ],
+  "description": "A fiery eye on a tall black tower, with a volcano glowing in the background.",
+  "usage": "To describe something that is always watching you.",
+  "image": {
+    "file": "images/eye-of-sauron.jpg",
+    "width": 450,
+    "height": 254
+  },
+  "boxes": [
+    {
+      "role": "what it sees",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the all-seeing comment",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

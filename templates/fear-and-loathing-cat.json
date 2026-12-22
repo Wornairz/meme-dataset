@@ -1,0 +1,30 @@
+{
+  "name": "Fear and Loathing Cat",
+  "aliases": [
+    "cat with sunglasses",
+    "cat with cigarette"
+  ],
+  "description": "A cat in tinted aviator glasses and a pale hat hangs its head out of a car window.",
+  "usage": "To describe a wild road trip or a weird night out.",
+  "image": {
+    "file": "images/fear-and-loathing-cat.jpg",
+    "width": 500,
+    "height": 458
+  },
+  "boxes": [
+    {
+      "role": "the setup",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the punchline",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

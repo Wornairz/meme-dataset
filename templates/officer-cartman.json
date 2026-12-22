@@ -1,0 +1,30 @@
+{
+  "name": "Officer Cartman",
+  "aliases": [
+    "respect my authority",
+    "cartman cop"
+  ],
+  "description": "A cartoon boy dressed as a policeman holds a baton and wears reflective sunglasses.",
+  "usage": "To demand respect from a position of tiny power.",
+  "image": {
+    "file": "images/officer-cartman.jpg",
+    "width": 500,
+    "height": 340
+  },
+  "boxes": [
+    {
+      "role": "the order",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the demand for respect",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

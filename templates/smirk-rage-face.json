@@ -1,0 +1,30 @@
+{
+  "name": "Smirk Rage Face",
+  "aliases": [
+    "smug rage face",
+    "smirk"
+  ],
+  "description": "A hand-drawn face with half-closed eyes and a smug, sly smile.",
+  "usage": "To brag in a sly way.",
+  "image": {
+    "file": "images/smirk-rage-face.jpg",
+    "width": 217,
+    "height": 233
+  },
+  "boxes": [
+    {
+      "role": "what you did",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the smug comment",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

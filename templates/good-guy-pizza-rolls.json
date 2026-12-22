@@ -1,0 +1,30 @@
+{
+  "name": "Good Guy Pizza Rolls",
+  "aliases": [
+    "pizza rolls",
+    "pizza roll bowl"
+  ],
+  "description": "A bowl of golden pizza rolls on a yellow patterned paper plate, with the box behind it.",
+  "usage": "To describe a small act of kindness or a snack.",
+  "image": {
+    "file": "images/good-guy-pizza-rolls.jpg",
+    "width": 500,
+    "height": 373
+  },
+  "boxes": [
+    {
+      "role": "the situation",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the nice gesture",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

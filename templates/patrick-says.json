@@ -1,0 +1,30 @@
+{
+  "name": "Patrick Says",
+  "aliases": [
+    "patrick star says",
+    "patrick finger up"
+  ],
+  "description": "A pink starfish holds a finger up with a naive, wide-eyed face.",
+  "usage": "To say something so silly that everyone is left stunned.",
+  "image": {
+    "file": "images/patrick-says.jpg",
+    "width": 450,
+    "height": 337
+  },
+  "boxes": [
+    {
+      "role": "the setup",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the silly statement",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

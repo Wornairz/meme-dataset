@@ -1,0 +1,30 @@
+{
+  "name": "Slick Fry",
+  "aliases": [
+    "futurama fry smug",
+    "fry slick"
+  ],
+  "description": "A cartoon redhead in a red jacket smiles confidently next to a character who looks on in surprise.",
+  "usage": "To make a smug remark to someone you want to impress.",
+  "image": {
+    "file": "images/slick-fry.jpg",
+    "width": 500,
+    "height": 400
+  },
+  "boxes": [
+    {
+      "role": "the situation",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the smooth remark",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

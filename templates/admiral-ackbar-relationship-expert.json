@@ -1,0 +1,29 @@
+{
+  "name": "Admiral Ackbar Relationship Expert",
+  "aliases": [
+    "ackbar relationship"
+  ],
+  "description": "A small image of an alien officer with a big domed head in the center of a red starburst.",
+  "usage": "To give a warning about relationships: 'It's a trap!'.",
+  "image": {
+    "file": "images/admiral-ackbar-relationship-expert.jpg",
+    "width": 500,
+    "height": 312
+  },
+  "boxes": [
+    {
+      "role": "the warning",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the trap",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

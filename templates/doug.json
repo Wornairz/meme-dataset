@@ -1,0 +1,30 @@
+{
+  "name": "Doug",
+  "aliases": [
+    "doug funnie",
+    "cartoon waving"
+  ],
+  "description": "A cartoon boy in a green vest waves at the camera.",
+  "usage": "To make a polite or awkward greeting.",
+  "image": {
+    "file": "images/doug.jpg",
+    "width": 300,
+    "height": 390
+  },
+  "boxes": [
+    {
+      "role": "the setup",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the punchline",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

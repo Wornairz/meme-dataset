@@ -1,0 +1,30 @@
+{
+  "name": "Cross-eyed Goku",
+  "aliases": [
+    "goku crazy face",
+    "goku crosseyed"
+  ],
+  "description": "A cartoon fighter with spiky black hair crosses his eyes and screams with a wide open mouth.",
+  "usage": "To show crazed excitement over something trivial.",
+  "image": {
+    "file": "images/crosseyed-goku.jpg",
+    "width": 500,
+    "height": 395
+  },
+  "boxes": [
+    {
+      "role": "the setup",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the punchline",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

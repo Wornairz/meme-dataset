@@ -1,0 +1,30 @@
+{
+  "name": "Big Bird",
+  "aliases": [
+    "big bird award show",
+    "sesame street bird"
+  ],
+  "description": "A giant yellow bird puppet in front of a backdrop of awards.",
+  "usage": "To make a naive or silly statement.",
+  "image": {
+    "file": "images/big-bird.jpg",
+    "width": 300,
+    "height": 300
+  },
+  "boxes": [
+    {
+      "role": "the setup",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the punchline",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

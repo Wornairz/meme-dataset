@@ -1,0 +1,30 @@
+{
+  "name": "Slowpoke",
+  "aliases": [
+    "slow pink creature",
+    "pokemon slowpoke"
+  ],
+  "description": "A pink cartoon creature with a long tail, dozy eyes and a vacant expression, on a violet background.",
+  "usage": "To describe a delayed reaction to an old joke or old news.",
+  "image": {
+    "file": "images/slowpoke.jpg",
+    "width": 500,
+    "height": 500
+  },
+  "boxes": [
+    {
+      "role": "old news",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the slow reaction",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

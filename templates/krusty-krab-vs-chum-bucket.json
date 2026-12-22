@@ -1,0 +1,30 @@
+{
+  "name": "Krusty Krab vs Chum Bucket",
+  "aliases": [
+    "krusty krab",
+    "chum bucket"
+  ],
+  "description": "Two cartoon restaurants: a lively diner on top and a sad bucket on the bottom.",
+  "usage": "To compare a popular choice with an unpopular one.",
+  "image": {
+    "file": "images/krusty-krab-vs-chum-bucket.jpg",
+    "width": 429,
+    "height": 438
+  },
+  "boxes": [
+    {
+      "role": "the popular choice",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the unpopular choice",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

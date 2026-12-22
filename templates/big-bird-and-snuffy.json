@@ -1,0 +1,30 @@
+{
+  "name": "Big Bird And Snuffy",
+  "aliases": [
+    "sesame street talking",
+    "bird and mammoth"
+  ],
+  "description": "A tall yellow bird and a furry brown creature stand facing each other in a street.",
+  "usage": "To show a conversation between a friendly character and a doubtful one.",
+  "image": {
+    "file": "images/big-bird-and-snuffy.jpg",
+    "width": 443,
+    "height": 331
+  },
+  "boxes": [
+    {
+      "role": "what Big Bird says",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "what Snuffy replies",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

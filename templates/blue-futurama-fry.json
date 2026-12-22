@@ -1,0 +1,30 @@
+{
+  "name": "Blue Futurama Fry",
+  "aliases": [
+    "suspicious fry",
+    "fry squint"
+  ],
+  "description": "A cartoon young man with blue hair squints suspiciously.",
+  "usage": "To doubt something suspicious.",
+  "image": {
+    "file": "images/blue-futurama-fry.jpg",
+    "width": 300,
+    "height": 225
+  },
+  "boxes": [
+    {
+      "role": "the claim",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the suspicious squint",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

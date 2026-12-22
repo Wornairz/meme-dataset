@@ -1,0 +1,30 @@
+{
+  "name": "Sadly I Am Only An Eel",
+  "aliases": [
+    "eel can't",
+    "sad eel"
+  ],
+  "description": "A cartoon eel with a sad face sits at a table with a drink and a burger.",
+  "usage": "To say you cannot do something because of your limits.",
+  "image": {
+    "file": "images/sadly-i-am-only-an-eel.jpg",
+    "width": 500,
+    "height": 388
+  },
+  "boxes": [
+    {
+      "role": "what you wish to do",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the sad limit",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

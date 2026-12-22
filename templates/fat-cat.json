@@ -1,0 +1,30 @@
+{
+  "name": "Fat Cat",
+  "aliases": [
+    "overalls cat",
+    "lazy cat lying"
+  ],
+  "description": "A chubby cat in a pair of overalls lies on its back on a bed.",
+  "usage": "To show laziness or a hearty appetite.",
+  "image": {
+    "file": "images/fat-cat.jpg",
+    "width": 500,
+    "height": 699
+  },
+  "boxes": [
+    {
+      "role": "the setup",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the punchline",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

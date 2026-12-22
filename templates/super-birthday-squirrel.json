@@ -1,0 +1,30 @@
+{
+  "name": "Super Birthday Squirrel",
+  "aliases": [
+    "birthday squirrel",
+    "squirrel party hat"
+  ],
+  "description": "A grey squirrel wearing a small party hat nibbles at something on grass.",
+  "usage": "To celebrate a birthday or a small win in a quiet way.",
+  "image": {
+    "file": "images/super-birthday-squirrel.jpg",
+    "width": 500,
+    "height": 887
+  },
+  "boxes": [
+    {
+      "role": "the celebration",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the squirrel's comment",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

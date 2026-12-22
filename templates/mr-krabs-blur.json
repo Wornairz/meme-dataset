@@ -1,0 +1,30 @@
+{
+  "name": "Mr. Krabs Blur",
+  "aliases": [
+    "krabs blur",
+    "spinning krabs"
+  ],
+  "description": "A blurred cartoon crab with spinning arms stands in the middle of a blur of colours, as if he's confused.",
+  "usage": "To show a dizzy, confused and overwhelmed reaction.",
+  "image": {
+    "file": "images/mr-krabs-blur.jpg",
+    "width": 708,
+    "height": 495
+  },
+  "boxes": [
+    {
+      "role": "the confusing situation",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the overwhelmed reaction",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}
