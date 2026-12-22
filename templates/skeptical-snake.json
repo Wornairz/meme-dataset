@@ -11,20 +11,10 @@
     "width": 586,
     "height": 502
   },
-  "boxes": [
-    {
-      "role": "the situation",
-      "x": 0,
-      "y": 0,
-      "w": 1.0,
-      "h": 0.2
-    },
-    {
-      "role": "the suspicious twist",
-      "x": 0,
-      "y": 0.8,
-      "w": 1.0,
-      "h": 0.2
+  "layout": {
+    "ttbt": {
+      "top": "the situation",
+      "bottom": "the suspicious twist"
     }
-  ]
+  }
 }

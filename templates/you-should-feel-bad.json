@@ -11,20 +11,10 @@
     "width": 480,
     "height": 360
   },
-  "boxes": [
-    {
-      "role": "the thing someone did",
-      "x": 0,
-      "y": 0,
-      "w": 1.0,
-      "h": 0.2
-    },
-    {
-      "role": "the scolding",
-      "x": 0,
-      "y": 0.8,
-      "w": 1.0,
-      "h": 0.2
+  "layout": {
+    "ttbt": {
+      "top": "the thing someone did",
+      "bottom": "the scolding"
     }
-  ]
+  }
 }

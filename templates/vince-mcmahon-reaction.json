@@ -11,27 +11,29 @@
     "width": 990,
     "height": 1024
   },
-  "boxes": [
-    {
-      "role": "the mild case",
-      "x": 0,
-      "y": 0,
-      "w": 0.495,
-      "h": 0.315
-    },
-    {
-      "role": "the better case",
-      "x": 0,
-      "y": 0.32,
-      "w": 0.495,
-      "h": 0.357
-    },
-    {
-      "role": "the best case",
-      "x": 0,
-      "y": 0.68,
-      "w": 0.495,
-      "h": 0.32
-    }
-  ]
+  "layout": {
+    "boxes": [
+      {
+        "role": "the mild case",
+        "x": 0,
+        "y": 0,
+        "w": 0.495,
+        "h": 0.315
+      },
+      {
+        "role": "the better case",
+        "x": 0,
+        "y": 0.32,
+        "w": 0.495,
+        "h": 0.357
+      },
+      {
+        "role": "the best case",
+        "x": 0,
+        "y": 0.68,
+        "w": 0.495,
+        "h": 0.32
+      }
+    ]
+  }
 }

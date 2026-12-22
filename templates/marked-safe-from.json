@@ -11,13 +11,15 @@
     "width": 618,
     "height": 499
   },
-  "boxes": [
-    {
-      "role": "what you got through",
-      "x": 0.08,
-      "y": 0.52,
-      "w": 0.84,
-      "h": 0.17
-    }
-  ]
+  "layout": {
+    "boxes": [
+      {
+        "role": "what you got through",
+        "x": 0.08,
+        "y": 0.52,
+        "w": 0.84,
+        "h": 0.17
+      }
+    ]
+  }
 }

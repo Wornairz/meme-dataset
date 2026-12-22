@@ -12,20 +12,22 @@
     "width": 446,
     "height": 698
   },
-  "boxes": [
-    {
-      "role": "the rejected option",
-      "x": 0,
-      "y": 0,
-      "w": 1,
-      "h": 0.2
-    },
-    {
-      "role": "the preferred option",
-      "x": 0,
-      "y": 0.8,
-      "w": 1,
-      "h": 0.2
-    }
-  ]
+  "layout": {
+    "boxes": [
+      {
+        "role": "the rejected option",
+        "x": 0,
+        "y": 0,
+        "w": 1,
+        "h": 0.2
+      },
+      {
+        "role": "the preferred option",
+        "x": 0,
+        "y": 0.8,
+        "w": 1,
+        "h": 0.2
+      }
+    ]
+  }
 }

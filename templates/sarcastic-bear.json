@@ -11,20 +11,10 @@
     "width": 660,
     "height": 495
   },
-  "boxes": [
-    {
-      "role": "the sarcastic apology",
-      "x": 0,
-      "y": 0,
-      "w": 1.0,
-      "h": 0.2
-    },
-    {
-      "role": "the insulting reason",
-      "x": 0,
-      "y": 0.8,
-      "w": 1.0,
-      "h": 0.2
+  "layout": {
+    "ttbt": {
+      "top": "the sarcastic apology",
+      "bottom": "the insulting reason"
     }
-  ]
+  }
 }

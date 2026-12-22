@@ -11,20 +11,10 @@
     "width": 618,
     "height": 412
   },
-  "boxes": [
-    {
-      "role": "the setup",
-      "x": 0,
-      "y": 0,
-      "w": 1.0,
-      "h": 0.2
-    },
-    {
-      "role": "the cheeky confession",
-      "x": 0,
-      "y": 0.8,
-      "w": 1.0,
-      "h": 0.2
+  "layout": {
+    "ttbt": {
+      "top": "the setup",
+      "bottom": "the cheeky confession"
     }
-  ]
+  }
 }

@@ -12,20 +12,22 @@
     "width": 720,
     "height": 960
   },
-  "boxes": [
-    {
-      "role": "what it looks like at first",
-      "x": 0.03,
-      "y": 0.28,
-      "w": 0.3,
-      "h": 0.2
-    },
-    {
-      "role": "who it turns out to be",
-      "x": 0.03,
-      "y": 0.78,
-      "w": 0.3,
-      "h": 0.16
-    }
-  ]
+  "layout": {
+    "boxes": [
+      {
+        "role": "what it looks like at first",
+        "x": 0.03,
+        "y": 0.28,
+        "w": 0.3,
+        "h": 0.2
+      },
+      {
+        "role": "who it turns out to be",
+        "x": 0.03,
+        "y": 0.78,
+        "w": 0.3,
+        "h": 0.16
+      }
+    ]
+  }
 }

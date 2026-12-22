@@ -10,20 +10,10 @@
     "width": 576,
     "height": 577
   },
-  "boxes": [
-    {
-      "role": "the good start (red part)",
-      "x": 0,
-      "y": 0,
-      "w": 1.0,
-      "h": 0.2
-    },
-    {
-      "role": "the awkward ending (blue part)",
-      "x": 0,
-      "y": 0.8,
-      "w": 1.0,
-      "h": 0.2
+  "layout": {
+    "ttbt": {
+      "top": "the good start (red part)",
+      "bottom": "the awkward ending (blue part)"
     }
-  ]
+  }
 }

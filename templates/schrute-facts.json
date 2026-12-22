@@ -11,20 +11,10 @@
     "width": 561,
     "height": 368
   },
-  "boxes": [
-    {
-      "role": "the question or popular belief",
-      "x": 0,
-      "y": 0,
-      "w": 1.0,
-      "h": 0.2
-    },
-    {
-      "role": "the stern correction",
-      "x": 0,
-      "y": 0.8,
-      "w": 1.0,
-      "h": 0.2
+  "layout": {
+    "ttbt": {
+      "top": "the question or popular belief",
+      "bottom": "the stern correction"
     }
-  ]
+  }
 }

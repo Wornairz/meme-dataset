@@ -12,20 +12,10 @@
     "width": 620,
     "height": 620
   },
-  "boxes": [
-    {
-      "role": "the first doge phrase",
-      "x": 0,
-      "y": 0,
-      "w": 1.0,
-      "h": 0.2
-    },
-    {
-      "role": "the second doge phrase",
-      "x": 0,
-      "y": 0.8,
-      "w": 1.0,
-      "h": 0.2
+  "layout": {
+    "ttbt": {
+      "top": "the first doge phrase",
+      "bottom": "the second doge phrase"
     }
-  ]
+  }
 }

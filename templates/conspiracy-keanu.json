@@ -11,20 +11,10 @@
     "width": 551,
     "height": 549
   },
-  "boxes": [
-    {
-      "role": "the strange realization",
-      "x": 0,
-      "y": 0,
-      "w": 1.0,
-      "h": 0.2
-    },
-    {
-      "role": "the stunned question",
-      "x": 0,
-      "y": 0.8,
-      "w": 1.0,
-      "h": 0.2
+  "layout": {
+    "ttbt": {
+      "top": "the strange realization",
+      "bottom": "the stunned question"
     }
-  ]
+  }
 }

@@ -11,20 +11,10 @@
     "width": 550,
     "height": 338
   },
-  "boxes": [
-    {
-      "role": "the subject",
-      "x": 0,
-      "y": 0,
-      "w": 1.0,
-      "h": 0.2
-    },
-    {
-      "role": "the harsh verdict",
-      "x": 0,
-      "y": 0.8,
-      "w": 1.0,
-      "h": 0.2
+  "layout": {
+    "ttbt": {
+      "top": "the subject",
+      "bottom": "the harsh verdict"
     }
-  ]
+  }
 }

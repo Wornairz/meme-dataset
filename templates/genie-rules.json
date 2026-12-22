@@ -11,13 +11,15 @@
     "width": 635,
     "height": 709
   },
-  "boxes": [
-    {
-      "role": "the fourth rule",
-      "x": 0,
-      "y": 0.48,
-      "w": 0.45,
-      "h": 0.15
-    }
-  ]
+  "layout": {
+    "boxes": [
+      {
+        "role": "the fourth rule",
+        "x": 0,
+        "y": 0.48,
+        "w": 0.45,
+        "h": 0.15
+      }
+    ]
+  }
 }

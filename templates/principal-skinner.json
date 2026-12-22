@@ -11,20 +11,22 @@
     "width": 945,
     "height": 1328
   },
-  "boxes": [
-    {
-      "role": "the doubtful question",
-      "x": 0,
-      "y": 0.3,
-      "w": 1.0,
-      "h": 0.2
-    },
-    {
-      "role": "the stubborn conclusion",
-      "x": 0,
-      "y": 0.8,
-      "w": 1.0,
-      "h": 0.2
-    }
-  ]
+  "layout": {
+    "boxes": [
+      {
+        "role": "the doubtful question",
+        "x": 0,
+        "y": 0.3,
+        "w": 1.0,
+        "h": 0.2
+      },
+      {
+        "role": "the stubborn conclusion",
+        "x": 0,
+        "y": 0.8,
+        "w": 1.0,
+        "h": 0.2
+      }
+    ]
+  }
 }

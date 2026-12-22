@@ -10,20 +10,10 @@
     "width": 450,
     "height": 448
   },
-  "boxes": [
-    {
-      "role": "the disgusting habit",
-      "x": 0,
-      "y": 0,
-      "w": 1.0,
-      "h": 0.2
-    },
-    {
-      "role": "the lazy conclusion",
-      "x": 0,
-      "y": 0.8,
-      "w": 1.0,
-      "h": 0.2
+  "layout": {
+    "ttbt": {
+      "top": "the disgusting habit",
+      "bottom": "the lazy conclusion"
     }
-  ]
+  }
 }

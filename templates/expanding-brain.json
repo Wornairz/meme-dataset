@@ -13,34 +13,36 @@
     "width": 857,
     "height": 1202
   },
-  "boxes": [
-    {
-      "role": "the plainest idea (small brain)",
-      "x": 0.01,
-      "y": 0.01,
-      "w": 0.47,
-      "h": 0.23
-    },
-    {
-      "role": "a slightly better idea",
-      "x": 0.01,
-      "y": 0.26,
-      "w": 0.47,
-      "h": 0.23
-    },
-    {
-      "role": "a smarter idea (glowing brain)",
-      "x": 0.01,
-      "y": 0.515,
-      "w": 0.47,
-      "h": 0.21
-    },
-    {
-      "role": "the most absurdly enlightened idea",
-      "x": 0.01,
-      "y": 0.75,
-      "w": 0.47,
-      "h": 0.24
-    }
-  ]
+  "layout": {
+    "boxes": [
+      {
+        "role": "the plainest idea (small brain)",
+        "x": 0.01,
+        "y": 0.01,
+        "w": 0.47,
+        "h": 0.23
+      },
+      {
+        "role": "a slightly better idea",
+        "x": 0.01,
+        "y": 0.26,
+        "w": 0.47,
+        "h": 0.23
+      },
+      {
+        "role": "a smarter idea (glowing brain)",
+        "x": 0.01,
+        "y": 0.515,
+        "w": 0.47,
+        "h": 0.21
+      },
+      {
+        "role": "the most absurdly enlightened idea",
+        "x": 0.01,
+        "y": 0.75,
+        "w": 0.47,
+        "h": 0.24
+      }
+    ]
+  }
 }

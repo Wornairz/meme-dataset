@@ -11,20 +11,10 @@
     "width": 539,
     "height": 405
   },
-  "boxes": [
-    {
-      "role": "the cute setup",
-      "x": 0,
-      "y": 0,
-      "w": 1.0,
-      "h": 0.2
-    },
-    {
-      "role": "the extreme thought",
-      "x": 0,
-      "y": 0.8,
-      "w": 1.0,
-      "h": 0.2
+  "layout": {
+    "ttbt": {
+      "top": "the cute setup",
+      "bottom": "the extreme thought"
     }
-  ]
+  }
 }

@@ -11,20 +11,10 @@
     "width": 455,
     "height": 290
   },
-  "boxes": [
-    {
-      "role": "the job being done",
-      "x": 0,
-      "y": 0,
-      "w": 1.0,
-      "h": 0.2
-    },
-    {
-      "role": "the confession",
-      "x": 0,
-      "y": 0.8,
-      "w": 1.0,
-      "h": 0.2
+  "layout": {
+    "ttbt": {
+      "top": "the job being done",
+      "bottom": "the confession"
     }
-  ]
+  }
 }

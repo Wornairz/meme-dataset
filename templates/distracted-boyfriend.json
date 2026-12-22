@@ -12,27 +12,29 @@
     "width": 1200,
     "height": 800
   },
-  "boxes": [
-    {
-      "role": "the tempting new thing (woman on the left)",
-      "x": 0.12,
-      "y": 0.62,
-      "w": 0.32,
-      "h": 0.3
-    },
-    {
-      "role": "the person being tempted (man in the middle)",
-      "x": 0.47,
-      "y": 0.52,
-      "w": 0.27,
-      "h": 0.3
-    },
-    {
-      "role": "what is being neglected (woman on the right)",
-      "x": 0.75,
-      "y": 0.5,
-      "w": 0.23,
-      "h": 0.35
-    }
-  ]
+  "layout": {
+    "boxes": [
+      {
+        "role": "the tempting new thing (woman on the left)",
+        "x": 0.12,
+        "y": 0.62,
+        "w": 0.32,
+        "h": 0.3
+      },
+      {
+        "role": "the person being tempted (man in the middle)",
+        "x": 0.47,
+        "y": 0.52,
+        "w": 0.27,
+        "h": 0.3
+      },
+      {
+        "role": "what is being neglected (woman on the right)",
+        "x": 0.75,
+        "y": 0.5,
+        "w": 0.23,
+        "h": 0.35
+      }
+    ]
+  }
 }

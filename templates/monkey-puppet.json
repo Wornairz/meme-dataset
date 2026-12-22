@@ -12,13 +12,15 @@
     "width": 923,
     "height": 768
   },
-  "boxes": [
-    {
-      "role": "the awkward situation to look away from",
-      "x": 0.03,
-      "y": 0.02,
-      "w": 0.94,
-      "h": 0.27
-    }
-  ]
+  "layout": {
+    "boxes": [
+      {
+        "role": "the awkward situation to look away from",
+        "x": 0.03,
+        "y": 0.02,
+        "w": 0.94,
+        "h": 0.27
+      }
+    ]
+  }
 }

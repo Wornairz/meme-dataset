@@ -12,20 +12,22 @@
     "width": 680,
     "height": 438
   },
-  "boxes": [
-    {
-      "role": "the angry accuser",
-      "x": 0.02,
-      "y": 0.01,
-      "w": 0.46,
-      "h": 0.19
-    },
-    {
-      "role": "the unimpressed target (the cat)",
-      "x": 0.52,
-      "y": 0.01,
-      "w": 0.46,
-      "h": 0.19
-    }
-  ]
+  "layout": {
+    "boxes": [
+      {
+        "role": "the angry accuser",
+        "x": 0.02,
+        "y": 0.01,
+        "w": 0.46,
+        "h": 0.19
+      },
+      {
+        "role": "the unimpressed target (the cat)",
+        "x": 0.52,
+        "y": 0.01,
+        "w": 0.46,
+        "h": 0.19
+      }
+    ]
+  }
 }

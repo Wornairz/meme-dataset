@@ -10,20 +10,10 @@
     "width": 706,
     "height": 540
   },
-  "boxes": [
-    {
-      "role": "the nostalgic setup",
-      "x": 0,
-      "y": 0,
-      "w": 1.0,
-      "h": 0.2
-    },
-    {
-      "role": "the memory",
-      "x": 0,
-      "y": 0.8,
-      "w": 1.0,
-      "h": 0.2
+  "layout": {
+    "ttbt": {
+      "top": "the nostalgic setup",
+      "bottom": "the memory"
     }
-  ]
+  }
 }

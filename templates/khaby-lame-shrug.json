@@ -11,20 +11,22 @@
     "width": 680,
     "height": 678
   },
-  "boxes": [
-    {
-      "role": "the complicated approach",
-      "x": 0.02,
-      "y": 0.02,
-      "w": 0.45,
-      "h": 0.47
-    },
-    {
-      "role": "the simple solution",
-      "x": 0.02,
-      "y": 0.51,
-      "w": 0.45,
-      "h": 0.47
-    }
-  ]
+  "layout": {
+    "boxes": [
+      {
+        "role": "the complicated approach",
+        "x": 0.02,
+        "y": 0.02,
+        "w": 0.45,
+        "h": 0.47
+      },
+      {
+        "role": "the simple solution",
+        "x": 0.02,
+        "y": 0.51,
+        "w": 0.45,
+        "h": 0.47
+      }
+    ]
+  }
 }

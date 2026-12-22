@@ -11,20 +11,10 @@
     "width": 358,
     "height": 418
   },
-  "boxes": [
-    {
-      "role": "the wish",
-      "x": 0,
-      "y": 0,
-      "w": 1.0,
-      "h": 0.2
-    },
-    {
-      "role": "the promised joy",
-      "x": 0,
-      "y": 0.8,
-      "w": 1.0,
-      "h": 0.2
+  "layout": {
+    "ttbt": {
+      "top": "the wish",
+      "bottom": "the promised joy"
     }
-  ]
+  }
 }

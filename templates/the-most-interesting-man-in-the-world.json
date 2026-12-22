@@ -11,20 +11,10 @@
     "width": 529,
     "height": 670
   },
-  "boxes": [
-    {
-      "role": "I don't always do something",
-      "x": 0,
-      "y": 0,
-      "w": 1.0,
-      "h": 0.2
-    },
-    {
-      "role": "but when I do, I do it this way",
-      "x": 0,
-      "y": 0.8,
-      "w": 1.0,
-      "h": 0.2
+  "layout": {
+    "ttbt": {
+      "top": "I don't always do something",
+      "bottom": "but when I do, I do it this way"
     }
-  ]
+  }
 }

@@ -12,20 +12,22 @@
     "width": 600,
     "height": 600
   },
-  "boxes": [
-    {
-      "role": "what is being whispered",
-      "x": 0.03,
-      "y": 0.43,
-      "w": 0.94,
-      "h": 0.1
-    },
-    {
-      "role": "the physical reaction",
-      "x": 0.03,
-      "y": 0.85,
-      "w": 0.94,
-      "h": 0.12
-    }
-  ]
+  "layout": {
+    "boxes": [
+      {
+        "role": "what is being whispered",
+        "x": 0.03,
+        "y": 0.43,
+        "w": 0.94,
+        "h": 0.1
+      },
+      {
+        "role": "the physical reaction",
+        "x": 0.03,
+        "y": 0.85,
+        "w": 0.94,
+        "h": 0.12
+      }
+    ]
+  }
 }

@@ -11,20 +11,10 @@
     "width": 600,
     "height": 342
   },
-  "boxes": [
-    {
-      "role": "what you were supposed to do",
-      "x": 0,
-      "y": 0,
-      "w": 1.0,
-      "h": 0.2
-    },
-    {
-      "role": "what you did instead",
-      "x": 0,
-      "y": 0.8,
-      "w": 1.0,
-      "h": 0.2
+  "layout": {
+    "ttbt": {
+      "top": "what you were supposed to do",
+      "bottom": "what you did instead"
     }
-  ]
+  }
 }

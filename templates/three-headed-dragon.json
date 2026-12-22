@@ -12,27 +12,29 @@
     "width": 680,
     "height": 544
   },
-  "boxes": [
-    {
-      "role": "the fierce one",
-      "x": 0.04,
-      "y": 0.62,
-      "w": 0.28,
-      "h": 0.3
-    },
-    {
-      "role": "the serious one",
-      "x": 0.38,
-      "y": 0.62,
-      "w": 0.26,
-      "h": 0.3
-    },
-    {
-      "role": "the silly one",
-      "x": 0.72,
-      "y": 0.62,
-      "w": 0.26,
-      "h": 0.3
-    }
-  ]
+  "layout": {
+    "boxes": [
+      {
+        "role": "the fierce one",
+        "x": 0.04,
+        "y": 0.62,
+        "w": 0.28,
+        "h": 0.3
+      },
+      {
+        "role": "the serious one",
+        "x": 0.38,
+        "y": 0.62,
+        "w": 0.26,
+        "h": 0.3
+      },
+      {
+        "role": "the silly one",
+        "x": 0.72,
+        "y": 0.62,
+        "w": 0.26,
+        "h": 0.3
+      }
+    ]
+  }
 }

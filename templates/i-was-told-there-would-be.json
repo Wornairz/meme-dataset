@@ -11,20 +11,10 @@
     "width": 590,
     "height": 462
   },
-  "boxes": [
-    {
-      "role": "the promise that was made",
-      "x": 0.03,
-      "y": 0.02,
-      "w": 0.94,
-      "h": 0.16
-    },
-    {
-      "role": "what is missing",
-      "x": 0.03,
-      "y": 0.8,
-      "w": 0.94,
-      "h": 0.17
+  "layout": {
+    "ttbt": {
+      "top": "the promise that was made",
+      "bottom": "what is missing"
     }
-  ]
+  }
 }

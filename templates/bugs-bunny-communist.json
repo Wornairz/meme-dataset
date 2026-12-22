@@ -12,20 +12,22 @@
     "width": 460,
     "height": 284
   },
-  "boxes": [
-    {
-      "role": "the rousing slogan",
-      "x": 0.6,
-      "y": 0.05,
-      "w": 0.37,
-      "h": 0.22
-    },
-    {
-      "role": "the cause being praised",
-      "x": 0.02,
-      "y": 0.72,
-      "w": 0.4,
-      "h": 0.25
-    }
-  ]
+  "layout": {
+    "boxes": [
+      {
+        "role": "the rousing slogan",
+        "x": 0.6,
+        "y": 0.05,
+        "w": 0.37,
+        "h": 0.22
+      },
+      {
+        "role": "the cause being praised",
+        "x": 0.02,
+        "y": 0.72,
+        "w": 0.4,
+        "h": 0.25
+      }
+    ]
+  }
 }

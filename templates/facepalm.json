@@ -11,20 +11,10 @@
     "width": 1223,
     "height": 1080
   },
-  "boxes": [
-    {
-      "role": "the foolish thing that happened",
-      "x": 0,
-      "y": 0,
-      "w": 1.0,
-      "h": 0.2
-    },
-    {
-      "role": "the despairing remark",
-      "x": 0,
-      "y": 0.8,
-      "w": 1.0,
-      "h": 0.2
+  "layout": {
+    "ttbt": {
+      "top": "the foolish thing that happened",
+      "bottom": "the despairing remark"
     }
-  ]
+  }
 }

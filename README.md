@@ -1,6 +1,6 @@
 # meme-dataset
 
-An open catalogue of meme templates, with the metadata needed to search and fill them: name, aliases, description, when to use it, and the position and role of every text box.
+An open catalogue of meme templates, with the metadata needed to search and fill them: name, aliases, description, when to use it, and where the text goes.
 
 Built for bots and apps that find or create memes from a sentence.
 

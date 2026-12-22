@@ -12,20 +12,10 @@
     "width": 1113,
     "height": 629
   },
-  "boxes": [
-    {
-      "role": "the question being asked",
-      "x": 0.03,
-      "y": 0.02,
-      "w": 0.94,
-      "h": 0.12
-    },
-    {
-      "role": "the answer",
-      "x": 0.03,
-      "y": 0.86,
-      "w": 0.94,
-      "h": 0.12
+  "layout": {
+    "ttbt": {
+      "top": "the question being asked",
+      "bottom": "the answer"
     }
-  ]
+  }
 }

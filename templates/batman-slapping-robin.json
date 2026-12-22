@@ -12,20 +12,22 @@
     "width": 400,
     "height": 387
   },
-  "boxes": [
-    {
-      "role": "what Robin says (left speech bubble)",
-      "x": 0.04,
-      "y": 0.03,
-      "w": 0.42,
-      "h": 0.19
-    },
-    {
-      "role": "what Batman replies (right speech bubble)",
-      "x": 0.53,
-      "y": 0.02,
-      "w": 0.44,
-      "h": 0.16
-    }
-  ]
+  "layout": {
+    "boxes": [
+      {
+        "role": "what Robin says (left speech bubble)",
+        "x": 0.04,
+        "y": 0.03,
+        "w": 0.42,
+        "h": 0.19
+      },
+      {
+        "role": "what Batman replies (right speech bubble)",
+        "x": 0.53,
+        "y": 0.02,
+        "w": 0.44,
+        "h": 0.16
+      }
+    ]
+  }
 }

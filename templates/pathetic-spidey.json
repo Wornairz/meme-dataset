@@ -11,20 +11,33 @@
     "width": 415,
     "height": 300
   },
-  "boxes": [
-    {
-      "role": "what the others get",
-      "x": 0.03,
-      "y": 0.02,
-      "w": 0.94,
-      "h": 0.18
+  "layout": {
+    "ttbt": {
+      "top": "what the others get",
+      "bottom": "what you get"
     },
-    {
-      "role": "what you get",
-      "x": 0.03,
-      "y": 0.8,
-      "w": 0.94,
-      "h": 0.18
-    }
-  ]
+    "boxes": [
+      {
+        "role": "the first one getting rich",
+        "x": 0.02,
+        "y": 0.63,
+        "w": 0.28,
+        "h": 0.18
+      },
+      {
+        "role": "the one picking up scraps",
+        "x": 0.34,
+        "y": 0.8,
+        "w": 0.34,
+        "h": 0.18
+      },
+      {
+        "role": "the other one getting rich",
+        "x": 0.7,
+        "y": 0.63,
+        "w": 0.28,
+        "h": 0.18
+      }
+    ]
+  }
 }

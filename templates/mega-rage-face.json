@@ -11,20 +11,10 @@
     "width": 500,
     "height": 312
   },
-  "boxes": [
-    {
-      "role": "the cause of the fury",
-      "x": 0.03,
-      "y": 0.02,
-      "w": 0.94,
-      "h": 0.18
-    },
-    {
-      "role": "the explosion of rage",
-      "x": 0.03,
-      "y": 0.8,
-      "w": 0.94,
-      "h": 0.18
+  "layout": {
+    "ttbt": {
+      "top": "the cause of the fury",
+      "bottom": "the explosion of rage"
     }
-  ]
+  }
 }

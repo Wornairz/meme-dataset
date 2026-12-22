@@ -11,20 +11,10 @@
     "width": 584,
     "height": 315
   },
-  "boxes": [
-    {
-      "role": "the suspicious thing",
-      "x": 0,
-      "y": 0,
-      "w": 1.0,
-      "h": 0.2
-    },
-    {
-      "role": "the grudging approval",
-      "x": 0,
-      "y": 0.8,
-      "w": 1.0,
-      "h": 0.2
+  "layout": {
+    "ttbt": {
+      "top": "the suspicious thing",
+      "bottom": "the grudging approval"
     }
-  ]
+  }
 }

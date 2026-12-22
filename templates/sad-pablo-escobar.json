@@ -12,27 +12,29 @@
     "width": 720,
     "height": 709
   },
-  "boxes": [
-    {
-      "role": "the first lonely moment",
-      "x": 0.55,
-      "y": 0.03,
-      "w": 0.43,
-      "h": 0.3
-    },
-    {
-      "role": "the second lonely moment",
-      "x": 0.03,
-      "y": 0.52,
-      "w": 0.45,
-      "h": 0.15
-    },
-    {
-      "role": "the third lonely moment",
-      "x": 0.53,
-      "y": 0.52,
-      "w": 0.45,
-      "h": 0.15
-    }
-  ]
+  "layout": {
+    "boxes": [
+      {
+        "role": "the first lonely moment",
+        "x": 0.55,
+        "y": 0.03,
+        "w": 0.43,
+        "h": 0.3
+      },
+      {
+        "role": "the second lonely moment",
+        "x": 0.03,
+        "y": 0.52,
+        "w": 0.45,
+        "h": 0.15
+      },
+      {
+        "role": "the third lonely moment",
+        "x": 0.53,
+        "y": 0.52,
+        "w": 0.45,
+        "h": 0.15
+      }
+    ]
+  }
 }

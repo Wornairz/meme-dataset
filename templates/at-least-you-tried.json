@@ -11,20 +11,10 @@
     "width": 403,
     "height": 403
   },
-  "boxes": [
-    {
-      "role": "the failed attempt",
-      "x": 0,
-      "y": 0,
-      "w": 1.0,
-      "h": 0.2
-    },
-    {
-      "role": "the comforting words",
-      "x": 0,
-      "y": 0.8,
-      "w": 1.0,
-      "h": 0.2
+  "layout": {
+    "ttbt": {
+      "top": "the failed attempt",
+      "bottom": "the comforting words"
     }
-  ]
+  }
 }

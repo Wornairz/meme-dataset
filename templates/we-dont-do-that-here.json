@@ -11,20 +11,10 @@
     "width": 632,
     "height": 536
   },
-  "boxes": [
-    {
-      "role": "the annoying behavior",
-      "x": 0,
-      "y": 0,
-      "w": 1.0,
-      "h": 0.15
-    },
-    {
-      "role": "the firm refusal",
-      "x": 0.1,
-      "y": 0.85,
-      "w": 0.8,
-      "h": 0.15
+  "layout": {
+    "ttbt": {
+      "top": "the annoying behavior",
+      "bottom": "the firm refusal"
     }
-  ]
+  }
 }

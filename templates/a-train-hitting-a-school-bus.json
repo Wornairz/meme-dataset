@@ -12,20 +12,22 @@
     "width": 920,
     "height": 1086
   },
-  "boxes": [
-    {
-      "role": "the calm moment before",
-      "x": 0.03,
-      "y": 0.02,
-      "w": 0.94,
-      "h": 0.08
-    },
-    {
-      "role": "the disaster arriving",
-      "x": 0.03,
-      "y": 0.89,
-      "w": 0.94,
-      "h": 0.09
-    }
-  ]
+  "layout": {
+    "boxes": [
+      {
+        "role": "the calm moment before",
+        "x": 0.03,
+        "y": 0.02,
+        "w": 0.94,
+        "h": 0.08
+      },
+      {
+        "role": "the disaster arriving",
+        "x": 0.03,
+        "y": 0.89,
+        "w": 0.94,
+        "h": 0.09
+      }
+    ]
+  }
 }

@@ -12,13 +12,15 @@
     "width": 1280,
     "height": 1236
   },
-  "boxes": [
-    {
-      "role": "what is written on the scroll",
-      "x": 0.18,
-      "y": 0.56,
-      "w": 0.2,
-      "h": 0.3
-    }
-  ]
+  "layout": {
+    "boxes": [
+      {
+        "role": "what is written on the scroll",
+        "x": 0.18,
+        "y": 0.56,
+        "w": 0.2,
+        "h": 0.3
+      }
+    ]
+  }
 }

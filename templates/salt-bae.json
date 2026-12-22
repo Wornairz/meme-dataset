@@ -11,20 +11,10 @@
     "width": 358,
     "height": 360
   },
-  "boxes": [
-    {
-      "role": "what he is seasoning",
-      "x": 0,
-      "y": 0,
-      "w": 1.0,
-      "h": 0.2
-    },
-    {
-      "role": "the flourish",
-      "x": 0,
-      "y": 0.8,
-      "w": 1.0,
-      "h": 0.2
+  "layout": {
+    "ttbt": {
+      "top": "what he is seasoning",
+      "bottom": "the flourish"
     }
-  ]
+  }
 }

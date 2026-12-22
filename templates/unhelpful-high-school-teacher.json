@@ -11,20 +11,10 @@
     "width": 500,
     "height": 333
   },
-  "boxes": [
-    {
-      "role": "the student's question",
-      "x": 0.03,
-      "y": 0.02,
-      "w": 0.94,
-      "h": 0.16
-    },
-    {
-      "role": "the unhelpful answer",
-      "x": 0.03,
-      "y": 0.78,
-      "w": 0.94,
-      "h": 0.18
+  "layout": {
+    "ttbt": {
+      "top": "the student's question",
+      "bottom": "the unhelpful answer"
     }
-  ]
+  }
 }

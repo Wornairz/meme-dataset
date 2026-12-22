@@ -4,7 +4,7 @@
 
 1. Download `index.html` and open it in your browser.
 2. Paste a [GitHub token](https://github.com/settings/personal-access-tokens/new) limited to this repository, with **Contents** and **Pull requests** read and write permissions. It is stored only in your browser.
-3. Choose "Add a new meme" or a meme to edit, fill in the fields and draw the boxes on the image.
+3. Choose "Add a new meme" or a meme to edit, fill in the fields and say where the text goes.
 4. Press the button: it opens a pull request, to be reviewed and merged.
 
 The form needs write access to the repository. If you don't have it, fork the repository, edit the files by hand and open a pull request.
@@ -20,15 +20,34 @@ Each meme has two files with the same name, lowercase with hyphens: `templates/<
   "description": "What the picture shows.",
   "usage": "When to use it, in plain words.",
   "image": { "file": "images/drake-yes-no.png", "width": 446, "height": 698 },
-  "boxes": [
-    { "role": "the rejected option", "x": 0, "y": 0, "w": 1, "h": 0.2 },
-    { "role": "the preferred option", "x": 0, "y": 0.8, "w": 1, "h": 0.2 }
-  ]
+  "layout": {
+    "boxes": [
+      { "role": "the rejected option", "x": 0, "y": 0, "w": 1, "h": 0.2 },
+      { "role": "the preferred option", "x": 0, "y": 0.8, "w": 1, "h": 0.2 }
+    ]
+  }
 }
 ```
 
-- `boxes` are listed in reading order. `x` and `y` are the top left corner, `w` and `h` the size, all as fractions of the image (0 to 1).
+## Layout
+
+`layout` says where the text goes. It has `ttbt`, `boxes`, or both when the meme works either way.
+
+`ttbt` (top text, bottom text) is the classic caption: no coordinates, the text is placed at the top and at the bottom of the image. Say what goes on each line. If the meme only uses one line, leave out the other.
+
+```json
+"layout": {
+  "ttbt": { "top": "the setup", "bottom": "the punchline" }
+}
+```
+
+`boxes` is for text that belongs in a specific spot: on a person, a sign, a panel.
+
+- They are listed in reading order. `x` and `y` are the top left corner, `w` and `h` the size, all as fractions of the image (0 to 1).
 - `role` says what to write there.
+
+## Rules
+
 - Name, aliases, description, usage and roles are written in **English**.
 - `aliases` is optional, all the other fields are required.
 

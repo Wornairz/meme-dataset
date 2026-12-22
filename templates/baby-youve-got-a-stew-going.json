@@ -11,20 +11,10 @@
     "width": 1083,
     "height": 810
   },
-  "boxes": [
-    {
-      "role": "the unexpected thing",
-      "x": 0,
-      "y": 0,
-      "w": 1.0,
-      "h": 0.2
-    },
-    {
-      "role": "the compliment",
-      "x": 0,
-      "y": 0.8,
-      "w": 1.0,
-      "h": 0.2
+  "layout": {
+    "ttbt": {
+      "top": "the unexpected thing",
+      "bottom": "the compliment"
     }
-  ]
+  }
 }

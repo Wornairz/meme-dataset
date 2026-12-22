@@ -12,20 +12,22 @@
     "width": 598,
     "height": 420
   },
-  "boxes": [
-    {
-      "role": "the one watching from inside",
-      "x": 0.02,
-      "y": 0.75,
-      "w": 0.5,
-      "h": 0.22
-    },
-    {
-      "role": "the ones having fun outside",
-      "x": 0.54,
-      "y": 0.75,
-      "w": 0.44,
-      "h": 0.2
-    }
-  ]
+  "layout": {
+    "boxes": [
+      {
+        "role": "the one watching from inside",
+        "x": 0.02,
+        "y": 0.75,
+        "w": 0.5,
+        "h": 0.22
+      },
+      {
+        "role": "the ones having fun outside",
+        "x": 0.54,
+        "y": 0.75,
+        "w": 0.44,
+        "h": 0.2
+      }
+    ]
+  }
 }

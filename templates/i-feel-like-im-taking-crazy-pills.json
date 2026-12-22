@@ -11,20 +11,10 @@
     "width": 1326,
     "height": 902
   },
-  "boxes": [
-    {
-      "role": "the obvious thing nobody sees",
-      "x": 0,
-      "y": 0,
-      "w": 1.0,
-      "h": 0.2
-    },
-    {
-      "role": "the shouted reaction",
-      "x": 0,
-      "y": 0.8,
-      "w": 1.0,
-      "h": 0.2
+  "layout": {
+    "ttbt": {
+      "top": "the obvious thing nobody sees",
+      "bottom": "the shouted reaction"
     }
-  ]
+  }
 }

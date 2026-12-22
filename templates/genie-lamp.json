@@ -11,20 +11,22 @@
     "width": 500,
     "height": 542
   },
-  "boxes": [
-    {
-      "role": "the huge power",
-      "x": 0,
-      "y": 0,
-      "w": 1.0,
-      "h": 0.2
-    },
-    {
-      "role": "the tiny space",
-      "x": 0,
-      "y": 0.8,
-      "w": 1.0,
-      "h": 0.2
-    }
-  ]
+  "layout": {
+    "boxes": [
+      {
+        "role": "the huge power",
+        "x": 0,
+        "y": 0,
+        "w": 1.0,
+        "h": 0.2
+      },
+      {
+        "role": "the tiny space",
+        "x": 0,
+        "y": 0.8,
+        "w": 1.0,
+        "h": 0.2
+      }
+    ]
+  }
 }

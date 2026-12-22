@@ -12,20 +12,10 @@
     "width": 620,
     "height": 713
   },
-  "boxes": [
-    {
-      "role": "the first part of the wise saying",
-      "x": 0.03,
-      "y": 0.02,
-      "w": 0.94,
-      "h": 0.2
-    },
-    {
-      "role": "the twist at the end",
-      "x": 0.03,
-      "y": 0.78,
-      "w": 0.94,
-      "h": 0.2
+  "layout": {
+    "ttbt": {
+      "top": "the first part of the wise saying",
+      "bottom": "the twist at the end"
     }
-  ]
+  }
 }

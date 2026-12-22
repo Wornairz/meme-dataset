@@ -12,20 +12,10 @@
     "width": 590,
     "height": 775
   },
-  "boxes": [
-    {
-      "role": "the old-fashioned opening",
-      "x": 0,
-      "y": 0,
-      "w": 1.0,
-      "h": 0.2
-    },
-    {
-      "role": "the formal rewording",
-      "x": 0,
-      "y": 0.8,
-      "w": 1.0,
-      "h": 0.2
+  "layout": {
+    "ttbt": {
+      "top": "the old-fashioned opening",
+      "bottom": "the formal rewording"
     }
-  ]
+  }
 }

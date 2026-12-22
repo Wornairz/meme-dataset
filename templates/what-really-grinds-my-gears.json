@@ -11,20 +11,10 @@
     "width": 620,
     "height": 464
   },
-  "boxes": [
-    {
-      "role": "what really grinds my gears",
-      "x": 0,
-      "y": 0,
-      "w": 1.0,
-      "h": 0.2
-    },
-    {
-      "role": "the complaint",
-      "x": 0,
-      "y": 0.8,
-      "w": 1.0,
-      "h": 0.2
+  "layout": {
+    "ttbt": {
+      "top": "what really grinds my gears",
+      "bottom": "the complaint"
     }
-  ]
+  }
 }

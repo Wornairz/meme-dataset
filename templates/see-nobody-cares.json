@@ -11,20 +11,10 @@
     "width": 455,
     "height": 262
   },
-  "boxes": [
-    {
-      "role": "what was said",
-      "x": 0,
-      "y": 0,
-      "w": 1.0,
-      "h": 0.2
-    },
-    {
-      "role": "the dismissive reply",
-      "x": 0,
-      "y": 0.8,
-      "w": 1.0,
-      "h": 0.19999999999999996
+  "layout": {
+    "ttbt": {
+      "top": "what was said",
+      "bottom": "the dismissive reply"
     }
-  ]
+  }
 }

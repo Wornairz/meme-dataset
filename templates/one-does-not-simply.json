@@ -11,20 +11,10 @@
     "width": 568,
     "height": 335
   },
-  "boxes": [
-    {
-      "role": "the start of the warning: One does not simply...",
-      "x": 0.03,
-      "y": 0.02,
-      "w": 0.94,
-      "h": 0.24
-    },
-    {
-      "role": "the task that is harder than it looks",
-      "x": 0.03,
-      "y": 0.76,
-      "w": 0.94,
-      "h": 0.22
+  "layout": {
+    "ttbt": {
+      "top": "the start of the warning: One does not simply...",
+      "bottom": "the task that is harder than it looks"
     }
-  ]
+  }
 }

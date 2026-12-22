@@ -11,20 +11,22 @@
     "width": 986,
     "height": 986
   },
-  "boxes": [
-    {
-      "role": "the first pose",
-      "x": 0,
-      "y": 0,
-      "w": 0.48,
-      "h": 0.5
-    },
-    {
-      "role": "the second pose",
-      "x": 0,
-      "y": 0.5,
-      "w": 0.48,
-      "h": 0.5
-    }
-  ]
+  "layout": {
+    "boxes": [
+      {
+        "role": "the first pose",
+        "x": 0,
+        "y": 0,
+        "w": 0.48,
+        "h": 0.5
+      },
+      {
+        "role": "the second pose",
+        "x": 0,
+        "y": 0.5,
+        "w": 0.48,
+        "h": 0.5
+      }
+    ]
+  }
 }

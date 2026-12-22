@@ -12,20 +12,10 @@
     "width": 550,
     "height": 414
   },
-  "boxes": [
-    {
-      "role": "what is being judged",
-      "x": 0.03,
-      "y": 0.02,
-      "w": 0.94,
-      "h": 0.18
-    },
-    {
-      "role": "the harsh verdict",
-      "x": 0.03,
-      "y": 0.78,
-      "w": 0.94,
-      "h": 0.2
+  "layout": {
+    "ttbt": {
+      "top": "what is being judged",
+      "bottom": "the harsh verdict"
     }
-  ]
+  }
 }

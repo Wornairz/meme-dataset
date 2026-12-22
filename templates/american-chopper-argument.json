@@ -11,48 +11,50 @@
     "width": 1793,
     "height": 1494
   },
-  "boxes": [
-    {
-      "role": "first speaker, turn 1",
-      "x": 0,
-      "y": 0.2,
-      "w": 0.495,
-      "h": 0.13
-    },
-    {
-      "role": "second speaker, turn 1",
-      "x": 0.495,
-      "y": 0.2,
-      "w": 0.505,
-      "h": 0.13
-    },
-    {
-      "role": "first speaker, turn 2",
-      "x": 0,
-      "y": 0.535,
-      "w": 0.495,
-      "h": 0.13
-    },
-    {
-      "role": "second speaker, turn 2",
-      "x": 0.495,
-      "y": 0.525,
-      "w": 0.505,
-      "h": 0.14
-    },
-    {
-      "role": "first speaker, turn 3",
-      "x": 0,
-      "y": 0.87,
-      "w": 0.5,
-      "h": 0.13
-    },
-    {
-      "role": "second speaker, turn 3",
-      "x": 0.5,
-      "y": 0.87,
-      "w": 0.5,
-      "h": 0.13
-    }
-  ]
+  "layout": {
+    "boxes": [
+      {
+        "role": "first speaker, turn 1",
+        "x": 0,
+        "y": 0.2,
+        "w": 0.495,
+        "h": 0.13
+      },
+      {
+        "role": "second speaker, turn 1",
+        "x": 0.495,
+        "y": 0.2,
+        "w": 0.505,
+        "h": 0.13
+      },
+      {
+        "role": "first speaker, turn 2",
+        "x": 0,
+        "y": 0.535,
+        "w": 0.495,
+        "h": 0.13
+      },
+      {
+        "role": "second speaker, turn 2",
+        "x": 0.495,
+        "y": 0.525,
+        "w": 0.505,
+        "h": 0.14
+      },
+      {
+        "role": "first speaker, turn 3",
+        "x": 0,
+        "y": 0.87,
+        "w": 0.5,
+        "h": 0.13
+      },
+      {
+        "role": "second speaker, turn 3",
+        "x": 0.5,
+        "y": 0.87,
+        "w": 0.5,
+        "h": 0.13
+      }
+    ]
+  }
 }

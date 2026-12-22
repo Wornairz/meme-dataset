@@ -11,20 +11,10 @@
     "width": 500,
     "height": 607
   },
-  "boxes": [
-    {
-      "role": "the first statement",
-      "x": 0,
-      "y": 0,
-      "w": 1.0,
-      "h": 0.2
-    },
-    {
-      "role": "the confused conclusion",
-      "x": 0,
-      "y": 0.8,
-      "w": 1.0,
-      "h": 0.2
+  "layout": {
+    "ttbt": {
+      "top": "the first statement",
+      "bottom": "the confused conclusion"
     }
-  ]
+  }
 }

@@ -11,20 +11,10 @@
     "width": 624,
     "height": 352
   },
-  "boxes": [
-    {
-      "role": "what the customer asks for",
-      "x": 0.03,
-      "y": 0.02,
-      "w": 0.94,
-      "h": 0.15
-    },
-    {
-      "role": "the lowball answer 'best I can do'",
-      "x": 0.03,
-      "y": 0.82,
-      "w": 0.94,
-      "h": 0.15
+  "layout": {
+    "ttbt": {
+      "top": "what the customer asks for",
+      "bottom": "the lowball answer 'best I can do'"
     }
-  ]
+  }
 }

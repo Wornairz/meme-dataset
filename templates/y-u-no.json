@@ -11,20 +11,10 @@
     "width": 498,
     "height": 374
   },
-  "boxes": [
-    {
-      "role": "the person asked",
-      "x": 0,
-      "y": 0,
-      "w": 1.0,
-      "h": 0.2
-    },
-    {
-      "role": "the complaint",
-      "x": 0,
-      "y": 0.8,
-      "w": 1.0,
-      "h": 0.2
+  "layout": {
+    "ttbt": {
+      "top": "the person asked",
+      "bottom": "the complaint"
     }
-  ]
+  }
 }

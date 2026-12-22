@@ -12,27 +12,29 @@
     "width": 423,
     "height": 600
   },
-  "boxes": [
-    {
-      "role": "the child's worry",
-      "x": 0.03,
-      "y": 0.02,
-      "w": 0.5,
-      "h": 0.18
-    },
-    {
-      "role": "the comforting reply",
-      "x": 0.15,
-      "y": 0.56,
-      "w": 0.55,
-      "h": 0.09
-    },
-    {
-      "role": "the quiet resolution",
-      "x": 0.05,
-      "y": 0.68,
-      "w": 0.9,
-      "h": 0.1
-    }
-  ]
+  "layout": {
+    "boxes": [
+      {
+        "role": "the child's worry",
+        "x": 0.03,
+        "y": 0.02,
+        "w": 0.5,
+        "h": 0.18
+      },
+      {
+        "role": "the comforting reply",
+        "x": 0.15,
+        "y": 0.56,
+        "w": 0.55,
+        "h": 0.09
+      },
+      {
+        "role": "the quiet resolution",
+        "x": 0.05,
+        "y": 0.68,
+        "w": 0.9,
+        "h": 0.1
+      }
+    ]
+  }
 }

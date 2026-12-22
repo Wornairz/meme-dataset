@@ -11,20 +11,10 @@
     "width": 1200,
     "height": 752
   },
-  "boxes": [
-    {
-      "role": "the mistake",
-      "x": 0,
-      "y": 0,
-      "w": 1.0,
-      "h": 0.2
-    },
-    {
-      "role": "the realization of the consequences",
-      "x": 0,
-      "y": 0.8,
-      "w": 1.0,
-      "h": 0.2
+  "layout": {
+    "ttbt": {
+      "top": "the mistake",
+      "bottom": "the realization of the consequences"
     }
-  ]
+  }
 }

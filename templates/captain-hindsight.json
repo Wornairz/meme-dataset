@@ -11,20 +11,10 @@
     "width": 600,
     "height": 450
   },
-  "boxes": [
-    {
-      "role": "the problem",
-      "x": 0,
-      "y": 0,
-      "w": 1.0,
-      "h": 0.2
-    },
-    {
-      "role": "the obvious solution after the fact",
-      "x": 0,
-      "y": 0.8,
-      "w": 1.0,
-      "h": 0.2
+  "layout": {
+    "ttbt": {
+      "top": "the problem",
+      "bottom": "the obvious solution after the fact"
     }
-  ]
+  }
 }

@@ -12,27 +12,29 @@
     "width": 1587,
     "height": 1425
   },
-  "boxes": [
-    {
-      "role": "the person misreading things",
-      "x": 0.03,
-      "y": 0.72,
-      "w": 0.3,
-      "h": 0.23
-    },
-    {
-      "role": "the thing being misidentified",
-      "x": 0.72,
-      "y": 0.03,
-      "w": 0.26,
-      "h": 0.28
-    },
-    {
-      "role": "the wrong question",
-      "x": 0.35,
-      "y": 0.85,
-      "w": 0.6,
-      "h": 0.13
-    }
-  ]
+  "layout": {
+    "boxes": [
+      {
+        "role": "the person misreading things",
+        "x": 0.03,
+        "y": 0.72,
+        "w": 0.3,
+        "h": 0.23
+      },
+      {
+        "role": "the thing being misidentified",
+        "x": 0.72,
+        "y": 0.03,
+        "w": 0.26,
+        "h": 0.28
+      },
+      {
+        "role": "the wrong question",
+        "x": 0.35,
+        "y": 0.85,
+        "w": 0.6,
+        "h": 0.13
+      }
+    ]
+  }
 }

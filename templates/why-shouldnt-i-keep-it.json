@@ -11,20 +11,22 @@
     "width": 500,
     "height": 499
   },
-  "boxes": [
-    {
-      "role": "the justification",
-      "x": 0,
-      "y": 0.4,
-      "w": 1.0,
-      "h": 0.1
-    },
-    {
-      "role": "the defensive question",
-      "x": 0,
-      "y": 0.9,
-      "w": 1.0,
-      "h": 0.1
-    }
-  ]
+  "layout": {
+    "boxes": [
+      {
+        "role": "the justification",
+        "x": 0,
+        "y": 0.4,
+        "w": 1.0,
+        "h": 0.1
+      },
+      {
+        "role": "the defensive question",
+        "x": 0,
+        "y": 0.9,
+        "w": 1.0,
+        "h": 0.1
+      }
+    ]
+  }
 }

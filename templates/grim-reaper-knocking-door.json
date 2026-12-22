@@ -12,20 +12,22 @@
     "width": 500,
     "height": 312
   },
-  "boxes": [
-    {
-      "role": "the earlier victim",
-      "x": 0.07,
-      "y": 0.12,
-      "w": 0.14,
-      "h": 0.3
-    },
-    {
-      "role": "the one it comes for next",
-      "x": 0.7,
-      "y": 0.12,
-      "w": 0.18,
-      "h": 0.35
-    }
-  ]
+  "layout": {
+    "boxes": [
+      {
+        "role": "the earlier victim",
+        "x": 0.07,
+        "y": 0.12,
+        "w": 0.14,
+        "h": 0.3
+      },
+      {
+        "role": "the one it comes for next",
+        "x": 0.7,
+        "y": 0.12,
+        "w": 0.18,
+        "h": 0.35
+      }
+    ]
+  }
 }

@@ -12,20 +12,10 @@
     "width": 680,
     "height": 550
   },
-  "boxes": [
-    {
-      "role": "the uncomfortable situation",
-      "x": 0.03,
-      "y": 0.02,
-      "w": 0.94,
-      "h": 0.15
-    },
-    {
-      "role": "the uneasy reaction",
-      "x": 0.03,
-      "y": 0.82,
-      "w": 0.94,
-      "h": 0.15
+  "layout": {
+    "ttbt": {
+      "top": "the uncomfortable situation",
+      "bottom": "the uneasy reaction"
     }
-  ]
+  }
 }

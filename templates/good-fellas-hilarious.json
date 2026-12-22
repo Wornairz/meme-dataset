@@ -12,20 +12,10 @@
     "width": 1600,
     "height": 1150
   },
-  "boxes": [
-    {
-      "role": "the joke or statement",
-      "x": 0.03,
-      "y": 0.02,
-      "w": 0.94,
-      "h": 0.14
-    },
-    {
-      "role": "the laughing reaction",
-      "x": 0.03,
-      "y": 0.84,
-      "w": 0.94,
-      "h": 0.14
+  "layout": {
+    "ttbt": {
+      "top": "the joke or statement",
+      "bottom": "the laughing reaction"
     }
-  ]
+  }
 }

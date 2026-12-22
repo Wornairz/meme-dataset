@@ -12,20 +12,22 @@
     "width": 300,
     "height": 418
   },
-  "boxes": [
-    {
-      "role": "what you would show off",
-      "x": 0.02,
-      "y": 0.02,
-      "w": 0.96,
-      "h": 0.1
-    },
-    {
-      "role": "the sad truth that you don't have it",
-      "x": 0.02,
-      "y": 0.88,
-      "w": 0.96,
-      "h": 0.1
-    }
-  ]
+  "layout": {
+    "boxes": [
+      {
+        "role": "what you would show off",
+        "x": 0.02,
+        "y": 0.02,
+        "w": 0.96,
+        "h": 0.1
+      },
+      {
+        "role": "the sad truth that you don't have it",
+        "x": 0.02,
+        "y": 0.88,
+        "w": 0.96,
+        "h": 0.1
+      }
+    ]
+  }
 }

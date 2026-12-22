@@ -11,20 +11,10 @@
     "width": 680,
     "height": 382
   },
-  "boxes": [
-    {
-      "role": "the awkward situation",
-      "x": 0,
-      "y": 0,
-      "w": 1.0,
-      "h": 0.2
-    },
-    {
-      "role": "the cringe punchline",
-      "x": 0,
-      "y": 0.8,
-      "w": 1.0,
-      "h": 0.2
+  "layout": {
+    "ttbt": {
+      "top": "the awkward situation",
+      "bottom": "the cringe punchline"
     }
-  ]
+  }
 }

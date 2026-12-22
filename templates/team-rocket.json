@@ -11,20 +11,10 @@
     "width": 500,
     "height": 452
   },
-  "boxes": [
-    {
-      "role": "the plan",
-      "x": 0.03,
-      "y": 0.02,
-      "w": 0.94,
-      "h": 0.18
-    },
-    {
-      "role": "the failed outcome",
-      "x": 0.03,
-      "y": 0.8,
-      "w": 0.94,
-      "h": 0.18
+  "layout": {
+    "ttbt": {
+      "top": "the plan",
+      "bottom": "the failed outcome"
     }
-  ]
+  }
 }

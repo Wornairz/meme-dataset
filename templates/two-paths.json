@@ -12,27 +12,29 @@
     "width": 416,
     "height": 416
   },
-  "boxes": [
-    {
-      "role": "the bright path",
-      "x": 0.05,
-      "y": 0.43,
-      "w": 0.2,
-      "h": 0.22
-    },
-    {
-      "role": "the dark path",
-      "x": 0.72,
-      "y": 0.43,
-      "w": 0.24,
-      "h": 0.22
-    },
-    {
-      "role": "the person choosing",
-      "x": 0.05,
-      "y": 0.8,
-      "w": 0.33,
-      "h": 0.15
-    }
-  ]
+  "layout": {
+    "boxes": [
+      {
+        "role": "the bright path",
+        "x": 0.05,
+        "y": 0.43,
+        "w": 0.2,
+        "h": 0.22
+      },
+      {
+        "role": "the dark path",
+        "x": 0.72,
+        "y": 0.43,
+        "w": 0.24,
+        "h": 0.22
+      },
+      {
+        "role": "the person choosing",
+        "x": 0.05,
+        "y": 0.8,
+        "w": 0.33,
+        "h": 0.15
+      }
+    ]
+  }
 }

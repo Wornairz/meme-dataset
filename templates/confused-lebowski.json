@@ -11,20 +11,10 @@
     "width": 300,
     "height": 300
   },
-  "boxes": [
-    {
-      "role": "the weird thing",
-      "x": 0.03,
-      "y": 0.02,
-      "w": 0.94,
-      "h": 0.18
-    },
-    {
-      "role": "the confused question",
-      "x": 0.03,
-      "y": 0.8,
-      "w": 0.94,
-      "h": 0.18
+  "layout": {
+    "ttbt": {
+      "top": "the weird thing",
+      "bottom": "the confused question"
     }
-  ]
+  }
 }

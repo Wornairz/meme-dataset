@@ -11,20 +11,22 @@
     "width": 1061,
     "height": 1292
   },
-  "boxes": [
-    {
-      "role": "the question",
-      "x": 0.3,
-      "y": 0.12,
-      "w": 0.7,
-      "h": 0.2
-    },
-    {
-      "role": "the unexpected reply",
-      "x": 0,
-      "y": 0.8,
-      "w": 0.6,
-      "h": 0.2
-    }
-  ]
+  "layout": {
+    "boxes": [
+      {
+        "role": "the question",
+        "x": 0.3,
+        "y": 0.12,
+        "w": 0.7,
+        "h": 0.2
+      },
+      {
+        "role": "the unexpected reply",
+        "x": 0,
+        "y": 0.8,
+        "w": 0.6,
+        "h": 0.2
+      }
+    ]
+  }
 }

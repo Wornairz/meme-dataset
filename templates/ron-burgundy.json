@@ -12,20 +12,10 @@
     "width": 500,
     "height": 332
   },
-  "boxes": [
-    {
-      "role": "the news story",
-      "x": 0.03,
-      "y": 0.02,
-      "w": 0.94,
-      "h": 0.12
-    },
-    {
-      "role": "the absurd twist",
-      "x": 0.03,
-      "y": 0.8,
-      "w": 0.94,
-      "h": 0.17
+  "layout": {
+    "ttbt": {
+      "top": "the news story",
+      "bottom": "the absurd twist"
     }
-  ]
+  }
 }

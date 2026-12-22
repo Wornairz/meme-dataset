@@ -12,20 +12,22 @@
     "width": 395,
     "height": 650
   },
-  "boxes": [
-    {
-      "role": "what the crowd begs for",
-      "x": 0.03,
-      "y": 0.22,
-      "w": 0.94,
-      "h": 0.1
-    },
-    {
-      "role": "the crowd's cheering reaction",
-      "x": 0.03,
-      "y": 0.86,
-      "w": 0.94,
-      "h": 0.1
-    }
-  ]
+  "layout": {
+    "boxes": [
+      {
+        "role": "what the crowd begs for",
+        "x": 0.03,
+        "y": 0.22,
+        "w": 0.94,
+        "h": 0.1
+      },
+      {
+        "role": "the crowd's cheering reaction",
+        "x": 0.03,
+        "y": 0.86,
+        "w": 0.94,
+        "h": 0.1
+      }
+    ]
+  }
 }

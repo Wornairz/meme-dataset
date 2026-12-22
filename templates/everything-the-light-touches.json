@@ -11,20 +11,10 @@
     "width": 954,
     "height": 576
   },
-  "boxes": [
-    {
-      "role": "everything the light touches is",
-      "x": 0,
-      "y": 0,
-      "w": 1.0,
-      "h": 0.2
-    },
-    {
-      "role": "the exception",
-      "x": 0,
-      "y": 0.8,
-      "w": 1.0,
-      "h": 0.2
+  "layout": {
+    "ttbt": {
+      "top": "everything the light touches is",
+      "bottom": "the exception"
     }
-  ]
+  }
 }

@@ -11,20 +11,10 @@
     "width": 500,
     "height": 375
   },
-  "boxes": [
-    {
-      "role": "the boring situation",
-      "x": 0,
-      "y": 0,
-      "w": 1.0,
-      "h": 0.2
-    },
-    {
-      "role": "the dramatic exit",
-      "x": 0,
-      "y": 0.8,
-      "w": 1.0,
-      "h": 0.2
+  "layout": {
+    "ttbt": {
+      "top": "the boring situation",
+      "bottom": "the dramatic exit"
     }
-  ]
+  }
 }

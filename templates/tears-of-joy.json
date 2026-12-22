@@ -11,20 +11,10 @@
     "width": 171,
     "height": 183
   },
-  "boxes": [
-    {
-      "role": "what happened",
-      "x": 0.03,
-      "y": 0.02,
-      "w": 0.94,
-      "h": 0.18
-    },
-    {
-      "role": "the emotional reaction",
-      "x": 0.03,
-      "y": 0.8,
-      "w": 0.94,
-      "h": 0.18
+  "layout": {
+    "ttbt": {
+      "top": "what happened",
+      "bottom": "the emotional reaction"
     }
-  ]
+  }
 }

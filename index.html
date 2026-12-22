@@ -16,6 +16,9 @@
   .box { position: absolute; box-sizing: border-box; border: 2px solid #0a84ff; background: rgba(10,132,255,.2); cursor: move; }
   .box span { background: #0a84ff; color: #fff; padding: 0 5px; font-size: 13px; pointer-events: none; }
   .box i { position: absolute; right: -2px; bottom: -2px; width: 20px; height: 20px; background: #0a84ff; cursor: nwse-resize; }
+  .check { font-weight: 400; }
+  .check input { width: auto; }
+  #ttbtFields input { margin-top: 6px; }
   .row { display: flex; gap: 8px; align-items: center; margin-top: 6px; }
   #save { margin-top: 20px; width: 100%; }
   #status { min-height: 1.4em; font-weight: 600; }
@@ -50,9 +53,19 @@
 <label for="file">Image</label>
 <input id="file" type="file" accept="image/png,image/jpeg,image/gif,image/webp">
 
-<p><small>Drag on the image to draw a text box. Drag a box to move it, or its blue corner to resize it. Draw them in reading order.</small></p>
 <div id="stage" hidden><img id="img" alt="" draggable="false"></div>
-<div id="rows"></div>
+
+<label>Where does the text go? <small>(one or both)</small></label>
+<label class="check"><input id="useTtbt" type="checkbox"> ttbt: top text, bottom text</label>
+<div id="ttbtFields">
+  <input id="top" aria-label="What goes in the top text" placeholder="What goes in the top text (leave empty if unused)">
+  <input id="bottom" aria-label="What goes in the bottom text" placeholder="What goes in the bottom text (leave empty if unused)">
+</div>
+<label class="check"><input id="useBoxes" type="checkbox"> boxes: text in specific spots</label>
+<div id="boxFields">
+  <p><small>Drag on the image to draw a text box. Drag a box to move it, or its blue corner to resize it. Draw them in reading order.</small></p>
+  <div id="rows"></div>
+</div>
 
 <button id="save">Propose the change (opens a pull request)</button>
 <p id="status" role="status"></p>
@@ -114,12 +127,21 @@ async function refreshList() {
   }
 }
 
+// show only the fields of the chosen layouts
+function showLayouts() {
+  $('ttbtFields').hidden = !$('useTtbt').checked;
+  $('boxFields').hidden = !$('useBoxes').checked;
+  drawRows();
+}
+
 function clearForm() {
   slug = null; loaded = null; newImage = null; boxes = [];
-  for (const id of ['name', 'aliases', 'description', 'usage', 'file']) $(id).value = '';
+  for (const id of ['name', 'aliases', 'description', 'usage', 'file', 'top', 'bottom']) $(id).value = '';
+  $('useTtbt').checked = true;
+  $('useBoxes').checked = false;
   $('img').removeAttribute('src');
   $('stage').hidden = true;
-  drawRows();
+  showLayouts();
 }
 
 function showImage(blob) {
@@ -141,9 +163,14 @@ async function load(name) {
     $('aliases').value = (data.aliases || []).join('\n');
     $('description').value = data.description;
     $('usage').value = data.usage;
-    boxes = data.boxes.map(b => ({ ...b }));
+    const { ttbt, boxes: saved } = data.layout;
+    $('useTtbt').checked = !!ttbt;
+    $('useBoxes').checked = !!saved;
+    $('top').value = ttbt?.top || '';
+    $('bottom').value = ttbt?.bottom || '';
+    boxes = (saved || []).map(b => ({ ...b }));
     showImage(image);
-    drawRows();
+    showLayouts();
     status('');
   } catch (e) {
     $('pick').value = '';
@@ -155,6 +182,7 @@ async function load(name) {
 
 function drawBoxes() {
   $('stage').querySelectorAll('.box').forEach(el => el.remove());
+  if (!$('useBoxes').checked) return;
   boxes.forEach((b, i) => {
     const el = document.createElement('div');
     el.className = 'box';
@@ -198,6 +226,7 @@ function point(e) {
 
 $('stage').addEventListener('pointerdown', e => {
   e.preventDefault();
+  if (!$('useBoxes').checked) return;
   const p = point(e);
   const el = e.target.closest('.box');
   if (el) {
@@ -257,7 +286,17 @@ async function save() {
   if (!$('token').value.trim()) { $('tokenPanel').open = true; throw new Error('The GitHub token is missing.'); }
   if (!name || !target || !description || !usage) throw new Error('Fill in name, what the picture shows and when to use it.');
   if (!newImage && !loaded) throw new Error('Choose an image.');
-  if (!boxes.length || boxes.some(b => !b.role.trim())) throw new Error('At least one box is needed, and every box must say what goes in it.');
+  const layout = {};
+  if ($('useTtbt').checked) {
+    layout.ttbt = {};
+    for (const id of ['top', 'bottom']) if ($(id).value.trim()) layout.ttbt[id] = $(id).value.trim();
+    if (!Object.keys(layout.ttbt).length) throw new Error('Say what goes in the top or bottom text.');
+  }
+  if ($('useBoxes').checked) {
+    if (!boxes.length || boxes.some(b => !b.role.trim())) throw new Error('Draw at least one box, and say what goes in every box.');
+    layout.boxes = boxes.map(b => ({ role: b.role.trim(), x: b.x, y: b.y, w: b.w, h: b.h }));
+  }
+  if (!Object.keys(layout).length) throw new Error('Choose where the text goes: ttbt, boxes or both.');
   if (!slug && (await listSlugs()).includes(target)) throw new Error(`"${target}" already exists: pick it from the menu to edit it.`);
 
   status('Saving...');
@@ -270,7 +309,7 @@ async function save() {
     description,
     usage,
     image,
-    boxes: boxes.map(b => ({ role: b.role.trim(), x: b.x, y: b.y, w: b.w, h: b.h })),
+    layout,
   };
 
   // the author is whoever uses the form, with their GitHub noreply email
@@ -305,6 +344,7 @@ $('token').onchange = () => {
   refreshList();
 };
 $('pick').onchange = () => load($('pick').value);
+$('useTtbt').onchange = $('useBoxes').onchange = showLayouts;
 $('file').onchange = () => {
   const file = $('file').files[0];
   if (!file) return;

@@ -12,20 +12,22 @@
     "width": 820,
     "height": 565
   },
-  "boxes": [
-    {
-      "role": "the huge result at the end of the chain",
-      "x": 0.1,
-      "y": 0.1,
-      "w": 0.16,
-      "h": 0.45
-    },
-    {
-      "role": "the tiny first step",
-      "x": 0.55,
-      "y": 0.03,
-      "w": 0.4,
-      "h": 0.25
-    }
-  ]
+  "layout": {
+    "boxes": [
+      {
+        "role": "the huge result at the end of the chain",
+        "x": 0.1,
+        "y": 0.1,
+        "w": 0.16,
+        "h": 0.45
+      },
+      {
+        "role": "the tiny first step",
+        "x": 0.55,
+        "y": 0.03,
+        "w": 0.4,
+        "h": 0.25
+      }
+    ]
+  }
 }

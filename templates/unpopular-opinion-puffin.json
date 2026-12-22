@@ -11,20 +11,10 @@
     "width": 620,
     "height": 465
   },
-  "boxes": [
-    {
-      "role": "the unpopular opinion",
-      "x": 0,
-      "y": 0,
-      "w": 1.0,
-      "h": 0.2
-    },
-    {
-      "role": "the justification",
-      "x": 0,
-      "y": 0.8,
-      "w": 1.0,
-      "h": 0.2
+  "layout": {
+    "ttbt": {
+      "top": "the unpopular opinion",
+      "bottom": "the justification"
     }
-  ]
+  }
 }

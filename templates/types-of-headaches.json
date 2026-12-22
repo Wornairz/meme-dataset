@@ -11,13 +11,15 @@
     "width": 483,
     "height": 497
   },
-  "boxes": [
-    {
-      "role": "the worst kind of headache",
-      "x": 0.5,
-      "y": 0.64,
-      "w": 0.45,
-      "h": 0.08
-    }
-  ]
+  "layout": {
+    "boxes": [
+      {
+        "role": "the worst kind of headache",
+        "x": 0.5,
+        "y": 0.64,
+        "w": 0.45,
+        "h": 0.08
+      }
+    ]
+  }
 }

@@ -12,20 +12,22 @@
     "width": 620,
     "height": 1066
   },
-  "boxes": [
-    {
-      "role": "the first speaker's line",
-      "x": 0.03,
-      "y": 0.28,
-      "w": 0.94,
-      "h": 0.08
-    },
-    {
-      "role": "the second speaker's reply",
-      "x": 0.03,
-      "y": 0.7,
-      "w": 0.94,
-      "h": 0.08
-    }
-  ]
+  "layout": {
+    "boxes": [
+      {
+        "role": "the first speaker's line",
+        "x": 0.03,
+        "y": 0.28,
+        "w": 0.94,
+        "h": 0.08
+      },
+      {
+        "role": "the second speaker's reply",
+        "x": 0.03,
+        "y": 0.7,
+        "w": 0.94,
+        "h": 0.08
+      }
+    ]
+  }
 }

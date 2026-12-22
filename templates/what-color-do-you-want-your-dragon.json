@@ -11,13 +11,15 @@
     "width": 508,
     "height": 505
   },
-  "boxes": [
-    {
-      "role": "the 'realistic' wish that is even less likely",
-      "x": 0.22,
-      "y": 0.505,
-      "w": 0.25,
-      "h": 0.119
-    }
-  ]
+  "layout": {
+    "boxes": [
+      {
+        "role": "the 'realistic' wish that is even less likely",
+        "x": 0.22,
+        "y": 0.505,
+        "w": 0.25,
+        "h": 0.119
+      }
+    ]
+  }
 }

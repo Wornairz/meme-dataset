@@ -12,20 +12,22 @@
     "width": 600,
     "height": 446
   },
-  "boxes": [
-    {
-      "role": "the tempting situation",
-      "x": 0.03,
-      "y": 0.03,
-      "w": 0.4,
-      "h": 0.4
-    },
-    {
-      "role": "what the button does",
-      "x": 0.12,
-      "y": 0.55,
-      "w": 0.35,
-      "h": 0.22
-    }
-  ]
+  "layout": {
+    "boxes": [
+      {
+        "role": "the tempting situation",
+        "x": 0.03,
+        "y": 0.03,
+        "w": 0.4,
+        "h": 0.4
+      },
+      {
+        "role": "what the button does",
+        "x": 0.12,
+        "y": 0.55,
+        "w": 0.35,
+        "h": 0.22
+      }
+    ]
+  }
 }

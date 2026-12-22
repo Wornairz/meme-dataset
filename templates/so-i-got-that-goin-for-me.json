@@ -11,20 +11,10 @@
     "width": 2916,
     "height": 2100
   },
-  "boxes": [
-    {
-      "role": "the bad situation",
-      "x": 0,
-      "y": 0,
-      "w": 1.0,
-      "h": 0.2
-    },
-    {
-      "role": "the small consolation",
-      "x": 0,
-      "y": 0.8,
-      "w": 1.0,
-      "h": 0.2
+  "layout": {
+    "ttbt": {
+      "top": "the bad situation",
+      "bottom": "the small consolation"
     }
-  ]
+  }
 }

@@ -12,20 +12,10 @@
     "width": 381,
     "height": 378
   },
-  "boxes": [
-    {
-      "role": "the claim or accusation",
-      "x": 0.03,
-      "y": 0.02,
-      "w": 0.94,
-      "h": 0.18
-    },
-    {
-      "role": "the verdict",
-      "x": 0.03,
-      "y": 0.8,
-      "w": 0.94,
-      "h": 0.17
+  "layout": {
+    "ttbt": {
+      "top": "the claim or accusation",
+      "bottom": "the verdict"
     }
-  ]
+  }
 }

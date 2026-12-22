@@ -11,20 +11,22 @@
     "width": 680,
     "height": 766
   },
-  "boxes": [
-    {
-      "role": "the first point",
-      "x": 0.029,
-      "y": 0.051,
-      "w": 0.61,
-      "h": 0.22
-    },
-    {
-      "role": "the second point",
-      "x": 0.02,
-      "y": 0.56,
-      "w": 0.55,
-      "h": 0.35
-    }
-  ]
+  "layout": {
+    "boxes": [
+      {
+        "role": "the first point",
+        "x": 0.029,
+        "y": 0.051,
+        "w": 0.61,
+        "h": 0.22
+      },
+      {
+        "role": "the second point",
+        "x": 0.02,
+        "y": 0.56,
+        "w": 0.55,
+        "h": 0.35
+      }
+    ]
+  }
 }

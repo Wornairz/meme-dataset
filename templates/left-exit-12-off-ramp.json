@@ -12,27 +12,29 @@
     "width": 804,
     "height": 767
   },
-  "boxes": [
-    {
-      "role": "the sensible path (the highway continuing straight)",
-      "x": 0.235,
-      "y": 0.12,
-      "w": 0.16,
-      "h": 0.22
-    },
-    {
-      "role": "the tempting path (the exit ramp)",
-      "x": 0.52,
-      "y": 0.12,
-      "w": 0.215,
-      "h": 0.22
-    },
-    {
-      "role": "the person who swerves (the car)",
-      "x": 0.27,
-      "y": 0.7,
-      "w": 0.45,
-      "h": 0.12
-    }
-  ]
+  "layout": {
+    "boxes": [
+      {
+        "role": "the sensible path (the highway continuing straight)",
+        "x": 0.235,
+        "y": 0.12,
+        "w": 0.16,
+        "h": 0.22
+      },
+      {
+        "role": "the tempting path (the exit ramp)",
+        "x": 0.52,
+        "y": 0.12,
+        "w": 0.215,
+        "h": 0.22
+      },
+      {
+        "role": "the person who swerves (the car)",
+        "x": 0.27,
+        "y": 0.7,
+        "w": 0.45,
+        "h": 0.12
+      }
+    ]
+  }
 }

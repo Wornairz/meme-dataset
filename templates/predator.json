@@ -11,20 +11,10 @@
     "width": 274,
     "height": 288
   },
-  "boxes": [
-    {
-      "role": "the ordeal",
-      "x": 0.03,
-      "y": 0.02,
-      "w": 0.94,
-      "h": 0.18
-    },
-    {
-      "role": "the survivor's remark",
-      "x": 0.03,
-      "y": 0.8,
-      "w": 0.94,
-      "h": 0.18
+  "layout": {
+    "ttbt": {
+      "top": "the ordeal",
+      "bottom": "the survivor's remark"
     }
-  ]
+  }
 }

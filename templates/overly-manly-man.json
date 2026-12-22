@@ -12,20 +12,10 @@
     "width": 500,
     "height": 500
   },
-  "boxes": [
-    {
-      "role": "the tough claim",
-      "x": 0.03,
-      "y": 0.0,
-      "w": 0.94,
-      "h": 0.13
-    },
-    {
-      "role": "the over-the-top finish",
-      "x": 0.03,
-      "y": 0.82,
-      "w": 0.94,
-      "h": 0.15
+  "layout": {
+    "ttbt": {
+      "top": "the tough claim",
+      "bottom": "the over-the-top finish"
     }
-  ]
+  }
 }

@@ -11,20 +11,22 @@
     "width": 831,
     "height": 710
   },
-  "boxes": [
-    {
-      "role": "what the kid says is bad",
-      "x": 0,
-      "y": 0.4,
-      "w": 1.0,
-      "h": 0.1
-    },
-    {
-      "role": "the adult's grim answer",
-      "x": 0,
-      "y": 0.9,
-      "w": 1.0,
-      "h": 0.1
-    }
-  ]
+  "layout": {
+    "boxes": [
+      {
+        "role": "what the kid says is bad",
+        "x": 0,
+        "y": 0.4,
+        "w": 1.0,
+        "h": 0.1
+      },
+      {
+        "role": "the adult's grim answer",
+        "x": 0,
+        "y": 0.9,
+        "w": 1.0,
+        "h": 0.1
+      }
+    ]
+  }
 }

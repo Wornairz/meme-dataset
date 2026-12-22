@@ -12,27 +12,29 @@
     "width": 900,
     "height": 645
   },
-  "boxes": [
-    {
-      "role": "the first group",
-      "x": 0.01,
-      "y": 0.22,
-      "w": 0.27,
-      "h": 0.3
-    },
-    {
-      "role": "the second group",
-      "x": 0.68,
-      "y": 0.2,
-      "w": 0.3,
-      "h": 0.3
-    },
-    {
-      "role": "what they agree on",
-      "x": 0.35,
-      "y": 0.62,
-      "w": 0.3,
-      "h": 0.28
-    }
-  ]
+  "layout": {
+    "boxes": [
+      {
+        "role": "the first group",
+        "x": 0.01,
+        "y": 0.22,
+        "w": 0.27,
+        "h": 0.3
+      },
+      {
+        "role": "the second group",
+        "x": 0.68,
+        "y": 0.2,
+        "w": 0.3,
+        "h": 0.3
+      },
+      {
+        "role": "what they agree on",
+        "x": 0.35,
+        "y": 0.62,
+        "w": 0.3,
+        "h": 0.28
+      }
+    ]
+  }
 }

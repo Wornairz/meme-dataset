@@ -10,20 +10,10 @@
     "width": 500,
     "height": 333
   },
-  "boxes": [
-    {
-      "role": "the complaint",
-      "x": 0.03,
-      "y": 0.02,
-      "w": 0.94,
-      "h": 0.18
-    },
-    {
-      "role": "the sour comment",
-      "x": 0.4,
-      "y": 0.8,
-      "w": 0.57,
-      "h": 0.18
+  "layout": {
+    "ttbt": {
+      "top": "the complaint",
+      "bottom": "the sour comment"
     }
-  ]
+  }
 }

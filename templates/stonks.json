@@ -11,20 +11,10 @@
     "width": 1858,
     "height": 1304
   },
-  "boxes": [
-    {
-      "role": "the plan",
-      "x": 0,
-      "y": 0,
-      "w": 1.0,
-      "h": 0.2
-    },
-    {
-      "role": "the word 'stonks' or the result",
-      "x": 0,
-      "y": 0.8,
-      "w": 1.0,
-      "h": 0.2
+  "layout": {
+    "ttbt": {
+      "top": "the plan",
+      "bottom": "the word 'stonks' or the result"
     }
-  ]
+  }
 }

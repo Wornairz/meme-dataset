@@ -12,20 +12,10 @@
     "width": 520,
     "height": 358
   },
-  "boxes": [
-    {
-      "role": "the thing others take for granted",
-      "x": 0.03,
-      "y": 0.02,
-      "w": 0.94,
-      "h": 0.15
-    },
-    {
-      "role": "the confused question",
-      "x": 0.03,
-      "y": 0.8,
-      "w": 0.94,
-      "h": 0.17
+  "layout": {
+    "ttbt": {
+      "top": "the thing others take for granted",
+      "bottom": "the confused question"
     }
-  ]
+  }
 }

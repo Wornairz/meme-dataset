@@ -11,20 +11,10 @@
     "width": 650,
     "height": 597
   },
-  "boxes": [
-    {
-      "role": "the setup",
-      "x": 0,
-      "y": 0,
-      "w": 1.0,
-      "h": 0.2
-    },
-    {
-      "role": "the deadpan reply",
-      "x": 0,
-      "y": 0.8,
-      "w": 1.0,
-      "h": 0.2
+  "layout": {
+    "ttbt": {
+      "top": "the setup",
+      "bottom": "the deadpan reply"
     }
-  ]
+  }
 }

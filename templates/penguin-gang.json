@@ -11,20 +11,10 @@
     "width": 500,
     "height": 375
   },
-  "boxes": [
-    {
-      "role": "the situation",
-      "x": 0.03,
-      "y": 0.02,
-      "w": 0.94,
-      "h": 0.18
-    },
-    {
-      "role": "the gang's plan",
-      "x": 0.03,
-      "y": 0.8,
-      "w": 0.94,
-      "h": 0.18
+  "layout": {
+    "ttbt": {
+      "top": "the situation",
+      "bottom": "the gang's plan"
     }
-  ]
+  }
 }

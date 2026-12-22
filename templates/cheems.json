@@ -12,20 +12,10 @@
     "width": 960,
     "height": 913
   },
-  "boxes": [
-    {
-      "role": "the nervous statement",
-      "x": 0,
-      "y": 0,
-      "w": 1.0,
-      "h": 0.2
-    },
-    {
-      "role": "the follow-up",
-      "x": 0,
-      "y": 0.8,
-      "w": 1.0,
-      "h": 0.2
+  "layout": {
+    "ttbt": {
+      "top": "the nervous statement",
+      "bottom": "the follow-up"
     }
-  ]
+  }
 }

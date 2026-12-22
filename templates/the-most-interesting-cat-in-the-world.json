@@ -10,20 +10,10 @@
     "width": 553,
     "height": 739
   },
-  "boxes": [
-    {
-      "role": "I don't always",
-      "x": 0.03,
-      "y": 0.02,
-      "w": 0.94,
-      "h": 0.18
-    },
-    {
-      "role": "but when I do",
-      "x": 0.03,
-      "y": 0.8,
-      "w": 0.94,
-      "h": 0.18
+  "layout": {
+    "ttbt": {
+      "top": "I don't always",
+      "bottom": "but when I do"
     }
-  ]
+  }
 }

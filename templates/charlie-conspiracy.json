@@ -12,20 +12,22 @@
     "width": 1024,
     "height": 768
   },
-  "boxes": [
-    {
-      "role": "the evidence on the left",
-      "x": 0.02,
-      "y": 0.05,
-      "w": 0.3,
-      "h": 0.35
-    },
-    {
-      "role": "the far-fetched connection",
-      "x": 0.6,
-      "y": 0.5,
-      "w": 0.25,
-      "h": 0.3
-    }
-  ]
+  "layout": {
+    "boxes": [
+      {
+        "role": "the evidence on the left",
+        "x": 0.02,
+        "y": 0.05,
+        "w": 0.3,
+        "h": 0.35
+      },
+      {
+        "role": "the far-fetched connection",
+        "x": 0.6,
+        "y": 0.5,
+        "w": 0.25,
+        "h": 0.3
+      }
+    ]
+  }
 }

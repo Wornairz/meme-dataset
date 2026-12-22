@@ -11,27 +11,29 @@
     "width": 614,
     "height": 765
   },
-  "boxes": [
-    {
-      "role": "the setup question",
-      "x": 0,
-      "y": 0.23,
-      "w": 1.0,
-      "h": 0.1
-    },
-    {
-      "role": "the puzzled reply",
-      "x": 0,
-      "y": 0.57,
-      "w": 0.4,
-      "h": 0.08
-    },
-    {
-      "role": "the punchline",
-      "x": 0.5,
-      "y": 0.56,
-      "w": 0.5,
-      "h": 0.1
-    }
-  ]
+  "layout": {
+    "boxes": [
+      {
+        "role": "the setup question",
+        "x": 0,
+        "y": 0.23,
+        "w": 1.0,
+        "h": 0.1
+      },
+      {
+        "role": "the puzzled reply",
+        "x": 0,
+        "y": 0.57,
+        "w": 0.4,
+        "h": 0.08
+      },
+      {
+        "role": "the punchline",
+        "x": 0.5,
+        "y": 0.56,
+        "w": 0.5,
+        "h": 0.1
+      }
+    ]
+  }
 }

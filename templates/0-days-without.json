@@ -12,13 +12,15 @@
     "width": 619,
     "height": 403
   },
-  "boxes": [
-    {
-      "role": "what you could not go without",
-      "x": 0.52,
-      "y": 0.36,
-      "w": 0.45,
-      "h": 0.14
-    }
-  ]
+  "layout": {
+    "boxes": [
+      {
+        "role": "what you could not go without",
+        "x": 0.52,
+        "y": 0.36,
+        "w": 0.45,
+        "h": 0.14
+      }
+    ]
+  }
 }

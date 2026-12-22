@@ -11,20 +11,10 @@
     "width": 554,
     "height": 369
   },
-  "boxes": [
-    {
-      "role": "yo dawg, I heard you like something",
-      "x": 0,
-      "y": 0,
-      "w": 1.0,
-      "h": 0.2
-    },
-    {
-      "role": "so I put it inside itself",
-      "x": 0,
-      "y": 0.8,
-      "w": 1.0,
-      "h": 0.2
+  "layout": {
+    "ttbt": {
+      "top": "yo dawg, I heard you like something",
+      "bottom": "so I put it inside itself"
     }
-  ]
+  }
 }

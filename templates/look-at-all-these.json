@@ -12,20 +12,10 @@
     "width": 278,
     "height": 181
   },
-  "boxes": [
-    {
-      "role": "what she is surrounded by",
-      "x": 0.03,
-      "y": 0.02,
-      "w": 0.94,
-      "h": 0.15
-    },
-    {
-      "role": "the commentary",
-      "x": 0.03,
-      "y": 0.82,
-      "w": 0.94,
-      "h": 0.15
+  "layout": {
+    "ttbt": {
+      "top": "what she is surrounded by",
+      "bottom": "the commentary"
     }
-  ]
+  }
 }

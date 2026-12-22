@@ -11,48 +11,50 @@
     "width": 800,
     "height": 751
   },
-  "boxes": [
-    {
-      "role": "the first option",
-      "x": 0,
-      "y": 0,
-      "w": 0.5,
-      "h": 0.333
-    },
-    {
-      "role": "the reaction to it",
-      "x": 0.5,
-      "y": 0.225,
-      "w": 0.5,
-      "h": 0.1
-    },
-    {
-      "role": "the second option",
-      "x": 0,
-      "y": 0.333,
-      "w": 0.5,
-      "h": 0.333
-    },
-    {
-      "role": "the reaction to it",
-      "x": 0.5,
-      "y": 0.56,
-      "w": 0.5,
-      "h": 0.1
-    },
-    {
-      "role": "the third option",
-      "x": 0,
-      "y": 0.666,
-      "w": 0.5,
-      "h": 0.333
-    },
-    {
-      "role": "the final verdict",
-      "x": 0.5,
-      "y": 0.895,
-      "w": 0.5,
-      "h": 0.1
-    }
-  ]
+  "layout": {
+    "boxes": [
+      {
+        "role": "the first option",
+        "x": 0,
+        "y": 0,
+        "w": 0.5,
+        "h": 0.333
+      },
+      {
+        "role": "the reaction to it",
+        "x": 0.5,
+        "y": 0.225,
+        "w": 0.5,
+        "h": 0.1
+      },
+      {
+        "role": "the second option",
+        "x": 0,
+        "y": 0.333,
+        "w": 0.5,
+        "h": 0.333
+      },
+      {
+        "role": "the reaction to it",
+        "x": 0.5,
+        "y": 0.56,
+        "w": 0.5,
+        "h": 0.1
+      },
+      {
+        "role": "the third option",
+        "x": 0,
+        "y": 0.666,
+        "w": 0.5,
+        "h": 0.333
+      },
+      {
+        "role": "the final verdict",
+        "x": 0.5,
+        "y": 0.895,
+        "w": 0.5,
+        "h": 0.1
+      }
+    ]
+  }
 }

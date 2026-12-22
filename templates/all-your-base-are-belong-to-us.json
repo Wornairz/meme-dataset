@@ -11,13 +11,15 @@
     "width": 620,
     "height": 467
   },
-  "boxes": [
-    {
-      "role": "the villain's line",
-      "x": 0.025,
-      "y": 0.7,
-      "w": 0.95,
-      "h": 0.265
-    }
-  ]
+  "layout": {
+    "boxes": [
+      {
+        "role": "the villain's line",
+        "x": 0.025,
+        "y": 0.7,
+        "w": 0.95,
+        "h": 0.265
+      }
+    ]
+  }
 }

@@ -12,20 +12,22 @@
     "width": 500,
     "height": 475
   },
-  "boxes": [
-    {
-      "role": "the thing that died or ended",
-      "x": 0.12,
-      "y": 0.2,
-      "w": 0.24,
-      "h": 0.3
-    },
-    {
-      "role": "the person who is glad about it",
-      "x": 0.52,
-      "y": 0.62,
-      "w": 0.3,
-      "h": 0.22
-    }
-  ]
+  "layout": {
+    "boxes": [
+      {
+        "role": "the thing that died or ended",
+        "x": 0.12,
+        "y": 0.2,
+        "w": 0.24,
+        "h": 0.3
+      },
+      {
+        "role": "the person who is glad about it",
+        "x": 0.52,
+        "y": 0.62,
+        "w": 0.3,
+        "h": 0.22
+      }
+    ]
+  }
 }

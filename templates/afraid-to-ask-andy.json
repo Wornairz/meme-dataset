@@ -11,20 +11,10 @@
     "width": 680,
     "height": 667
   },
-  "boxes": [
-    {
-      "role": "the introduction to the question",
-      "x": 0,
-      "y": 0,
-      "w": 1.0,
-      "h": 0.2
-    },
-    {
-      "role": "the embarrassing question",
-      "x": 0,
-      "y": 0.8,
-      "w": 1.0,
-      "h": 0.2
+  "layout": {
+    "ttbt": {
+      "top": "the introduction to the question",
+      "bottom": "the embarrassing question"
     }
-  ]
+  }
 }

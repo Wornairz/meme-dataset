@@ -11,20 +11,10 @@
     "width": 480,
     "height": 345
   },
-  "boxes": [
-    {
-      "role": "the sarcastic setup",
-      "x": 0,
-      "y": 0,
-      "w": 1.0,
-      "h": 0.2
-    },
-    {
-      "role": "the condescending question",
-      "x": 0,
-      "y": 0.8,
-      "w": 1.0,
-      "h": 0.2
+  "layout": {
+    "ttbt": {
+      "top": "the sarcastic setup",
+      "bottom": "the condescending question"
     }
-  ]
+  }
 }

@@ -12,20 +12,22 @@
     "width": 762,
     "height": 675
   },
-  "boxes": [
-    {
-      "role": "what the gloomy passenger sees",
-      "x": 0.02,
-      "y": 0.15,
-      "w": 0.3,
-      "h": 0.25
-    },
-    {
-      "role": "what the cheerful passenger sees",
-      "x": 0.6,
-      "y": 0.25,
-      "w": 0.36,
-      "h": 0.18
-    }
-  ]
+  "layout": {
+    "boxes": [
+      {
+        "role": "what the gloomy passenger sees",
+        "x": 0.02,
+        "y": 0.15,
+        "w": 0.3,
+        "h": 0.25
+      },
+      {
+        "role": "what the cheerful passenger sees",
+        "x": 0.6,
+        "y": 0.25,
+        "w": 0.36,
+        "h": 0.18
+      }
+    ]
+  }
 }

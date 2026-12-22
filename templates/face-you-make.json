@@ -12,20 +12,10 @@
     "width": 460,
     "height": 523
   },
-  "boxes": [
-    {
-      "role": "the annoying situation",
-      "x": 0.03,
-      "y": 0.02,
-      "w": 0.94,
-      "h": 0.12
-    },
-    {
-      "role": "the dismissive reaction",
-      "x": 0.03,
-      "y": 0.85,
-      "w": 0.94,
-      "h": 0.13
+  "layout": {
+    "ttbt": {
+      "top": "the annoying situation",
+      "bottom": "the dismissive reaction"
     }
-  ]
+  }
 }

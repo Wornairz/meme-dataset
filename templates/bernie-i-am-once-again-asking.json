@@ -11,13 +11,15 @@
     "width": 750,
     "height": 750
   },
-  "boxes": [
-    {
-      "role": "what is being asked for",
-      "x": 0.1,
-      "y": 0.86,
-      "w": 0.8,
-      "h": 0.12
-    }
-  ]
+  "layout": {
+    "boxes": [
+      {
+        "role": "what is being asked for",
+        "x": 0.1,
+        "y": 0.86,
+        "w": 0.8,
+        "h": 0.12
+      }
+    ]
+  }
 }

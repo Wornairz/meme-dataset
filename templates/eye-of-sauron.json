@@ -11,20 +11,10 @@
     "width": 450,
     "height": 254
   },
-  "boxes": [
-    {
-      "role": "what it sees",
-      "x": 0.03,
-      "y": 0.02,
-      "w": 0.94,
-      "h": 0.18
-    },
-    {
-      "role": "the all-seeing comment",
-      "x": 0.03,
-      "y": 0.8,
-      "w": 0.94,
-      "h": 0.18
+  "layout": {
+    "ttbt": {
+      "top": "what it sees",
+      "bottom": "the all-seeing comment"
     }
-  ]
+  }
 }

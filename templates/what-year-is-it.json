@@ -11,20 +11,10 @@
     "width": 965,
     "height": 719
   },
-  "boxes": [
-    {
-      "role": "what he missed",
-      "x": 0,
-      "y": 0,
-      "w": 1.0,
-      "h": 0.2
-    },
-    {
-      "role": "the shocked question",
-      "x": 0,
-      "y": 0.8,
-      "w": 1.0,
-      "h": 0.2
+  "layout": {
+    "ttbt": {
+      "top": "what he missed",
+      "bottom": "the shocked question"
     }
-  ]
+  }
 }

@@ -11,20 +11,10 @@
     "width": 300,
     "height": 216
   },
-  "boxes": [
-    {
-      "role": "the experiment",
-      "x": 0.03,
-      "y": 0.02,
-      "w": 0.94,
-      "h": 0.18
-    },
-    {
-      "role": "the result",
-      "x": 0.03,
-      "y": 0.8,
-      "w": 0.94,
-      "h": 0.18
+  "layout": {
+    "ttbt": {
+      "top": "the experiment",
+      "bottom": "the result"
     }
-  ]
+  }
 }

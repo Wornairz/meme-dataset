@@ -12,20 +12,22 @@
     "width": 448,
     "height": 519
   },
-  "boxes": [
-    {
-      "role": "the frustrated demand",
-      "x": 0.45,
-      "y": 0.05,
-      "w": 0.5,
-      "h": 0.22
-    },
-    {
-      "role": "the thing that should do something",
-      "x": 0.52,
-      "y": 0.55,
-      "w": 0.43,
-      "h": 0.2
-    }
-  ]
+  "layout": {
+    "boxes": [
+      {
+        "role": "the frustrated demand",
+        "x": 0.45,
+        "y": 0.05,
+        "w": 0.5,
+        "h": 0.22
+      },
+      {
+        "role": "the thing that should do something",
+        "x": 0.52,
+        "y": 0.55,
+        "w": 0.43,
+        "h": 0.2
+      }
+    ]
+  }
 }

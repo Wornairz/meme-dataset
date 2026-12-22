@@ -11,20 +11,22 @@
     "width": 343,
     "height": 604
   },
-  "boxes": [
-    {
-      "role": "the annoying thing",
-      "x": 0.03,
-      "y": 0.02,
-      "w": 0.94,
-      "h": 0.18
-    },
-    {
-      "role": "the order to go away",
-      "x": 0.03,
-      "y": 0.8,
-      "w": 0.94,
-      "h": 0.18
-    }
-  ]
+  "layout": {
+    "boxes": [
+      {
+        "role": "the annoying thing",
+        "x": 0.03,
+        "y": 0.02,
+        "w": 0.94,
+        "h": 0.18
+      },
+      {
+        "role": "the order to go away",
+        "x": 0.03,
+        "y": 0.8,
+        "w": 0.94,
+        "h": 0.18
+      }
+    ]
+  }
 }

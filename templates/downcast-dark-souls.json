@@ -12,20 +12,10 @@
     "width": 500,
     "height": 312
   },
-  "boxes": [
-    {
-      "role": "what went wrong",
-      "x": 0.03,
-      "y": 0.03,
-      "w": 0.94,
-      "h": 0.2
-    },
-    {
-      "role": "the weary feeling",
-      "x": 0.03,
-      "y": 0.78,
-      "w": 0.94,
-      "h": 0.2
+  "layout": {
+    "ttbt": {
+      "top": "what went wrong",
+      "bottom": "the weary feeling"
     }
-  ]
+  }
 }

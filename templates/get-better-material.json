@@ -11,20 +11,22 @@
     "width": 700,
     "height": 703
   },
-  "boxes": [
-    {
-      "role": "the joke told on stage",
-      "x": 0.325,
-      "y": 0.02,
-      "w": 0.15,
-      "h": 0.15
-    },
-    {
-      "role": "what is written in the notes",
-      "x": 0.634,
-      "y": 0.75,
-      "w": 0.3,
-      "h": 0.2
-    }
-  ]
+  "layout": {
+    "boxes": [
+      {
+        "role": "the joke told on stage",
+        "x": 0.325,
+        "y": 0.02,
+        "w": 0.15,
+        "h": 0.15
+      },
+      {
+        "role": "what is written in the notes",
+        "x": 0.634,
+        "y": 0.75,
+        "w": 0.3,
+        "h": 0.2
+      }
+    ]
+  }
 }

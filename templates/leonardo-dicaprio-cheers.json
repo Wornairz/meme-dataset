@@ -12,20 +12,10 @@
     "width": 600,
     "height": 400
   },
-  "boxes": [
-    {
-      "role": "what we are toasting",
-      "x": 0.03,
-      "y": 0.02,
-      "w": 0.94,
-      "h": 0.18
-    },
-    {
-      "role": "the punchline of the toast",
-      "x": 0.03,
-      "y": 0.8,
-      "w": 0.94,
-      "h": 0.18
+  "layout": {
+    "ttbt": {
+      "top": "what we are toasting",
+      "bottom": "the punchline of the toast"
     }
-  ]
+  }
 }

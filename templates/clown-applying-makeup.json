@@ -12,34 +12,36 @@
     "width": 750,
     "height": 798
   },
-  "boxes": [
-    {
-      "role": "the first small mistake",
-      "x": 0.02,
-      "y": 0.03,
-      "w": 0.52,
-      "h": 0.21
-    },
-    {
-      "role": "a worse choice",
-      "x": 0.02,
-      "y": 0.27,
-      "w": 0.52,
-      "h": 0.21
-    },
-    {
-      "role": "doubling down",
-      "x": 0.02,
-      "y": 0.52,
-      "w": 0.52,
-      "h": 0.22
-    },
-    {
-      "role": "completely committed",
-      "x": 0.02,
-      "y": 0.77,
-      "w": 0.52,
-      "h": 0.21
-    }
-  ]
+  "layout": {
+    "boxes": [
+      {
+        "role": "the first small mistake",
+        "x": 0.02,
+        "y": 0.03,
+        "w": 0.52,
+        "h": 0.21
+      },
+      {
+        "role": "a worse choice",
+        "x": 0.02,
+        "y": 0.27,
+        "w": 0.52,
+        "h": 0.21
+      },
+      {
+        "role": "doubling down",
+        "x": 0.02,
+        "y": 0.52,
+        "w": 0.52,
+        "h": 0.22
+      },
+      {
+        "role": "completely committed",
+        "x": 0.02,
+        "y": 0.77,
+        "w": 0.52,
+        "h": 0.21
+      }
+    ]
+  }
 }

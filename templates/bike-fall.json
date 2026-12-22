@@ -12,27 +12,29 @@
     "width": 500,
     "height": 680
   },
-  "boxes": [
-    {
-      "role": "the cyclist (the person)",
-      "x": 0.05,
-      "y": 0.02,
-      "w": 0.9,
-      "h": 0.09
-    },
-    {
-      "role": "the stick they put in their own wheel",
-      "x": 0.05,
-      "y": 0.38,
-      "w": 0.38,
-      "h": 0.1
-    },
-    {
-      "role": "the fall they blame on others",
-      "x": 0.1,
-      "y": 0.7,
-      "w": 0.5,
-      "h": 0.08
-    }
-  ]
+  "layout": {
+    "boxes": [
+      {
+        "role": "the cyclist (the person)",
+        "x": 0.05,
+        "y": 0.02,
+        "w": 0.9,
+        "h": 0.09
+      },
+      {
+        "role": "the stick they put in their own wheel",
+        "x": 0.05,
+        "y": 0.38,
+        "w": 0.38,
+        "h": 0.1
+      },
+      {
+        "role": "the fall they blame on others",
+        "x": 0.1,
+        "y": 0.7,
+        "w": 0.5,
+        "h": 0.08
+      }
+    ]
+  }
 }

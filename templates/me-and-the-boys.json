@@ -11,20 +11,10 @@
     "width": 720,
     "height": 476
   },
-  "boxes": [
-    {
-      "role": "me and the boys",
-      "x": 0.03,
-      "y": 0.01,
-      "w": 0.94,
-      "h": 0.13
-    },
-    {
-      "role": "what we do",
-      "x": 0.03,
-      "y": 0.8,
-      "w": 0.94,
-      "h": 0.17
+  "layout": {
+    "ttbt": {
+      "top": "me and the boys",
+      "bottom": "what we do"
     }
-  ]
+  }
 }
