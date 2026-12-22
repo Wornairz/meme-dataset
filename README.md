@@ -9,12 +9,12 @@ Built for bots and apps that find or create memes from a sentence.
 ```
 templates/drake-yes-no.json   # the data of one meme
 images/drake-yes-no.png       # its image
-index.html                    # form to add and edit memes
+index.html                    # page to browse, search, add and edit memes
 ```
 
 ## Adding or editing a meme
 
-Use the [meme form](https://wornairz.github.io/meme-dataset/): there is nothing to install. The data format and the details are in [CONTRIBUTING.md](CONTRIBUTING.md).
+Use the [meme page](https://wornairz.github.io/meme-dataset/): there is nothing to install. It also lets you browse and search every meme. The data format and the details are in [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## License
 

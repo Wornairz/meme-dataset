@@ -4,364 +4,1206 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Add or edit a meme</title>
+<title>Meme dataset</title>
 <style>
-  body { font: 16px/1.4 system-ui, sans-serif; max-width: 640px; margin: 0 auto; padding: 16px; }
-  label { display: block; margin: 14px 0 4px; font-weight: 600; }
-  input, textarea, select { width: 100%; box-sizing: border-box; font: inherit; padding: 8px; }
-  button { font: inherit; padding: 8px 14px; cursor: pointer; }
-  small { color: #555; }
-  #stage { position: relative; display: inline-block; max-width: 100%; touch-action: none; user-select: none; cursor: crosshair; }
-  #stage img { display: block; max-width: 100%; max-height: 70vh; }
-  .box { position: absolute; box-sizing: border-box; border: 2px solid #0a84ff; background: rgba(10,132,255,.2); cursor: move; }
-  .box span { background: #0a84ff; color: #fff; padding: 0 5px; font-size: 13px; pointer-events: none; }
-  .box i { position: absolute; right: -2px; bottom: -2px; width: 20px; height: 20px; background: #0a84ff; cursor: nwse-resize; }
-  .check { font-weight: 400; }
-  .check input { width: auto; }
-  #ttbtFields input { margin-top: 6px; }
-  .row { display: flex; gap: 8px; align-items: center; margin-top: 6px; }
-  #save { margin-top: 20px; width: 100%; }
-  #status { min-height: 1.4em; font-weight: 600; }
+  :root {
+    --bg: #f6f7f9; --panel: #fff; --ink: #14171a; --muted: #5d6670; --line: #dfe3e8;
+    --accent: #2563eb; --accent-ink: #fff; --accent-soft: #e6eefc; --warn: #b45309; --warn-soft: #fdf1dc;
+    --danger: #b42318; --ok: #137a3d; --mark: #fff0a8; --thumb: #eceff3; --shadow: 0 1px 2px rgba(0,0,0,.06), 0 4px 14px rgba(0,0,0,.06);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #101215; --panel: #181b20; --ink: #eceff3; --muted: #9aa4af; --line: #2a2f36;
+      --accent: #6b9bff; --accent-ink: #0b1220; --accent-soft: #1b2a4a; --warn: #f0b255; --warn-soft: #3a2c12;
+      --danger: #ff8a7a; --ok: #5fd28a; --mark: #5a4a00; --thumb: #20242b; --shadow: 0 1px 2px rgba(0,0,0,.4), 0 4px 14px rgba(0,0,0,.35);
+    }
+  }
+  * { box-sizing: border-box; }
+  [hidden] { display: none !important; }
+  html { color-scheme: light dark; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  a { color: var(--accent); }
+  button, input, textarea, select { font: inherit; color: inherit; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  .small { font-size: 13px; color: var(--muted); }
+  mark { background: var(--mark); color: inherit; border-radius: 3px; padding: 0 1px; }
+
+  button { border: 1px solid var(--line); background: var(--panel); border-radius: 8px; padding: 7px 13px; cursor: pointer; }
+  button:hover:not(:disabled) { border-color: var(--muted); }
+  button:disabled { opacity: .55; cursor: default; }
+  button.primary { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); font-weight: 600; }
+  button.link { border: 0; background: none; padding: 0; color: var(--accent); text-decoration: underline; }
+  input[type=text], input[type=search], input[type=password], textarea {
+    width: 100%; border: 1px solid var(--line); background: var(--panel); border-radius: 8px; padding: 9px 11px;
+  }
+  textarea { resize: vertical; }
+  [aria-invalid=true] { border-color: var(--danger) !important; }
+
+  /* ---------- header ---------- */
+  .top { position: sticky; top: 0; z-index: 10; background: color-mix(in srgb, var(--bg) 96%, transparent); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
+  .top-in { max-width: 1280px; margin: 0 auto; padding: 10px 16px; display: flex; gap: 14px; align-items: center; }
+  .brand { font-weight: 700; font-size: 18px; color: var(--ink); text-decoration: none; white-space: nowrap; }
+  .brand small { font-weight: 400; color: var(--muted); font-size: 13px; margin-left: 6px; }
+  .search { flex: 1; max-width: 620px; position: relative; }
+  .search input { padding-left: 36px; }
+  .search svg { position: absolute; left: 11px; top: 50%; translate: 0 -50%; width: 16px; height: 16px; color: var(--muted); pointer-events: none; }
+  .spacer { flex: 1; }
+  .bar { max-width: 1280px; margin: 0 auto; padding: 8px 16px 10px; display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; font-size: 13px; color: var(--muted); }
+  .seg { display: inline-flex; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; background: var(--panel); margin: 0; padding: 0; min-width: 0; }
+  .seg label { padding: 5px 12px; cursor: pointer; color: var(--ink); }
+  .seg label + label { border-left: 1px solid var(--line); }
+  .seg input { position: absolute; opacity: 0; pointer-events: none; }
+  .seg label:has(input:checked) { background: var(--accent-soft); color: var(--accent); font-weight: 600; }
+  .seg label:has(input:focus-visible) { outline: 2px solid var(--accent); outline-offset: -2px; }
+  .seg label:has(input:disabled) { opacity: .5; cursor: not-allowed; }
+
+  main { max-width: 1280px; margin: 0 auto; padding: 16px; }
+  footer.page { max-width: 1280px; margin: 0 auto; padding: 24px 16px 40px; color: var(--muted); font-size: 13px; }
+
+  /* ---------- browse ---------- */
+  .tools { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; margin-bottom: 14px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; }
+  .chip { border: 1px solid var(--line); background: var(--panel); border-radius: 999px; padding: 3px 11px; font-size: 13px; cursor: pointer; }
+  .chip[aria-pressed=true] { background: var(--accent-soft); border-color: var(--accent); color: var(--accent); font-weight: 600; }
+  .chip.static { cursor: default; background: var(--thumb); border-color: transparent; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 14px; align-items: start; }
+  .card { display: flex; flex-direction: column; background: var(--panel); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; color: inherit; text-decoration: none; transition: box-shadow .15s, transform .15s; }
+  .card:hover { box-shadow: var(--shadow); transform: translateY(-2px); }
+  .thumb { background: var(--thumb); display: grid; place-items: center; width: 100%; }
+  .thumb img { width: 100%; height: 100%; object-fit: contain; display: block; }
+  .thumb .none { font-size: 12px; color: var(--muted); }
+  .cmeta { padding: 9px 11px 11px; display: flex; flex-direction: column; gap: 4px; min-height: 0; }
+  .cname { margin: 0; font-size: 15px; line-height: 1.25; }
+  .cuse { margin: 0; font-size: 13px; color: var(--muted); display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+  .badges { display: flex; gap: 5px; margin-top: 2px; }
+  .badge { font-size: 11px; border-radius: 5px; padding: 1px 6px; background: var(--thumb); color: var(--muted); }
+  .state { text-align: center; padding: 56px 16px; color: var(--muted); }
+  .state h2 { color: var(--ink); margin: 0 0 6px; font-size: 18px; }
+  .state p { margin: 4px auto 14px; max-width: 460px; }
+  .progress { width: 220px; height: 6px; background: var(--thumb); border-radius: 99px; margin: 14px auto 0; overflow: hidden; }
+  .progress i { display: block; height: 100%; width: 0; background: var(--accent); transition: width .15s; }
+
+  /* ---------- image stage with overlays ---------- */
+  .stage { position: relative; display: inline-block; max-width: 100%; line-height: 0; background: var(--thumb); border-radius: 8px; overflow: hidden; }
+  .stage img { display: block; max-width: 100%; max-height: min(78vh, 780px); }
+  .ov { position: absolute; inset: 0; pointer-events: none; }
+  .obox { position: absolute; border: 2px solid var(--accent); background: rgba(37,99,235,.2); transition: background .1s; }
+  .obox.hl { background: rgba(37,99,235,.45); border-color: #fff; box-shadow: 0 0 0 2px var(--accent); }
+  .obox b, .box b { position: absolute; left: -2px; top: -2px; background: var(--accent); color: var(--accent-ink); font: 600 12px/1 system-ui; padding: 3px 6px; border-radius: 0 0 5px 0; }
+  .oband { position: absolute; left: 0; right: 0; height: 16%; border: 2px dashed #f59e0b; background: rgba(245,158,11,.18); color: #fff; display: grid; place-items: center; font: 600 12px/1 system-ui; text-shadow: 0 1px 2px #000; }
+  .oband.top { top: 0; } .oband.bottom { bottom: 0; }
+
+  /* ---------- detail dialog ---------- */
+  dialog { border: 0; padding: 0; background: var(--panel); color: var(--ink); border-radius: 16px; box-shadow: 0 20px 60px rgba(0,0,0,.35); max-width: min(1040px, 96vw); width: 100%; max-height: 94vh; overflow: auto; }
+  dialog::backdrop { background: rgba(10,12,16,.6); }
+  .dwrap { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 22px; padding: 20px; }
+  .dimg { display: flex; flex-direction: column; align-items: center; gap: 10px; }
+  .dinfo h2 { margin: 0; font-size: 22px; line-height: 1.2; }
+  .dwrap { position: relative; }
+  .dclose { position: absolute; top: 10px; right: 10px; z-index: 2; width: 34px; height: 34px; padding: 0; border-radius: 50%; background: var(--panel); }
+  .dinfo h2 { padding-right: 36px; }
+  .dinfo h3 { margin: 18px 0 4px; font-size: 12px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); }
+  .dinfo p { margin: 0; }
+  .layoutlist { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+  .layoutlist li { display: flex; gap: 9px; align-items: baseline; padding: 6px 9px; border-radius: 8px; background: var(--thumb); }
+  .layoutlist li.hl { background: var(--accent-soft); }
+  .layoutlist .tag { flex: none; min-width: 22px; text-align: center; font: 600 12px/1 system-ui; background: var(--accent); color: var(--accent-ink); padding: 3px 6px; border-radius: 5px; }
+  .layoutlist .tag.band { background: #f59e0b; color: #000; min-width: 52px; }
+  .layoutlist code { margin-left: auto; color: var(--muted); font-size: 11px; white-space: nowrap; }
+  .dfoot { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 22px; padding-top: 14px; border-top: 1px solid var(--line); }
+  .dfoot .grow { flex: 1; }
+  @media (max-width: 760px) { .dwrap { grid-template-columns: 1fr; padding: 14px; } }
+  @media (max-width: 640px) {
+    .top-in { flex-wrap: wrap; gap: 8px 10px; padding: 10px 12px 6px; }
+    .search { order: 3; flex-basis: 100%; max-width: none; }
+    .spacer { display: none; }
+    .brand { flex: 1; }
+    .bar { padding: 6px 12px 8px; }
+    main { padding: 12px; }
+    .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+    .brand small { display: none; }
+    #addBtn { white-space: nowrap; }
+    .savebar { margin: 12px -12px -12px; }
+  }
+
+  /* ---------- editor ---------- */
+  .ehead { display: flex; align-items: baseline; gap: 14px; margin-bottom: 14px; flex-wrap: wrap; }
+  .ehead h1 { margin: 0; font-size: 22px; }
+  .egrid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 24px; align-items: start; }
+  .eleft { position: sticky; top: 128px; display: flex; flex-direction: column; gap: 10px; align-items: flex-start; }
+  .drop { width: 100%; min-height: 280px; border: 2px dashed var(--line); border-radius: 12px; display: grid; place-content: center; text-align: center; gap: 8px; padding: 24px; color: var(--muted); background: var(--panel); }
+  .drop.over { border-color: var(--accent); background: var(--accent-soft); }
+  .field { margin-bottom: 18px; }
+  .field > label, .field > .lbl, .field > legend { display: block; font-weight: 600; margin-bottom: 5px; padding: 0; }
+  .field .hint { font-weight: 400; color: var(--muted); font-size: 13px; margin: 4px 0 0; }
+  fieldset.field { border: 0; padding: 0; margin: 0 0 18px; min-width: 0; }
+  .aliasbox { display: flex; flex-wrap: wrap; gap: 6px; border: 1px solid var(--line); background: var(--panel); border-radius: 8px; padding: 6px; }
+  .aliasbox input { flex: 1; min-width: 120px; border: 0; background: none; padding: 4px 6px; outline: none; }
+  .aliasbox:focus-within { outline: 2px solid var(--accent); }
+  .alias { display: inline-flex; gap: 6px; align-items: center; background: var(--accent-soft); color: var(--accent); border-radius: 999px; padding: 2px 4px 2px 10px; font-size: 13px; }
+  .alias button { border: 0; background: none; padding: 0 6px; color: inherit; font-size: 16px; line-height: 1; }
+  .opt { display: block; border: 1px solid var(--line); background: var(--panel); border-radius: 10px; padding: 10px 12px; margin-bottom: 8px; }
+  .opt:has(> label input:checked) { border-color: var(--accent); }
+  .opt > label { display: flex; gap: 9px; align-items: flex-start; font-weight: 600; cursor: pointer; }
+  .opt > label span small { display: block; font-weight: 400; color: var(--muted); font-size: 13px; }
+  .opt input[type=checkbox] { margin-top: 4px; }
+  .opt .inner { margin: 10px 0 2px 26px; display: grid; gap: 8px; }
+  .boxrow { display: flex; gap: 8px; align-items: center; padding: 3px; border-radius: 8px; }
+  .boxrow.hl { background: var(--accent-soft); }
+  .boxrow b { flex: none; min-width: 24px; text-align: center; background: var(--accent); color: var(--accent-ink); border-radius: 5px; font-size: 12px; padding: 3px 6px; }
+  .box { position: absolute; border: 2px solid var(--accent); background: rgba(37,99,235,.22); cursor: move; }
+  .box.hl { background: rgba(37,99,235,.45); }
+  .box i { position: absolute; right: -2px; bottom: -2px; width: 20px; height: 20px; background: var(--accent); cursor: nwse-resize; border-radius: 4px 0 0 0; }
+  #eStage.draw { cursor: crosshair; touch-action: none; user-select: none; }
+  .slugline { font-size: 13px; color: var(--muted); margin-top: 4px; }
+  .slugline.bad { color: var(--danger); }
+  .savebar { position: sticky; bottom: 0; margin: 12px -16px -16px; padding: 12px 16px; background: color-mix(in srgb, var(--bg) 96%, transparent); backdrop-filter: blur(8px); border-top: 1px solid var(--line); display: flex; gap: 12px; align-items: center; flex-wrap: wrap; }
+  .savebar .msg { flex: 1; min-width: 200px; font-size: 14px; }
+  .msg.err { color: var(--danger); font-weight: 600; }
+  .msg.ok { color: var(--ok); font-weight: 600; }
+  @media (max-width: 860px) { .egrid { grid-template-columns: 1fr; } .eleft { position: static; } }
+
+  #toast { position: fixed; left: 50%; bottom: 20px; translate: -50% 0; background: var(--ink); color: var(--bg); padding: 10px 16px; border-radius: 10px; box-shadow: var(--shadow); z-index: 50; max-width: min(560px, 92vw); font-size: 14px; }
+  #toast a { color: inherit; }
+  .field-note { background: var(--warn-soft); color: var(--warn); border-radius: 8px; padding: 8px 11px; font-size: 13px; margin-bottom: 16px; }
 </style>
 </head>
 <body>
-<h1>Meme</h1>
 
-<details id="tokenPanel">
-  <summary>GitHub token (needed to save)</summary>
-  <p><small><a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">Create a token</a>:
-  only the meme-dataset repository, <b>Contents</b> and <b>Pull requests</b> read and write permissions.
-  It is stored only in this browser.</small></p>
-  <input id="token" type="password" placeholder="github_pat_..." autocomplete="off">
-</details>
+<header class="top">
+  <div class="top-in">
+    <a class="brand" href="#" id="home">Meme dataset<small id="count"></small></a>
+    <div class="search" role="search">
+      <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5"/><path d="m13 13 4 4" stroke-linecap="round"/></svg>
+      <input id="q" type="search" placeholder="Search memes…  (press / to focus)" aria-label="Search memes" autocomplete="off">
+    </div>
+    <span class="spacer"></span>
+    <button class="primary" id="addBtn">+ Add a meme</button>
+  </div>
+  <div class="bar" id="sourceBar">
+    <fieldset class="seg" id="modeSeg">
+      <legend class="sr">Where to read and save the memes</legend>
+      <label><input type="radio" name="mode" value="local"> This computer</label>
+      <label><input type="radio" name="mode" value="github"> GitHub</label>
+    </fieldset>
+    <span id="srcInfo"></span>
+    <button class="link" id="srcBtn"></button>
+    <button class="link" id="reload" title="Load the memes again">Reload</button>
+  </div>
+</header>
 
-<label for="pick">What do you want to do?</label>
-<select id="pick"></select>
+<main>
+  <!-- ===== browse ===== -->
+  <section id="browse">
+    <div class="tools">
+      <div class="chips" role="group" aria-label="Filter by text layout">
+        <button class="chip" data-filter="all" aria-pressed="true">All</button>
+        <button class="chip" data-filter="ttbt" aria-pressed="false" title="Top text and bottom text">Top &amp; bottom text</button>
+        <button class="chip" data-filter="boxes" aria-pressed="false" title="Text in specific spots">Text boxes</button>
+      </div>
+      <span class="small" id="resultInfo" aria-live="polite"></span>
+    </div>
+    <div id="state" class="state" hidden></div>
+    <div id="grid" class="grid"></div>
+  </section>
 
-<label for="name">Name</label>
-<input id="name">
+  <!-- ===== editor ===== -->
+  <section id="editor" hidden>
+    <div class="ehead">
+      <a href="#" id="back">← Back to the memes</a>
+      <h1 id="eTitle">Add a meme</h1>
+    </div>
+    <div class="egrid">
+      <div class="eleft">
+        <div id="drop" class="drop">
+          <strong>Drop the image here</strong>
+          <span>or paste it from the clipboard</span>
+          <span><button type="button" id="pickImg">Choose a file</button></span>
+          <span class="small">PNG, JPG, GIF or WebP</span>
+        </div>
+        <div id="eImgWrap" hidden>
+          <div id="eStage" class="stage"><img id="eImg" alt="The meme image" draggable="false"><div id="eOv" class="ov"></div></div>
+          <div style="margin-top:8px;display:flex;gap:10px;align-items:center;flex-wrap:wrap">
+            <button type="button" id="replaceImg">Replace image</button>
+            <span class="small" id="eImgInfo"></span>
+          </div>
+        </div>
+        <input id="file" type="file" accept="image/png,image/jpeg,image/gif,image/webp" hidden>
+      </div>
 
-<label for="aliases">Aliases <small>(one per line, optional)</small></label>
-<textarea id="aliases" rows="3"></textarea>
+      <form id="eForm" novalidate>
+        <div class="field">
+          <label for="name">Name</label>
+          <input id="name" type="text" autocomplete="off" placeholder="e.g. Drake Yes No">
+          <div class="slugline" id="slugLine"></div>
+        </div>
+        <div class="field">
+          <span class="lbl" id="aliasLbl">Aliases <span class="small" style="font-weight:400">(optional: other names people use)</span></span>
+          <div class="aliasbox" id="aliasBox"><input id="aliasIn" type="text" aria-labelledby="aliasLbl" placeholder="Type a name and press Enter" autocomplete="off"></div>
+        </div>
+        <div class="field">
+          <label for="description">What the picture shows</label>
+          <textarea id="description" rows="3" placeholder="Describe it so someone who can't see it knows what it is."></textarea>
+        </div>
+        <div class="field">
+          <label for="usage">When to use it</label>
+          <textarea id="usage" rows="3" placeholder="The situations it fits, in plain words. Keep it general, not tied to one topic."></textarea>
+        </div>
+        <fieldset class="field">
+          <legend>Where does the text go?</legend>
+          <div class="opt">
+            <label><input type="checkbox" id="useTtbt"><span>Top and bottom text<small>The classic caption, no coordinates.</small></span></label>
+            <div class="inner" id="ttbtFields" hidden>
+              <input id="top" type="text" aria-label="What goes in the top text" placeholder="What goes in the top text (leave empty if unused)">
+              <input id="bottom" type="text" aria-label="What goes in the bottom text" placeholder="What goes in the bottom text (leave empty if unused)">
+            </div>
+          </div>
+          <div class="opt">
+            <label><input type="checkbox" id="useBoxes"><span>Text boxes<small>Text that belongs on a person, a sign, a panel.</small></span></label>
+            <div class="inner" id="boxFields" hidden>
+              <p class="small" style="margin:0" id="boxHelp">Drag on the image to draw a box, in reading order. Drag a box to move it, or its corner to resize it.</p>
+              <div id="rows" style="display:grid;gap:6px"></div>
+            </div>
+          </div>
+          <p class="hint">Pick one or both, if the meme works either way.</p>
+        </fieldset>
+      </form>
+    </div>
+    <div class="savebar">
+      <button type="submit" form="eForm" class="primary" id="save">Save</button>
+      <button type="button" id="cancel">Cancel</button>
+      <span class="msg" id="msg" role="status" aria-live="polite"></span>
+    </div>
+  </section>
+</main>
 
-<label for="description">What the picture shows <small>(in English)</small></label>
-<textarea id="description" rows="3"></textarea>
+<footer class="page">
+  Open meme template catalogue. Data under CC BY 4.0, images excluded —
+  <a href="https://github.com/Wornairz/meme-dataset" target="_blank" rel="noopener">repository</a> ·
+  <a href="https://github.com/Wornairz/meme-dataset/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener">data format</a>
+</footer>
 
-<label for="usage">When to use it <small>(in English)</small></label>
-<textarea id="usage" rows="3"></textarea>
+<!-- ===== meme detail ===== -->
+<dialog id="detail" aria-labelledby="dTitle">
+  <div class="dwrap">
+    <button id="dClose" class="dclose" aria-label="Close">✕</button>
+    <div class="dimg">
+      <div class="stage" id="dStage"><img id="dImg" alt=""><div id="dOv" class="ov"></div></div>
+      <label class="small"><input type="checkbox" id="dShow" checked> Show where the text goes</label>
+    </div>
+    <div class="dinfo">
+      <h2 id="dTitle"></h2>
+      <div class="chips" id="dAliases" style="margin-top:8px"></div>
+      <h3>What it shows</h3>
+      <p id="dDesc"></p>
+      <h3>When to use it</h3>
+      <p id="dUse"></p>
+      <h3>Where the text goes</h3>
+      <ul class="layoutlist" id="dLayout"></ul>
+      <p class="small" id="dFile" style="margin-top:12px"></p>
+      <div class="dfoot">
+        <button id="dPrev" aria-label="Previous meme" title="Previous (←)">←</button>
+        <button id="dNext" aria-label="Next meme" title="Next (→)">→</button>
+        <span class="grow"></span>
+        <a id="dGh" class="small" target="_blank" rel="noopener">View data on GitHub</a>
+        <button id="dEdit" class="primary">Edit</button>
+      </div>
+    </div>
+  </div>
+</dialog>
 
-<label for="file">Image</label>
-<input id="file" type="file" accept="image/png,image/jpeg,image/gif,image/webp">
+<!-- ===== GitHub token ===== -->
+<dialog id="tokenDlg" aria-labelledby="tkTitle" style="max-width:520px">
+  <form method="dialog" id="tokenForm" style="padding:20px">
+    <h2 id="tkTitle" style="margin:0 0 8px;font-size:18px">GitHub token</h2>
+    <p class="small" style="margin-top:0">Reading the memes needs no token. To <b>save</b>, the page opens a pull request, which needs one:
+      <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">create a fine-grained token</a>
+      for the meme-dataset repository only, with <b>Contents</b> and <b>Pull requests</b> read and write permissions.
+      It is kept only in this browser.</p>
+    <input id="token" type="password" placeholder="github_pat_…" autocomplete="off" aria-label="GitHub token">
+    <div style="display:flex;gap:8px;margin-top:14px;justify-content:flex-end">
+      <button type="button" id="tkClear">Remove token</button>
+      <button type="button" id="tkCancel">Cancel</button>
+      <button type="submit" class="primary" value="save">Save token</button>
+    </div>
+  </form>
+</dialog>
 
-<div id="stage" hidden><img id="img" alt="" draggable="false"></div>
-
-<label>Where does the text go? <small>(one or both)</small></label>
-<label class="check"><input id="useTtbt" type="checkbox"> ttbt: top text, bottom text</label>
-<div id="ttbtFields">
-  <input id="top" aria-label="What goes in the top text" placeholder="What goes in the top text (leave empty if unused)">
-  <input id="bottom" aria-label="What goes in the bottom text" placeholder="What goes in the bottom text (leave empty if unused)">
-</div>
-<label class="check"><input id="useBoxes" type="checkbox"> boxes: text in specific spots</label>
-<div id="boxFields">
-  <p><small>Drag on the image to draw a text box. Drag a box to move it, or its blue corner to resize it. Draw them in reading order.</small></p>
-  <div id="rows"></div>
-</div>
-
-<button id="save">Propose the change (opens a pull request)</button>
-<p id="status" role="status"></p>
+<div id="toast" role="status" hidden></div>
 
 <script>
+'use strict';
 const REPO = 'Wornairz/meme-dataset';
 const BASE = 'main';
 const EXT = { 'image/png': 'png', 'image/jpeg': 'jpg', 'image/gif': 'gif', 'image/webp': 'webp' };
 const $ = id => document.getElementById(id);
+const clamp = (v, lo, hi) => Math.min(hi, Math.max(lo, v));
+const round = v => Math.round(v * 1000) / 1000;
 
-let boxes = [];      // { role, x, y, w, h } as fractions of the image
-let slug = null;     // null = new meme
-let loaded = null;   // JSON of the meme being edited
-let newImage = null; // the chosen File, if any
-
-function status(text, url) {
-  $('status').textContent = text;
-  if (url) {
-    const a = document.createElement('a');
-    a.href = url; a.target = '_blank'; a.rel = 'noopener'; a.textContent = ' Open it';
-    $('status').append(a);
+function el(tag, props = {}, ...kids) {
+  const e = document.createElement(tag);
+  for (const [k, v] of Object.entries(props)) {
+    if (v == null || v === false) continue;
+    if (k === 'class') e.className = v;
+    else if (k === 'text') e.textContent = v;
+    else if (k.startsWith('on')) e[k] = v;
+    else e.setAttribute(k, v === true ? '' : v);
   }
+  e.append(...kids.flat().filter(k => k != null && k !== false));
+  return e;
 }
 
-async function api(path, { body, raw, method } = {}) {
+/* ================================================================== state */
+const onPages = location.hostname.endsWith('.github.io');
+const hasFolders = typeof window.showDirectoryPicker === 'function';
+const S = {
+  mode: 'github',
+  state: 'idle',        // idle | loading | ready | error | needs-folder | needs-permission
+  error: '',
+  progress: 0,
+  root: null,           // local folder handle
+  memes: [],
+  bySlug: new Map(),
+  results: [],
+  query: '',
+  filter: 'all',
+  view: 'browse',       // browse | editor
+  editKey: null,
+};
+
+const store = {
+  get: k => { try { return localStorage.getItem(k); } catch { return null; } },
+  set: (k, v) => { try { v == null ? localStorage.removeItem(k) : localStorage.setItem(k, v); } catch {} },
+};
+const idb = (mode, fn) => new Promise((resolve, reject) => {
+  const open = indexedDB.open('meme-dataset', 1);
+  open.onupgradeneeded = () => open.result.createObjectStore('kv');
+  open.onerror = () => reject(open.error);
+  open.onsuccess = () => {
+    const tx = open.result.transaction('kv', mode);
+    const req = fn(tx.objectStore('kv'));
+    tx.oncomplete = () => resolve(req.result);
+    tx.onerror = () => reject(tx.error);
+  };
+});
+
+function toast(text, linkText, href, ms = 6000) {
+  const t = $('toast');
+  t.replaceChildren(text);
+  if (href) t.append(' ', el('a', { href, target: '_blank', rel: 'noopener', text: linkText }));
+  t.hidden = false;
+  clearTimeout(toast.t);
+  toast.t = setTimeout(() => { t.hidden = true; }, ms);
+}
+
+async function pool(items, n, fn) {
+  let i = 0;
+  await Promise.all(Array.from({ length: Math.min(n, items.length) }, async () => {
+    while (i < items.length) await fn(items[i++]);
+  }));
+}
+
+/* ================================================================== sources */
+const token = () => store.get('memeToken') || '';
+
+async function gh(path, { body, method, raw } = {}) {
   const headers = { Accept: raw ? 'application/vnd.github.raw+json' : 'application/vnd.github+json' };
-  const token = $('token').value.trim();
-  if (token) headers.Authorization = `Bearer ${token}`;
+  if (token()) headers.Authorization = `Bearer ${token()}`;
   const res = await fetch(`https://api.github.com${path}`, {
     method: method || (body ? 'POST' : 'GET'), headers, cache: 'no-store',
     body: body ? JSON.stringify(body) : undefined,
   });
   if (!res.ok) {
     const info = await res.json().catch(() => ({}));
-    throw Object.assign(new Error(`GitHub ${res.status}: ${info.message || res.statusText}`), { status: res.status });
+    const limited = (res.status === 403 || res.status === 429) && res.headers.get('x-ratelimit-remaining') === '0';
+    throw Object.assign(new Error(limited
+      ? 'GitHub rate limit reached. Add a token (it raises the limit) or try again later.'
+      : `GitHub ${res.status}: ${info.message || res.statusText}`), { status: res.status });
   }
-  return res;
+  return res.json();
 }
-const getJson = async (path, opts) => (await api(path, opts)).json();
 
-async function listSlugs() {
+const fileUrl = path => onPages
+  ? path.split('/').map(encodeURIComponent).join('/')
+  : `https://raw.githubusercontent.com/${REPO}/${BASE}/${path.split('/').map(encodeURIComponent).join('/')}`;
+
+async function gitBlobSha(bytes) {
+  const head = new TextEncoder().encode(`blob ${bytes.length}\0`);
+  const all = new Uint8Array(head.length + bytes.length);
+  all.set(head); all.set(bytes, head.length);
+  const digest = await crypto.subtle.digest('SHA-1', all);
+  return [...new Uint8Array(digest)].map(b => b.toString(16).padStart(2, '0')).join('');
+}
+
+const github = {
+  // One tree request lists every file; each template is then downloaded once and cached by its blob hash.
+  async load(progress) {
+    let cache = {};
+    try { cache = JSON.parse(store.get('memeCache') || '{}'); } catch {}
+    let list;
+    try {
+      const tree = await gh(`/repos/${REPO}/git/trees/${BASE}?recursive=1`);
+      list = tree.tree.filter(f => f.type === 'blob' && /^templates\/[^/]+\.json$/.test(f.path))
+        .map(f => ({ slug: f.path.slice(10, -5), sha: f.sha }));
+    } catch (e) {
+      if (!cache.list) throw e;
+      list = cache.list;
+      toast('Could not reach GitHub: showing the copy saved in this browser.');
+    }
+    const data = cache.data || {};
+    const fresh = {};
+    const out = [];
+    let done = 0;
+    await pool(list, 12, async ({ slug, sha }) => {
+      let d = data[sha];
+      if (!d) {
+        const res = await fetch(fileUrl(`templates/${slug}.json`));
+        if (!res.ok) { done++; return; }
+        const bytes = new Uint8Array(await res.arrayBuffer());
+        d = JSON.parse(new TextDecoder().decode(bytes));
+        // keep it only if it is exactly the version listed (a CDN can lag behind)
+        let same = false;
+        try { same = (await gitBlobSha(bytes)) === sha; } catch {}
+        if (same) fresh[sha] = d;
+      } else fresh[sha] = d;
+      out.push({ slug, ...d });
+      progress(++done / list.length);
+    });
+    store.set('memeCache', JSON.stringify({ list, data: fresh }));
+    return out;
+  },
+  imageUrl: async m => fileUrl(m.image.file),
+
+  // opens a pull request: the author is whoever owns the token
+  async save({ slug, data, file, oldImage, isNew }) {
+    if (!token()) throw Object.assign(new Error('Add your GitHub token first.'), { needToken: true });
+    const user = await gh('/user');
+    const author = { name: user.name || user.login, email: `${user.id}+${user.login}@users.noreply.github.com` };
+    const repo = `/repos/${REPO}`;
+    const head = (await gh(`${repo}/git/ref/heads/${BASE}`)).object.sha;
+    const baseTree = (await gh(`${repo}/git/commits/${head}`)).tree.sha;
+    const entry = (path, extra) => ({ path, mode: '100644', type: 'blob', ...extra });
+    const tree = [entry(`templates/${slug}.json`, { content: JSON.stringify(data, null, 2) + '\n' })];
+    if (file) {
+      const blob = await gh(`${repo}/git/blobs`, { body: { content: await toBase64(file), encoding: 'base64' } });
+      tree.push(entry(data.image.file, { sha: blob.sha }));
+      if (oldImage && oldImage !== data.image.file) tree.push(entry(oldImage, { sha: null }));
+    }
+    const newTree = await gh(`${repo}/git/trees`, { body: { base_tree: baseTree, tree } });
+    const message = `${isNew ? 'Add' : 'Edit'} meme ${data.name}`;
+    const commit = await gh(`${repo}/git/commits`, { body: { message, tree: newTree.sha, parents: [head], author, committer: author } });
+    const branch = `meme/${slug}-${Date.now()}`;
+    await gh(`${repo}/git/refs`, { body: { ref: `refs/heads/${branch}`, sha: commit.sha } });
+    const pr = await gh(`${repo}/pulls`, { body: { title: message, head: branch, base: BASE, body: 'Opened from the meme form.' } });
+    return { url: pr.html_url, kind: 'pr' };
+  },
+};
+
+const blobUrls = new Map();
+const local = {
+  async load(progress) {
+    const tdir = await S.root.getDirectoryHandle('templates');
+    const files = [];
+    for await (const [name, h] of tdir.entries()) if (h.kind === 'file' && name.endsWith('.json')) files.push(h);
+    const out = [];
+    let done = 0;
+    await pool(files, 16, async h => {
+      try { out.push({ slug: h.name.slice(0, -5), ...JSON.parse(await (await h.getFile()).text()) }); }
+      catch (e) { console.warn('Skipped', h.name, e); }
+      progress(++done / files.length);
+    });
+    return out;
+  },
+  async imageUrl(m) {
+    if (blobUrls.has(m.slug)) return blobUrls.get(m.slug);
+    const parts = m.image.file.split('/');
+    let dir = S.root;
+    for (const p of parts.slice(0, -1)) dir = await dir.getDirectoryHandle(p);
+    const url = URL.createObjectURL(await (await dir.getFileHandle(parts.at(-1))).getFile());
+    blobUrls.set(m.slug, url);
+    return url;
+  },
+  async save({ slug, data, file, oldImage }) {
+    const write = async (dir, name, content) => {
+      const w = await (await dir.getFileHandle(name, { create: true })).createWritable();
+      await w.write(content); await w.close();
+    };
+    const tdir = await S.root.getDirectoryHandle('templates', { create: true });
+    const idir = await S.root.getDirectoryHandle('images', { create: true });
+    if (file) {
+      await write(idir, data.image.file.split('/').pop(), file);
+      if (oldImage && oldImage !== data.image.file) await idir.removeEntry(oldImage.split('/').pop()).catch(() => {});
+    }
+    await write(tdir, `${slug}.json`, JSON.stringify(data, null, 2) + '\n');
+    if (blobUrls.has(slug)) { URL.revokeObjectURL(blobUrls.get(slug)); blobUrls.delete(slug); }
+    return { kind: 'folder' };
+  },
+};
+const source = () => S.mode === 'local' ? local : github;
+
+const toBase64 = file => new Promise((resolve, reject) => {
+  const r = new FileReader();
+  r.onload = () => resolve(r.result.split(',')[1]);
+  r.onerror = () => reject(r.error);
+  r.readAsDataURL(file);
+});
+
+/* ---- local folder handling ---- */
+async function adoptFolder(handle) {
+  let dir = handle;
+  try { await dir.getDirectoryHandle('templates'); }
+  catch {
+    try { dir = await handle.getDirectoryHandle('meme-dataset'); await dir.getDirectoryHandle('templates'); }
+    catch { throw new Error('That folder has no templates/ folder. Pick the meme-dataset folder itself.'); }
+  }
+  S.root = dir;
+  try { await idb('readwrite', s => s.put(dir, 'root')); } catch {}
+}
+
+async function pickFolder() {
+  const handle = await showDirectoryPicker({ id: 'meme-dataset', mode: 'readwrite' });
+  await adoptFolder(handle);
+}
+
+// true when the stored folder can be used right now
+async function restoreFolder() {
+  if (!S.root) {
+    try { S.root = await idb('readonly', s => s.get('root')); } catch {}
+  }
+  if (!S.root) return 'none';
+  return (await S.root.queryPermission({ mode: 'readwrite' })) === 'granted' ? 'ok' : 'ask';
+}
+
+/* ================================================================== search */
+const norm = s => String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+const stem = t => t.length > 3 && t.endsWith('s') && !t.endsWith('ss') ? t.slice(0, -1) : t;
+const words = s => norm(s).split(/[^a-z0-9]+/).filter(Boolean).map(stem);
+
+function indexMeme(m) {
+  const roles = [];
+  for (const b of m.layout?.boxes || []) roles.push(b.role);
+  if (m.layout?.ttbt) roles.push(m.layout.ttbt.top, m.layout.ttbt.bottom);
+  m._ix = [
+    [6, words(`${m.name} ${m.slug.replace(/-/g, ' ')}`)],
+    [5, words((m.aliases || []).join(' '))],
+    [3, words(m.usage)],
+    [2, words(m.description)],
+    [1, words(roles.join(' '))],
+  ];
+  m._name = norm(m.name);
+}
+
+function scoreMeme(m, tokens, phrase) {
+  let total = 0;
+  for (const t of tokens) {
+    let best = 0;
+    for (const [w, list] of m._ix) {
+      for (const word of list) {
+        const s = word === t ? 1 : word.startsWith(t) ? .7 : t.length >= 3 && word.includes(t) ? .4 : 0;
+        if (s * w > best) best = s * w;
+      }
+    }
+    if (!best) return 0;
+    total += best;
+  }
+  if (phrase && m._name.includes(phrase)) total += 8;
+  return total;
+}
+
+function highlight(text, terms) {
+  const n = norm(text);
+  if (!terms.length || n.length !== text.length) return [text];
+  const re = new RegExp(terms.map(t => t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|'), 'g');
+  const out = []; let last = 0, m;
+  while ((m = re.exec(n)) && m[0]) {
+    out.push(text.slice(last, m.index), el('mark', { text: text.slice(m.index, m.index + m[0].length) }));
+    last = m.index + m[0].length;
+  }
+  out.push(text.slice(last));
+  return out;
+}
+
+/* ================================================================== browse */
+const io = new IntersectionObserver(entries => {
+  for (const e of entries) if (e.isIntersecting) { io.unobserve(e.target); loadThumb(e.target); }
+}, { rootMargin: '600px' });
+
+async function loadThumb(img) {
+  const m = S.bySlug.get(img.dataset.slug);
+  try { img.src = await source().imageUrl(m); }
+  catch { img.replaceWith(el('span', { class: 'none', text: 'No image' })); }
+}
+
+function buildCard(m) {
+  const ratio = clamp(m.image.width / m.image.height, .8, 1.5);
+  const img = el('img', { alt: '', decoding: 'async', 'data-slug': m.slug });
+  img.onerror = () => img.replaceWith(el('span', { class: 'none', text: 'No image' }));
+  m._img = img;
+  m._name_el = el('h3', { class: 'cname' });
+  m._use_el = el('p', { class: 'cuse' });
+  m._card = el('a', { class: 'card', href: `#meme/${encodeURIComponent(m.slug)}` },
+    el('div', { class: 'thumb', style: `aspect-ratio:${ratio}` }, img),
+    el('div', { class: 'cmeta' }, m._name_el, m._use_el,
+      el('div', { class: 'badges' },
+        m.layout.ttbt && el('span', { class: 'badge', text: 'top/bottom' }),
+        m.layout.boxes && el('span', { class: 'badge', text: `${m.layout.boxes.length} box${m.layout.boxes.length > 1 ? 'es' : ''}` }))));
+  io.observe(img);
+}
+
+function setMemes(list) {
+  S.memes = list.sort((a, b) => a.name.localeCompare(b.name, 'en'));
+  S.bySlug = new Map(S.memes.map(m => [m.slug, m]));
+  for (const m of S.memes) { indexMeme(m); buildCard(m); }
+}
+
+function applyFilter() {
+  const tokens = words(S.query);
+  const phrase = norm(S.query).trim();
+  let list = S.memes.filter(m => S.filter === 'all' || m.layout[S.filter]);
+  if (tokens.length) {
+    list = list.map(m => [m, scoreMeme(m, tokens, tokens.length > 1 ? phrase : '')]).filter(x => x[1] > 0)
+      .sort((a, b) => b[1] - a[1] || a[0].name.localeCompare(b[0].name, 'en')).map(x => x[0]);
+  }
+  S.results = list;
+  const terms = norm(S.query).split(/[^a-z0-9]+/).filter(Boolean).map(stem);
+  for (const m of list) {
+    m._name_el.replaceChildren(...highlight(m.name, terms));
+    m._use_el.replaceChildren(...highlight(m.usage, terms));
+  }
+  $('grid').replaceChildren(...list.map(m => m._card));
+  $('resultInfo').textContent = S.state === 'ready'
+    ? (list.length === S.memes.length ? `${list.length} memes` : `${list.length} of ${S.memes.length} memes`) : '';
+  $('count').textContent = S.state === 'ready' ? `${S.memes.length} memes` : '';
+  renderState();
+}
+
+function renderState() {
+  const box = $('state');
+  const show = (title, text, ...actions) => {
+    box.replaceChildren(el('h2', { text: title }), el('p', { text }), ...actions);
+    box.hidden = false;
+  };
+  const none = S.state === 'ready' && !S.results.length;
+  $('grid').hidden = S.state !== 'ready';
+  box.hidden = true;
+  if (S.state === 'loading') {
+    show('Loading memes…', S.mode === 'local' ? 'Reading your folder.' : 'Fetching the catalogue from GitHub.',
+      el('div', { class: 'progress' }, el('i', { style: `width:${Math.round(S.progress * 100)}%` })));
+  } else if (S.state === 'error') {
+    show('Could not load the memes', S.error, el('button', { class: 'primary', onclick: () => loadAll(), text: 'Try again' }));
+  } else if (S.state === 'needs-folder') {
+    show('Choose the meme-dataset folder',
+      'Pick your local copy of the repository: the page reads and edits its files directly, so you can commit them with git afterwards.',
+      el('button', { class: 'primary', onclick: chooseFolder, text: 'Choose folder…' }),
+      el('p', { class: 'small' }, hasFolders ? 'Or ' : 'This browser can\'t open folders. Use ', el('button', { class: 'link', onclick: () => setMode('github'), text: 'read from GitHub' }), '.'));
+  } else if (S.state === 'needs-permission') {
+    show('Allow access to the folder', `The browser asks you to confirm access to “${S.root.name}” again.`,
+      el('button', { class: 'primary', onclick: reconnect, text: 'Allow access' }),
+      el('p', { class: 'small' }, el('button', { class: 'link', onclick: chooseFolder, text: 'Choose a different folder' })));
+  } else if (none) {
+    show(S.query ? `No memes match “${S.query.trim()}”` : 'No memes here',
+      S.query ? 'Try fewer or different words, or clear the filter.' : 'The dataset is empty.',
+      el('button', { onclick: () => { $('q').value = ''; S.query = ''; S.filter = 'all'; syncChips(); applyFilter(); }, text: 'Clear search' }));
+  }
+}
+
+function syncChips() {
+  for (const c of document.querySelectorAll('.chip[data-filter]')) c.setAttribute('aria-pressed', c.dataset.filter === S.filter);
+}
+
+/* ================================================================== loading */
+let loadToken = 0;
+async function loadAll() {
+  const mine = ++loadToken;
+  S.error = '';
+  S.progress = 0;
+  if (S.mode === 'local') {
+    if (!hasFolders) { S.state = 'needs-folder'; return afterLoad(mine); }
+    const r = await restoreFolder();
+    if (r === 'none') { S.state = 'needs-folder'; return afterLoad(mine); }
+    if (r === 'ask') { S.state = 'needs-permission'; return afterLoad(mine); }
+  }
+  S.state = 'loading';
+  renderState();
   try {
-    const files = await getJson(`/repos/${REPO}/contents/templates?ref=${BASE}`);
-    return files.filter(f => f.name.endsWith('.json')).map(f => f.name.slice(0, -5));
+    const list = await source().load(p => { if (mine === loadToken) { S.progress = p; const i = document.querySelector('.progress i'); if (i) i.style.width = `${Math.round(p * 100)}%`; } });
+    if (mine !== loadToken) return;
+    setMemes(list);
+    S.state = 'ready';
   } catch (e) {
-    if (e.status === 404 && $('token').value.trim()) return [];
-    throw e;
+    if (mine !== loadToken) return;
+    S.state = 'error';
+    S.error = e.message || String(e);
   }
+  afterLoad(mine);
 }
 
-async function refreshList() {
-  $('pick').replaceChildren(new Option('Add a new meme', ''));
+function afterLoad(mine) {
+  if (mine !== loadToken) return;
+  applyFilter();
+  renderSource();
+  route();
+}
+
+async function chooseFolder() {
+  try { await pickFolder(); }
+  catch (e) { if (e.name !== 'AbortError') toast(e.message); return; }
+  loadAll();
+}
+async function reconnect() {
   try {
-    for (const s of await listSlugs()) $('pick').add(new Option(`Edit: ${s}`, s));
-    status('');
-  } catch (e) {
-    $('tokenPanel').open = true;
-    status($('token').value.trim() ? e.message : 'Paste your GitHub token to start.');
+    if ((await S.root.requestPermission({ mode: 'readwrite' })) !== 'granted') return;
+  } catch (e) { toast(e.message); return; }
+  loadAll();
+}
+
+function setMode(mode) {
+  if (mode === 'local' && !hasFolders) { toast('Opening folders needs Chrome, Edge or another Chromium browser.'); mode = 'github'; }
+  S.mode = mode;
+  store.set('memeMode', mode);
+  for (const r of document.querySelectorAll('input[name=mode]')) r.checked = r.value === mode;
+  updateSaveLabel();
+  loadAll();
+}
+
+function renderSource() {
+  const info = $('srcInfo'), btn = $('srcBtn');
+  if (S.mode === 'local') {
+    info.textContent = S.root ? `Folder: ${S.root.name || 'chosen folder'}. Saving writes the files there.` : 'No folder chosen yet.';
+    btn.textContent = S.root ? 'Change folder' : 'Choose folder';
+    btn.onclick = chooseFolder;
+  } else {
+    info.textContent = token() ? 'Reading from GitHub. Saving opens a pull request.' : 'Reading from GitHub. Saving opens a pull request and needs a token.';
+    btn.textContent = token() ? 'Change token' : 'Add token';
+    btn.onclick = () => askToken();
   }
 }
 
-// show only the fields of the chosen layouts
+/* ================================================================== detail */
+let current = null;      // slug shown in the detail dialog
+function overlay(container, layout, onHover) {
+  container.replaceChildren();
+  const rows = [];
+  const bands = layout.ttbt;
+  if (bands) {
+    if (bands.top) container.append(el('div', { class: 'oband top', text: 'Top text' }));
+    if (bands.bottom) container.append(el('div', { class: 'oband bottom', text: 'Bottom text' }));
+  }
+  (layout.boxes || []).forEach((b, i) => {
+    const o = el('div', { class: 'obox', style: `left:${b.x * 100}%;top:${b.y * 100}%;width:${b.w * 100}%;height:${b.h * 100}%` }, el('b', { text: i + 1 }));
+    rows.push(o);
+    container.append(o);
+  });
+  return rows;
+}
+
+async function openDetail(slug) {
+  const m = S.bySlug.get(slug);
+  const dlg = $('detail');
+  if (!m) { if (dlg.open) dlg.close(); return; }
+  current = slug;
+  $('dTitle').textContent = m.name;
+  $('dAliases').replaceChildren(...(m.aliases || []).map(a => el('span', { class: 'chip static', text: a })));
+  $('dDesc').textContent = m.description;
+  $('dUse').textContent = m.usage;
+  $('dFile').textContent = `${m.image.width} × ${m.image.height} px · ${m.image.file.split('.').pop().toUpperCase()}`;
+  $('dGh').href = `https://github.com/${REPO}/blob/${BASE}/templates/${encodeURIComponent(slug)}.json`;
+  $('dImg').removeAttribute('src');
+  $('dImg').alt = m.name;
+  source().imageUrl(m).then(u => { if (current === slug) $('dImg').src = u; }).catch(() => {});
+
+  const boxEls = overlay($('dOv'), m.layout);
+  $('dOv').hidden = !$('dShow').checked;
+  const list = $('dLayout');
+  list.replaceChildren();
+  const lis = [];
+  if (m.layout.ttbt) {
+    for (const [k, label] of [['top', 'Top'], ['bottom', 'Bottom']]) {
+      if (m.layout.ttbt[k]) list.append(el('li', {}, el('span', { class: 'tag band', text: label }), m.layout.ttbt[k]));
+    }
+  }
+  (m.layout.boxes || []).forEach((b, i) => {
+    const li = el('li', {}, el('span', { class: 'tag', text: i + 1 }), b.role,
+      el('code', { text: `x ${b.x} · y ${b.y} · ${b.w} × ${b.h}`, title: 'Left, top, width, height as fractions of the image' }));
+    const on = v => { li.classList.toggle('hl', v); boxEls[i].classList.toggle('hl', v); };
+    li.onmouseenter = () => on(true); li.onmouseleave = () => on(false);
+    boxEls[i].parentElement.style.pointerEvents = 'none';
+    lis.push(li); list.append(li);
+  });
+  const idx = S.results.indexOf(m);
+  $('dPrev').disabled = idx <= 0;
+  $('dNext').disabled = idx < 0 || idx >= S.results.length - 1;
+  if (!dlg.open) dlg.showModal();
+  dlg.scrollTop = 0;
+}
+
+function step(delta) {
+  const i = S.results.indexOf(S.bySlug.get(current)) + delta;
+  if (S.results[i]) location.hash = `meme/${encodeURIComponent(S.results[i].slug)}`;
+}
+
+/* ================================================================== editor */
+const E = { slug: null, loaded: null, file: null, blobUrl: null, boxes: [], aliases: [], drag: null };
+
+function updateSaveLabel() {
+  $('save').textContent = S.mode === 'local' ? 'Save to folder' : 'Open pull request';
+}
+
+function setMsg(text, kind, link) {
+  const m = $('msg');
+  m.className = `msg ${kind || ''}`;
+  m.replaceChildren(text);
+  if (link) m.append(' ', el('a', { href: link.href, target: link.href.startsWith('#') ? null : '_blank', rel: 'noopener', text: link.text }));
+}
+
+function renderAliases() {
+  const box = $('aliasBox');
+  box.querySelectorAll('.alias').forEach(a => a.remove());
+  E.aliases.forEach((a, i) => box.insertBefore(el('span', { class: 'alias' }, a,
+    el('button', { type: 'button', 'aria-label': `Remove ${a}`, text: '×', onclick: () => { E.aliases.splice(i, 1); renderAliases(); } })), $('aliasIn')));
+}
+function commitAlias() {
+  for (const a of $('aliasIn').value.split(/[,\n]/).map(x => x.trim()).filter(Boolean)) if (!E.aliases.includes(a)) E.aliases.push(a);
+  $('aliasIn').value = '';
+  renderAliases();
+}
+
+const slugify = text => norm(text).replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
+
+function updateSlugLine() {
+  const line = $('slugLine');
+  line.className = 'slugline';
+  if (E.slug) { line.textContent = `File: templates/${E.slug}.json (the file name stays the same when editing)`; return; }
+  const slug = slugify($('name').value);
+  if (!slug) { line.textContent = ''; return; }
+  if (S.bySlug.has(slug)) {
+    line.className = 'slugline bad';
+    line.replaceChildren(`“${slug}” already exists. `, el('a', { href: `#edit/${encodeURIComponent(slug)}`, text: 'Edit that one instead' }), '.');
+  } else line.textContent = `File: templates/${slug}.json`;
+}
+
 function showLayouts() {
   $('ttbtFields').hidden = !$('useTtbt').checked;
   $('boxFields').hidden = !$('useBoxes').checked;
+  $('eStage').classList.toggle('draw', $('useBoxes').checked);
   drawRows();
 }
 
-function clearForm() {
-  slug = null; loaded = null; newImage = null; boxes = [];
-  for (const id of ['name', 'aliases', 'description', 'usage', 'file', 'top', 'bottom']) $(id).value = '';
-  $('useTtbt').checked = true;
-  $('useBoxes').checked = false;
-  $('img').removeAttribute('src');
-  $('stage').hidden = true;
+function setImage(url, info) {
+  $('eImg').src = url;
+  $('drop').hidden = true;
+  $('eImgWrap').hidden = false;
+  $('eImgInfo').textContent = info || '';
+}
+
+function takeFile(file) {
+  if (!file) return;
+  if (!EXT[file.type]) { setMsg('Use a PNG, JPG, GIF or WebP file.', 'err'); return; }
+  if (E.blobUrl) URL.revokeObjectURL(E.blobUrl);
+  E.file = file;
+  E.blobUrl = URL.createObjectURL(file);
+  setImage(E.blobUrl, file.name);
+  setMsg('');
+  const probe = new Image();
+  probe.onload = () => { $('eImgInfo').textContent = `${file.name} · ${probe.naturalWidth} × ${probe.naturalHeight} px`; };
+  probe.src = E.blobUrl;
+}
+
+function resetEditor(m) {
+  if (E.blobUrl) URL.revokeObjectURL(E.blobUrl);
+  Object.assign(E, { slug: m ? m.slug : null, loaded: m, file: null, blobUrl: null, drag: null,
+    boxes: (m?.layout.boxes || []).map(b => ({ ...b })), aliases: [...(m?.aliases || [])] });
+  $('eTitle').textContent = m ? `Edit “${m.name}”` : 'Add a meme';
+  $('name').value = m?.name || '';
+  $('name').disabled = false;
+  $('aliasIn').value = '';
+  $('description').value = m?.description || '';
+  $('usage').value = m?.usage || '';
+  $('useTtbt').checked = m ? !!m.layout.ttbt : true;
+  $('useBoxes').checked = m ? !!m.layout.boxes : false;
+  $('top').value = m?.layout.ttbt?.top || '';
+  $('bottom').value = m?.layout.ttbt?.bottom || '';
+  $('file').value = '';
+  $('eImg').removeAttribute('src');
+  $('eImgWrap').hidden = !m;
+  $('drop').hidden = !!m;
+  for (const e of document.querySelectorAll('#eForm [aria-invalid]')) e.removeAttribute('aria-invalid');
+  setMsg('');
+  renderAliases();
+  updateSlugLine();
+  updateSaveLabel();
   showLayouts();
-}
-
-function showImage(blob) {
-  if ($('img').src) URL.revokeObjectURL($('img').src);
-  $('img').src = URL.createObjectURL(blob);
-  $('stage').hidden = false;
-}
-
-async function load(name) {
-  clearForm();
-  if (!name) return;
-  $('pick').disabled = $('save').disabled = true;
-  status('Loading...');
-  try {
-    const data = await getJson(`/repos/${REPO}/contents/templates/${name}.json?ref=${BASE}`, { raw: true });
-    const image = await (await api(`/repos/${REPO}/contents/${data.image.file}?ref=${BASE}`, { raw: true })).blob();
-    slug = name; loaded = data;
-    $('name').value = data.name;
-    $('aliases').value = (data.aliases || []).join('\n');
-    $('description').value = data.description;
-    $('usage').value = data.usage;
-    const { ttbt, boxes: saved } = data.layout;
-    $('useTtbt').checked = !!ttbt;
-    $('useBoxes').checked = !!saved;
-    $('top').value = ttbt?.top || '';
-    $('bottom').value = ttbt?.bottom || '';
-    boxes = (saved || []).map(b => ({ ...b }));
-    showImage(image);
-    showLayouts();
-    status('');
-  } catch (e) {
-    $('pick').value = '';
-    status(e.message);
-  } finally {
-    $('pick').disabled = $('save').disabled = false;
+  if (m) {
+    $('eImgInfo').textContent = `${m.image.width} × ${m.image.height} px`;
+    source().imageUrl(m).then(u => { if (E.loaded === m) $('eImg').src = u; }).catch(() => setMsg('The image could not be loaded.', 'err'));
   }
 }
 
-function drawBoxes() {
-  $('stage').querySelectorAll('.box').forEach(el => el.remove());
-  if (!$('useBoxes').checked) return;
-  boxes.forEach((b, i) => {
-    const el = document.createElement('div');
-    el.className = 'box';
-    el.dataset.i = i;
-    Object.assign(el.style, { left: `${b.x * 100}%`, top: `${b.y * 100}%`, width: `${b.w * 100}%`, height: `${b.h * 100}%` });
-    const label = document.createElement('span');
-    label.textContent = i + 1;
-    el.append(label, document.createElement('i'));
-    $('stage').append(el);
-  });
-}
-
 function drawRows() {
-  drawBoxes();
-  $('rows').replaceChildren(...boxes.map((b, i) => {
-    const row = document.createElement('div');
-    row.className = 'row';
-    const num = document.createElement('b');
-    num.textContent = i + 1;
-    const role = document.createElement('input');
-    role.value = b.role;
-    role.placeholder = 'What goes here (e.g. the rejected option)';
-    role.oninput = () => { b.role = role.value; };
-    const del = document.createElement('button');
-    del.type = 'button';
-    del.textContent = 'Remove';
-    del.onclick = () => { boxes.splice(i, 1); drawRows(); };
-    row.append(num, role, del);
+  const ov = $('eOv');
+  ov.replaceChildren();
+  ov.style.pointerEvents = 'none';
+  const useBoxes = $('useBoxes').checked;
+  if (useBoxes) {
+    E.boxes.forEach((b, i) => ov.append(el('div', { class: 'box', 'data-i': i, style: `left:${b.x * 100}%;top:${b.y * 100}%;width:${b.w * 100}%;height:${b.h * 100}%;pointer-events:auto` },
+      el('b', { text: i + 1 }), el('i'))));
+  }
+  $('boxHelp').textContent = $('eImgWrap').hidden
+    ? 'Add the image first, then draw the boxes on it.'
+    : 'Drag on the image to draw a box, in reading order. Drag a box to move it, or its corner to resize it.';
+  $('rows').replaceChildren(...E.boxes.map((b, i) => {
+    const role = el('input', { type: 'text', value: b.role, placeholder: 'What goes here, e.g. the rejected option', 'aria-label': `What goes in box ${i + 1}` });
+    role.oninput = () => { b.role = role.value; role.removeAttribute('aria-invalid'); };
+    const row = el('div', { class: 'boxrow' }, el('b', { text: i + 1 }), role,
+      el('button', { type: 'button', text: 'Remove', onclick: () => { E.boxes.splice(i, 1); drawRows(); } }));
+    const on = v => { row.classList.toggle('hl', v); ov.querySelector(`.box[data-i="${i}"]`)?.classList.toggle('hl', v); };
+    role.onfocus = row.onmouseenter = () => on(true);
+    role.onblur = row.onmouseleave = () => on(false);
     return row;
   }));
 }
 
-const clamp = (v, lo, hi) => Math.min(hi, Math.max(lo, v));
-const round = v => Math.round(v * 1000) / 1000;
-let drag = null;
-
-function point(e) {
-  const r = $('img').getBoundingClientRect();
+function pointOnImage(e) {
+  const r = $('eImg').getBoundingClientRect();
   return { x: clamp((e.clientX - r.left) / r.width, 0, 1), y: clamp((e.clientY - r.top) / r.height, 0, 1) };
 }
-
-$('stage').addEventListener('pointerdown', e => {
+$('eStage').addEventListener('pointerdown', e => {
+  if (!$('useBoxes').checked || e.button > 0) return;
   e.preventDefault();
-  if (!$('useBoxes').checked) return;
-  const p = point(e);
-  const el = e.target.closest('.box');
-  if (el) {
-    const box = boxes[el.dataset.i];
-    drag = { box, mode: e.target.tagName === 'I' ? 'resize' : 'move', dx: p.x - box.x, dy: p.y - box.y };
+  const p = pointOnImage(e);
+  const node = e.target.closest('.box');
+  if (node) {
+    const box = E.boxes[node.dataset.i];
+    E.drag = { box, mode: e.target.tagName === 'I' ? 'resize' : 'move', dx: p.x - box.x, dy: p.y - box.y };
   } else {
     const box = { role: '', x: p.x, y: p.y, w: 0, h: 0 };
-    boxes.push(box);
-    drag = { box, mode: 'new', from: p };
+    E.boxes.push(box);
+    E.drag = { box, mode: 'new', from: p };
   }
-  $('stage').setPointerCapture(e.pointerId);
+  $('eStage').setPointerCapture(e.pointerId);
 });
-
-$('stage').addEventListener('pointermove', e => {
-  if (!drag) return;
-  const p = point(e), b = drag.box;
-  if (drag.mode === 'move') {
-    b.x = round(clamp(p.x - drag.dx, 0, 1 - b.w));
-    b.y = round(clamp(p.y - drag.dy, 0, 1 - b.h));
-  } else if (drag.mode === 'resize') {
-    b.w = round(clamp(p.x - b.x, 0.02, 1 - b.x));
-    b.h = round(clamp(p.y - b.y, 0.02, 1 - b.y));
+$('eStage').addEventListener('pointermove', e => {
+  const d = E.drag;
+  if (!d) return;
+  const p = pointOnImage(e), b = d.box;
+  if (d.mode === 'move') {
+    b.x = round(clamp(p.x - d.dx, 0, 1 - b.w));
+    b.y = round(clamp(p.y - d.dy, 0, 1 - b.h));
+  } else if (d.mode === 'resize') {
+    b.w = round(clamp(p.x - b.x, .02, 1 - b.x));
+    b.h = round(clamp(p.y - b.y, .02, 1 - b.y));
   } else {
-    b.x = round(Math.min(p.x, drag.from.x));
-    b.y = round(Math.min(p.y, drag.from.y));
-    b.w = round(Math.abs(p.x - drag.from.x));
-    b.h = round(Math.abs(p.y - drag.from.y));
+    b.x = round(Math.min(p.x, d.from.x)); b.y = round(Math.min(p.y, d.from.y));
+    b.w = round(Math.abs(p.x - d.from.x)); b.h = round(Math.abs(p.y - d.from.y));
   }
-  drawBoxes();
+  const node = $('eOv').querySelector(`.box[data-i="${E.boxes.indexOf(b)}"]`);
+  if (node) Object.assign(node.style, { left: `${b.x * 100}%`, top: `${b.y * 100}%`, width: `${b.w * 100}%`, height: `${b.h * 100}%` });
+  else drawRows();
 });
-
 function endDrag() {
-  if (!drag) return;
-  // a tap without dragging is not a box
-  if (drag.mode === 'new' && (drag.box.w < 0.02 || drag.box.h < 0.02)) boxes.splice(boxes.indexOf(drag.box), 1);
-  drag = null;
+  const d = E.drag;
+  if (!d) return;
+  E.drag = null;
+  if (d.mode === 'new' && (d.box.w < .02 || d.box.h < .02)) E.boxes.splice(E.boxes.indexOf(d.box), 1);
   drawRows();
+  if (d.mode === 'new') $('rows').querySelector('.boxrow:last-child input')?.focus();
 }
-$('stage').addEventListener('pointerup', endDrag);
-$('stage').addEventListener('pointercancel', endDrag);
+$('eStage').addEventListener('pointerup', endDrag);
+$('eStage').addEventListener('pointercancel', endDrag);
 
-const slugify = text => text.normalize('NFD').replace(/[\u0300-\u036f]/g, '')
-  .toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
+function fail(message, field) {
+  setMsg(message, 'err');
+  if (field) { field.setAttribute('aria-invalid', 'true'); field.focus(); }
+  throw Object.assign(new Error(message), { shown: true });
+}
 
-const base64 = file => new Promise((resolve, reject) => {
-  const reader = new FileReader();
-  reader.onload = () => resolve(reader.result.split(',')[1]);
-  reader.onerror = () => reject(reader.error);
-  reader.readAsDataURL(file);
-});
-
-async function save() {
+function collect() {
+  for (const e of document.querySelectorAll('#eForm [aria-invalid]')) e.removeAttribute('aria-invalid');
+  commitAlias();
   const name = $('name').value.trim();
   const description = $('description').value.trim();
   const usage = $('usage').value.trim();
-  const target = slug || slugify(name);
-  if (!$('token').value.trim()) { $('tokenPanel').open = true; throw new Error('The GitHub token is missing.'); }
-  if (!name || !target || !description || !usage) throw new Error('Fill in name, what the picture shows and when to use it.');
-  if (!newImage && !loaded) throw new Error('Choose an image.');
+  const slug = E.slug || slugify(name);
+  if (!name || !slug) fail('Give the meme a name.', $('name'));
+  if (!E.slug && S.bySlug.has(slug)) fail(`“${slug}” already exists: open it and edit it instead.`, $('name'));
+  if (!E.file && !E.loaded) fail('Add the image.', $('pickImg'));
+  if (!description) fail('Describe what the picture shows.', $('description'));
+  if (!usage) fail('Say when to use it.', $('usage'));
   const layout = {};
   if ($('useTtbt').checked) {
     layout.ttbt = {};
     for (const id of ['top', 'bottom']) if ($(id).value.trim()) layout.ttbt[id] = $(id).value.trim();
-    if (!Object.keys(layout.ttbt).length) throw new Error('Say what goes in the top or bottom text.');
+    if (!Object.keys(layout.ttbt).length) fail('Say what goes in the top or the bottom text.', $('top'));
   }
   if ($('useBoxes').checked) {
-    if (!boxes.length || boxes.some(b => !b.role.trim())) throw new Error('Draw at least one box, and say what goes in every box.');
-    layout.boxes = boxes.map(b => ({ role: b.role.trim(), x: b.x, y: b.y, w: b.w, h: b.h }));
+    if (!E.boxes.length) fail('Draw at least one box on the image.', $('useBoxes'));
+    const empty = [...$('rows').querySelectorAll('input')].find((_, i) => !E.boxes[i].role.trim());
+    if (empty) fail('Say what goes in every box.', empty);
+    layout.boxes = E.boxes.map(b => ({ role: b.role.trim(), x: b.x, y: b.y, w: b.w, h: b.h }));
   }
-  if (!Object.keys(layout).length) throw new Error('Choose where the text goes: ttbt, boxes or both.');
-  if (!slug && (await listSlugs()).includes(target)) throw new Error(`"${target}" already exists: pick it from the menu to edit it.`);
-
-  status('Saving...');
-  const image = newImage
-    ? { file: `images/${target}.${EXT[newImage.type]}`, width: $('img').naturalWidth, height: $('img').naturalHeight }
-    : loaded.image;
-  const data = {
-    name,
-    aliases: $('aliases').value.split('\n').map(a => a.trim()).filter(Boolean),
-    description,
-    usage,
-    image,
-    layout,
-  };
-
-  // the author is whoever uses the form, with their GitHub noreply email
-  const user = await getJson('/user');
-  const author = { name: user.login, email: `${user.id}+${user.login}@users.noreply.github.com` };
-  const repo = `/repos/${REPO}`;
-  const head = (await getJson(`${repo}/git/ref/heads/${BASE}`)).object.sha;
-  const baseTree = (await getJson(`${repo}/git/commits/${head}`)).tree.sha;
-
-  const entry = (path, extra) => ({ path, mode: '100644', type: 'blob', ...extra });
-  const tree = [entry(`templates/${target}.json`, { content: JSON.stringify(data, null, 2) + '\n' })];
-  if (newImage) {
-    const blob = await getJson(`${repo}/git/blobs`, { body: { content: await base64(newImage), encoding: 'base64' } });
-    tree.push(entry(image.file, { sha: blob.sha }));
-    if (loaded && loaded.image.file !== image.file) tree.push(entry(loaded.image.file, { sha: null }));
-  }
-  const newTree = await getJson(`${repo}/git/trees`, { body: { base_tree: baseTree, tree } });
-  const message = `${slug ? 'Edit' : 'Add'} meme ${name}`;
-  const commit = await getJson(`${repo}/git/commits`, {
-    body: { message, tree: newTree.sha, parents: [head], author, committer: author },
-  });
-  const branch = `meme/${target}-${Date.now()}`;
-  await getJson(`${repo}/git/refs`, { body: { ref: `refs/heads/${branch}`, sha: commit.sha } });
-  const pr = await getJson(`${repo}/pulls`, { body: { title: message, head: branch, base: BASE } });
-  status('Pull request opened.', pr.html_url);
+  if (!Object.keys(layout).length) fail('Choose where the text goes: top and bottom, boxes, or both.', $('useTtbt'));
+  const img = $('eImg');
+  const image = E.file
+    ? { file: `images/${slug}.${EXT[E.file.type]}`, width: img.naturalWidth, height: img.naturalHeight }
+    : E.loaded.image;
+  return { slug, data: { name, aliases: [...E.aliases], description, usage, image, layout } };
 }
 
-$('token').value = localStorage.getItem('memeToken') || '';
-$('token').onchange = () => {
-  localStorage.setItem('memeToken', $('token').value.trim());
-  clearForm();
-  refreshList();
-};
-$('pick').onchange = () => load($('pick').value);
-$('useTtbt').onchange = $('useBoxes').onchange = showLayouts;
-$('file').onchange = () => {
-  const file = $('file').files[0];
-  if (!file) return;
-  if (!EXT[file.type]) { status('Use a PNG, JPG, GIF or WebP file.'); return; }
-  newImage = file;
-  showImage(file);
-  drawRows();
-};
-$('save').onclick = async () => {
-  $('save').disabled = $('pick').disabled = true;
-  try { await save(); }
-  catch (e) { status(e.message); }
-  finally { $('save').disabled = $('pick').disabled = false; }
-};
+async function save() {
+  const { slug, data } = collect();
+  const isNew = !E.slug;
+  if (S.mode === 'local') {
+    // the folder picker needs the click that started this save
+    if (!S.root) { try { await pickFolder(); } catch (e) { if (e.name === 'AbortError') return; throw e; } }
+    else if ((await S.root.queryPermission({ mode: 'readwrite' })) !== 'granted' && (await S.root.requestPermission({ mode: 'readwrite' })) !== 'granted') {
+      fail('Access to the folder was not given.');
+    }
+  } else if (!token()) {
+    if (!(await askToken())) return;
+  }
+  setMsg('Saving…');
+  const result = await source().save({ slug, data, file: E.file, oldImage: E.loaded?.image.file, isNew });
+  if (result.kind === 'pr') {
+    setMsg('Pull request opened. The meme will show up here once it is merged.', 'ok', { href: result.url, text: 'Open it' });
+    return;
+  }
+  // local: reflect the change right away
+  const meme = { slug, ...data };
+  const rest = S.memes.filter(m => m.slug !== slug);
+  const old = S.bySlug.get(slug);
+  if (old) io.unobserve(old._img);
+  setMemes([...rest, meme]);
+  applyFilter();
+  location.hash = `meme/${encodeURIComponent(slug)}`;
+  toast(`Saved templates/${slug}.json${E.file ? ` and ${data.image.file}` : ''} in ${S.root.name || 'the folder'}. Commit it with git when you are ready.`, null, null, 9000);
+}
 
-clearForm();
-refreshList();
+/* ================================================================== token dialog */
+function askToken() {
+  return new Promise(resolve => {
+    const dlg = $('tokenDlg');
+    $('token').value = token();
+    let saved = false;
+    $('tokenForm').onsubmit = () => { store.set('memeToken', $('token').value.trim() || null); saved = !!$('token').value.trim(); };
+    $('tkClear').onclick = () => { store.set('memeToken', null); $('token').value = ''; dlg.close(); };
+    $('tkCancel').onclick = () => dlg.close();
+    dlg.onclose = () => { renderSource(); resolve(saved); if (saved && S.state === 'error') loadAll(); };
+    dlg.showModal();
+    $('token').focus();
+  });
+}
+
+/* ================================================================== routing */
+function route() {
+  const h = location.hash.slice(1);
+  const slash = h.indexOf('/');
+  const view = slash < 0 ? h : h.slice(0, slash);
+  let slug = '';
+  try { slug = slash < 0 ? '' : decodeURIComponent(h.slice(slash + 1)); } catch {}
+  const editor = view === 'new' || view === 'edit';
+  S.view = editor ? 'editor' : 'browse';
+  $('browse').hidden = editor;
+  $('editor').hidden = !editor;
+  $('addBtn').hidden = editor;
+  document.querySelector('.search').hidden = editor;
+  if (!editor) S.editKey = null;
+  if (editor) {
+    if ($('detail').open) $('detail').close();
+    const key = h;
+    if (view === 'edit' && !S.bySlug.has(slug)) {
+      if (S.state === 'ready') { setMsg(''); $('editor').hidden = true; $('browse').hidden = false; toast(`There is no meme called “${slug}”.`); history.replaceState(null, '', location.pathname + location.search); }
+      return;
+    }
+    if (S.editKey !== key) { S.editKey = key; resetEditor(view === 'edit' ? S.bySlug.get(slug) : null); $('name').focus(); }
+    window.scrollTo(0, 0);
+  } else if (view === 'meme' && S.state === 'ready') {
+    openDetail(slug);
+  } else if ($('detail').open) {
+    $('detail').close();
+  }
+}
+
+/* ================================================================== wiring */
+$('q').addEventListener('input', () => {
+  S.query = $('q').value;
+  const url = new URL(location.href);
+  S.query ? url.searchParams.set('q', S.query) : url.searchParams.delete('q');
+  history.replaceState(null, '', url);
+  applyFilter();
+});
+document.addEventListener('keydown', e => {
+  const typing = /^(INPUT|TEXTAREA|SELECT)$/.test(document.activeElement?.tagName);
+  if (e.key === '/' && !typing && !$('detail').open && S.view === 'browse') { e.preventDefault(); $('q').focus(); $('q').select(); }
+  if ($('detail').open && !typing && (e.key === 'ArrowLeft' || e.key === 'ArrowRight')) step(e.key === 'ArrowLeft' ? -1 : 1);
+});
+for (const c of document.querySelectorAll('.chip[data-filter]')) c.onclick = () => { S.filter = c.dataset.filter; syncChips(); applyFilter(); };
+for (const r of document.querySelectorAll('input[name=mode]')) r.onchange = () => setMode(r.value);
+$('reload').onclick = () => loadAll();
+$('addBtn').onclick = () => { location.hash = 'new'; };
+$('home').onclick = e => { e.preventDefault(); location.hash = ''; history.replaceState(null, '', location.pathname + location.search); route(); };
+$('back').onclick = e => { e.preventDefault(); history.replaceState(null, '', location.pathname + location.search); route(); };
+$('cancel').onclick = () => $('back').click();
+window.addEventListener('hashchange', route);
+
+$('detail').addEventListener('click', e => { if (e.target === $('detail')) $('detail').close(); });
+$('detail').addEventListener('close', () => {
+  current = null;
+  if (location.hash.startsWith('#meme/')) history.replaceState(null, '', location.pathname + location.search);
+});
+$('dClose').onclick = () => $('detail').close();
+$('dPrev').onclick = () => step(-1);
+$('dNext').onclick = () => step(1);
+$('dShow').onchange = () => { $('dOv').hidden = !$('dShow').checked; };
+$('dEdit').onclick = () => { location.hash = `edit/${encodeURIComponent(current)}`; };
+
+$('name').addEventListener('input', updateSlugLine);
+$('aliasIn').addEventListener('keydown', e => {
+  if (e.key === 'Enter' || e.key === ',') { e.preventDefault(); commitAlias(); }
+  else if (e.key === 'Backspace' && !$('aliasIn').value && E.aliases.length) { E.aliases.pop(); renderAliases(); }
+});
+$('aliasIn').addEventListener('blur', commitAlias);
+$('useTtbt').onchange = $('useBoxes').onchange = showLayouts;
+$('pickImg').onclick = $('replaceImg').onclick = () => $('file').click();
+$('file').onchange = () => takeFile($('file').files[0]);
+for (const ev of ['dragenter', 'dragover']) $('drop').addEventListener(ev, e => { e.preventDefault(); $('drop').classList.add('over'); });
+for (const ev of ['dragleave', 'drop']) $('drop').addEventListener(ev, () => $('drop').classList.remove('over'));
+$('drop').addEventListener('drop', e => { e.preventDefault(); takeFile(e.dataTransfer.files[0]); });
+$('eImgWrap').addEventListener('dragover', e => e.preventDefault());
+$('eImgWrap').addEventListener('drop', e => { e.preventDefault(); takeFile(e.dataTransfer.files[0]); });
+document.addEventListener('paste', e => {
+  if (S.view !== 'editor') return;
+  const f = [...(e.clipboardData?.files || [])].find(f => f.type.startsWith('image/'));
+  if (f) { e.preventDefault(); takeFile(f); }
+});
+$('eImg').addEventListener('load', () => { if (!E.file && E.loaded) $('eImgInfo').textContent = `${E.loaded.image.width} × ${E.loaded.image.height} px`; });
+
+$('eForm').addEventListener('submit', async e => {
+  e.preventDefault();
+  $('save').disabled = true;
+  try { await save(); }
+  catch (err) {
+    if (!err.shown) setMsg(err.name === 'NotAllowedError' ? 'The browser did not allow writing to the folder.' : err.message, 'err');
+  } finally { $('save').disabled = false; }
+});
+window.addEventListener('beforeunload', e => { if (S.view === 'editor' && ($('name').value || E.file) && !$('msg').classList.contains('ok')) e.preventDefault(); });
+
+/* ================================================================== start */
+(function start() {
+  const saved = store.get('memeMode');
+  // opened from a file or localhost: work on the folder; from the published page: read GitHub
+  S.mode = saved === 'github' || saved === 'local' ? saved : (onPages ? 'github' : 'local');
+  if (S.mode === 'local' && !hasFolders) S.mode = 'github';
+  for (const r of document.querySelectorAll('input[name=mode]')) {
+    r.checked = r.value === S.mode;
+    if (r.value === 'local' && !hasFolders) { r.disabled = true; r.parentElement.title = 'Opening folders needs Chrome, Edge or another Chromium browser'; }
+  }
+  const q = new URLSearchParams(location.search).get('q');
+  if (q) { $('q').value = q; S.query = q; }
+  updateSaveLabel();
+  renderSource();
+  loadAll();
+})();
 </script>
 </body>
 </html>
