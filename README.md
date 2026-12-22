@@ -1,21 +1,21 @@
 # meme-dataset
 
-Catalogo aperto di template di meme, con i metadati che servono per cercarli e riempirli: nome, altri nomi, descrizione, quando si usa, e posizione e ruolo di ogni box di testo.
+An open catalogue of meme templates, with the metadata needed to search and fill them: name, aliases, description, when to use it, and the position and role of every text box.
 
-I testi sono in inglese. Pensato per bot e app che cercano o creano meme partendo da una frase.
+Built for bots and apps that find or create memes from a sentence.
 
-## Struttura
+## Layout
 
 ```
-templates/drake-yes-no.json   # i dati di un meme
-images/drake-yes-no.png       # la sua immagine
-index.html             # il modulo per aggiungere e modificare
+templates/drake-yes-no.json   # the data of one meme
+images/drake-yes-no.png       # its image
+index.html                    # form to add and edit memes
 ```
 
-## Aggiungere o modificare un meme
+## Adding or editing a meme
 
-Apri `index.html` nel browser: basta scaricare il file e aprirlo, non serve installare niente. Il formato dei dati e i dettagli sono in [CONTRIBUTING.md](CONTRIBUTING.md).
+Download `index.html` and open it in your browser: there is nothing to install. The data format and the details are in [CONTRIBUTING.md](CONTRIBUTING.md).
 
-## Licenza
+## License
 
-I metadati sono rilasciati con licenza [CC BY 4.0](LICENSE). Le immagini **non** sono coperte da questa licenza: vedi [NOTICE.md](NOTICE.md).
+The metadata is released under [CC BY 4.0](LICENSE). The images are **not** covered by this license: see [NOTICE.md](NOTICE.md).
