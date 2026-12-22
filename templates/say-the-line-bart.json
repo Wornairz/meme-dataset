@@ -1,0 +1,31 @@
+{
+  "name": "Say the line Bart!",
+  "aliases": [
+    "say the line bart",
+    "simpsons class",
+    "say it bart"
+  ],
+  "description": "A cartoon in three panels. A classroom of kids urges a boy to say something, the boy looks uncomfortable, and then the whole class bursts into cheers.",
+  "usage": "To show peer pressure to say a famous line, and the crowd going wild when it is said.",
+  "image": {
+    "file": "images/say-the-line-bart.jpg",
+    "width": 395,
+    "height": 650
+  },
+  "boxes": [
+    {
+      "role": "what the crowd begs for",
+      "x": 0.03,
+      "y": 0.22,
+      "w": 0.94,
+      "h": 0.1
+    },
+    {
+      "role": "the crowd's cheering reaction",
+      "x": 0.03,
+      "y": 0.86,
+      "w": 0.94,
+      "h": 0.1
+    }
+  ]
+}

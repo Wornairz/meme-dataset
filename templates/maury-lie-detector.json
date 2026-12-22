@@ -1,0 +1,31 @@
+{
+  "name": "Maury Lie Detector",
+  "aliases": [
+    "lie detector test result",
+    "that was a lie",
+    "maury povich"
+  ],
+  "description": "A talk show host in a dark sweater sits in an armchair and reads a result from a card, looking calm.",
+  "usage": "To announce the verdict of a claim: the claim on top, the verdict at the bottom.",
+  "image": {
+    "file": "images/maury-lie-detector.jpg",
+    "width": 381,
+    "height": 378
+  },
+  "boxes": [
+    {
+      "role": "the claim or accusation",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the verdict",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.17
+    }
+  ]
+}

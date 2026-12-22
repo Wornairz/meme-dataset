@@ -1,0 +1,31 @@
+{
+  "name": "Marvel Civil War",
+  "aliases": [
+    "civil war arguing",
+    "cap and iron man",
+    "you're both wrong"
+  ],
+  "description": "Two stacked film stills of men talking, with the words 'Captain America Civil War' at the bottom.",
+  "usage": "To stage an argument between two sides: one speaks in the top panel, the other answers in the bottom one.",
+  "image": {
+    "file": "images/marvel-civil-war.jpg",
+    "width": 620,
+    "height": 1066
+  },
+  "boxes": [
+    {
+      "role": "the first speaker's line",
+      "x": 0.03,
+      "y": 0.28,
+      "w": 0.94,
+      "h": 0.08
+    },
+    {
+      "role": "the second speaker's reply",
+      "x": 0.03,
+      "y": 0.7,
+      "w": 0.94,
+      "h": 0.08
+    }
+  ]
+}

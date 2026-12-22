@@ -1,0 +1,30 @@
+{
+  "name": "Michael Jackson Popcorn",
+  "aliases": [
+    "popcorn eating",
+    "waiting for the drama"
+  ],
+  "description": "A man with dark curly hair stares ahead in a darkened cinema while he eats popcorn, as if he is watching an exciting scene.",
+  "usage": "To show that you are watching drama unfold with excitement: the event on top, 'popcorn' time at the bottom.",
+  "image": {
+    "file": "images/michael-jackson-popcorn.jpg",
+    "width": 620,
+    "height": 465
+  },
+  "boxes": [
+    {
+      "role": "the drama unfolding",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the spectator's reaction",
+      "x": 0.03,
+      "y": 0.78,
+      "w": 0.94,
+      "h": 0.2
+    }
+  ]
+}

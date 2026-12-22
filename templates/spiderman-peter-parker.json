@@ -1,0 +1,30 @@
+{
+  "name": "Spiderman Peter Parker",
+  "aliases": [
+    "smug peter parker",
+    "peter parker side eye"
+  ],
+  "description": "A man with dark hair glances sideways with a pleased, smug smile.",
+  "usage": "To show a self-satisfied or knowing look, for example when you secretly get what you wanted.",
+  "image": {
+    "file": "images/spiderman-peter-parker.jpg",
+    "width": 461,
+    "height": 352
+  },
+  "boxes": [
+    {
+      "role": "the situation",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the smug reaction",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

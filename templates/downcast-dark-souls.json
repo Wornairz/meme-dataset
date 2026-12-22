@@ -1,0 +1,31 @@
+{
+  "name": "Downcast Dark Souls",
+  "aliases": [
+    "sad knight",
+    "dark souls knight sitting",
+    "sitting knight"
+  ],
+  "description": "A knight in dark armor sits slumped in a gloomy place, with arrows stuck in his body, looking defeated.",
+  "usage": "To express weary defeat after something went wrong, again.",
+  "image": {
+    "file": "images/downcast-dark-souls.jpg",
+    "width": 500,
+    "height": 312
+  },
+  "boxes": [
+    {
+      "role": "what went wrong",
+      "x": 0.03,
+      "y": 0.03,
+      "w": 0.94,
+      "h": 0.2
+    },
+    {
+      "role": "the weary feeling",
+      "x": 0.03,
+      "y": 0.78,
+      "w": 0.94,
+      "h": 0.2
+    }
+  ]
+}

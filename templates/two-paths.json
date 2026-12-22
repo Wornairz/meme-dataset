@@ -1,0 +1,38 @@
+{
+  "name": "Two Paths",
+  "aliases": [
+    "fork in the road",
+    "two roads",
+    "bright path dark path"
+  ],
+  "description": "A cartoon boy stands at a fork in a dirt path. The left path leads to a bright castle under a sunny sky, the right to a spooky castle under a stormy sky.",
+  "usage": "To show a choice between an easy, safe option and a risky, difficult one.",
+  "image": {
+    "file": "images/two-paths.png",
+    "width": 416,
+    "height": 416
+  },
+  "boxes": [
+    {
+      "role": "the bright path",
+      "x": 0.05,
+      "y": 0.43,
+      "w": 0.2,
+      "h": 0.22
+    },
+    {
+      "role": "the dark path",
+      "x": 0.72,
+      "y": 0.43,
+      "w": 0.24,
+      "h": 0.22
+    },
+    {
+      "role": "the person choosing",
+      "x": 0.05,
+      "y": 0.8,
+      "w": 0.33,
+      "h": 0.15
+    }
+  ]
+}

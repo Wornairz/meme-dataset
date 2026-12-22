@@ -1,0 +1,31 @@
+{
+  "name": "Here it comes",
+  "aliases": [
+    "tornado selfie",
+    "screaming man tornado",
+    "here it comes"
+  ],
+  "description": "A man screams in terror in the foreground while a tornado of dust spins in the desert behind him.",
+  "usage": "To show panic about something huge that is about to hit you.",
+  "image": {
+    "file": "images/here-it-comes.png",
+    "width": 851,
+    "height": 471
+  },
+  "boxes": [
+    {
+      "role": "what is approaching",
+      "x": 0.02,
+      "y": 0.72,
+      "w": 0.45,
+      "h": 0.25
+    },
+    {
+      "role": "the terrified person",
+      "x": 0.7,
+      "y": 0.8,
+      "w": 0.28,
+      "h": 0.18
+    }
+  ]
+}

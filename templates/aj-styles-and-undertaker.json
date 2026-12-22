@@ -1,0 +1,31 @@
+{
+  "name": "AJ Styles & Undertaker",
+  "aliases": [
+    "laughing and scared",
+    "styles and taker",
+    "hiding behind"
+  ],
+  "description": "Two men in the haze of a stage: one on the left laughs with his mouth open, while the other looks at the camera from just behind him.",
+  "usage": "To show one party gleeful about something while another lurks threateningly behind.",
+  "image": {
+    "file": "images/aj-styles-and-undertaker.jpg",
+    "width": 933,
+    "height": 525
+  },
+  "boxes": [
+    {
+      "role": "the one laughing",
+      "x": 0.02,
+      "y": 0.05,
+      "w": 0.4,
+      "h": 0.3
+    },
+    {
+      "role": "the one lurking behind",
+      "x": 0.7,
+      "y": 0.05,
+      "w": 0.28,
+      "h": 0.3
+    }
+  ]
+}

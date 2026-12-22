@@ -1,0 +1,30 @@
+{
+  "name": "I Was Told There Would Be",
+  "aliases": [
+    "office man cake",
+    "i was told there'd be cake"
+  ],
+  "description": "An office worker with glasses and a mustache looks upset behind a cluttered desk, with a red stapler by his hand.",
+  "usage": "To complain that something promised was not delivered: 'I was told there would be ...'.",
+  "image": {
+    "file": "images/i-was-told-there-would-be.jpg",
+    "width": 590,
+    "height": 462
+  },
+  "boxes": [
+    {
+      "role": "the promise that was made",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.16
+    },
+    {
+      "role": "what is missing",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.17
+    }
+  ]
+}

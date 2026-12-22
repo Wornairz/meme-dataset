@@ -1,0 +1,30 @@
+{
+  "name": "Actual Advice Mallard",
+  "aliases": [
+    "good advice duck",
+    "sensible mallard"
+  ],
+  "description": "A mallard duck with a green head floats on a pond with a calm, composed look.",
+  "usage": "To give sound, helpful advice: the situation on top, the good tip at the bottom.",
+  "image": {
+    "file": "images/actual-advice-mallard.jpg",
+    "width": 537,
+    "height": 390
+  },
+  "boxes": [
+    {
+      "role": "the situation",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the sensible advice",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

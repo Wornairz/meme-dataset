@@ -1,0 +1,31 @@
+{
+  "name": "Austin Powers Honestly",
+  "aliases": [
+    "honestly austin powers",
+    "honestly",
+    "open arms austin"
+  ],
+  "description": "A man in thick glasses and a blue satin robe holds out one arm in a gesture of disbelief.",
+  "usage": "To react with exasperation to something absurd: the statement on top, the exasperated reply below.",
+  "image": {
+    "file": "images/austin-powers-honestly.jpg",
+    "width": 450,
+    "height": 253
+  },
+  "boxes": [
+    {
+      "role": "the absurd thing",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the exasperated comment",
+      "x": 0.03,
+      "y": 0.78,
+      "w": 0.94,
+      "h": 0.2
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "name": "Good Fellas Hilarious",
+  "aliases": [
+    "goodfellas laughing",
+    "laughing mobsters",
+    "you're funny"
+  ],
+  "description": "Two men in suits laugh loudly together, one of them with his head thrown back and mouth wide open.",
+  "usage": "To show roaring laughter at a joke or a ridiculous statement.",
+  "image": {
+    "file": "images/good-fellas-hilarious.jpg",
+    "width": 1600,
+    "height": 1150
+  },
+  "boxes": [
+    {
+      "role": "the joke or statement",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.14
+    },
+    {
+      "role": "the laughing reaction",
+      "x": 0.03,
+      "y": 0.84,
+      "w": 0.94,
+      "h": 0.14
+    }
+  ]
+}

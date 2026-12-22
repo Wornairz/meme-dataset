@@ -1,0 +1,31 @@
+{
+  "name": "Bugs bunny communist",
+  "aliases": [
+    "comrade bugs",
+    "communist bugs",
+    "bugs bunny soviet"
+  ],
+  "description": "A cartoon rabbit in front of a red flag with a hammer and sickle, gesturing as if giving a speech.",
+  "usage": "To pretend to give a rousing speech about a funny, exaggerated cause.",
+  "image": {
+    "file": "images/bugs-bunny-communist.png",
+    "width": 460,
+    "height": 284
+  },
+  "boxes": [
+    {
+      "role": "the rousing slogan",
+      "x": 0.6,
+      "y": 0.05,
+      "w": 0.37,
+      "h": 0.22
+    },
+    {
+      "role": "the cause being praised",
+      "x": 0.02,
+      "y": 0.72,
+      "w": 0.4,
+      "h": 0.25
+    }
+  ]
+}

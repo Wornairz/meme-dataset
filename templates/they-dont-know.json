@@ -1,0 +1,31 @@
+{
+  "name": "They don't know",
+  "aliases": [
+    "they dont know",
+    "party loner",
+    "lonely party wojak"
+  ],
+  "description": "A rough line drawing of a party. A lonely figure with a party hat stands on the left, holding a drink, while others dance and mingle around him.",
+  "usage": "To say that people around you do not know your hidden secret or thoughts.",
+  "image": {
+    "file": "images/they-dont-know.png",
+    "width": 671,
+    "height": 673
+  },
+  "boxes": [
+    {
+      "role": "what the lonely one is thinking",
+      "x": 0.3,
+      "y": 0.12,
+      "w": 0.3,
+      "h": 0.2
+    },
+    {
+      "role": "what the crowd is busy with",
+      "x": 0.62,
+      "y": 0.03,
+      "w": 0.35,
+      "h": 0.22
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "name": "Kevin Hart",
+  "aliases": [
+    "are you serious",
+    "kevin hart wide eyes",
+    "serious kevin hart"
+  ],
+  "description": "A man with a shaved head looks sideways with wide, startled eyes, as if he cannot believe what he just heard.",
+  "usage": "To react in disbelief to something outrageous: the shocking thing on top, the reaction at the bottom.",
+  "image": {
+    "file": "images/kevin-hart.jpg",
+    "width": 560,
+    "height": 371
+  },
+  "boxes": [
+    {
+      "role": "what just happened",
+      "x": 0.03,
+      "y": 0.03,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the disbelief",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.17
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "name": "When I'm in a competition and my opponent is",
+  "aliases": [
+    "competition opponent",
+    "opponent is",
+    "squidward opponent"
+  ],
+  "description": "A zoomed-in cartoon face with bulging, startled eyes under a block of text that starts 'when I'm in a competition and my opponent is'.",
+  "usage": "To finish the sentence with the surprising or terrifying thing your opponent is doing.",
+  "image": {
+    "file": "images/when-im-in-a-competition-and-my-opponent-is.jpg",
+    "width": 916,
+    "height": 900
+  },
+  "boxes": [
+    {
+      "role": "what the opponent turns out to be",
+      "x": 0.03,
+      "y": 0.78,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

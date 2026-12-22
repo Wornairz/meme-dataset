@@ -1,0 +1,31 @@
+{
+  "name": "Scared Cat",
+  "aliases": [
+    "shocked cat",
+    "terrified cat",
+    "scared kitty"
+  ],
+  "description": "A close-up of a cat with huge round eyes and an open mouth, staring upward as if terrified.",
+  "usage": "To show fear or shock at something unexpected: the cause on top, the reaction at the bottom.",
+  "image": {
+    "file": "images/scared-cat.jpg",
+    "width": 620,
+    "height": 463
+  },
+  "boxes": [
+    {
+      "role": "what scared it",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the panicked reaction",
+      "x": 0.03,
+      "y": 0.78,
+      "w": 0.94,
+      "h": 0.2
+    }
+  ]
+}

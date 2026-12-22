@@ -1,0 +1,31 @@
+{
+  "name": "C'mon do something",
+  "aliases": [
+    "do something",
+    "poking meme",
+    "c'mon do something"
+  ],
+  "description": "A rough drawing of a tall, thin figure with a long stick, prodding something just off to the right and waiting for it to react.",
+  "usage": "To show frustration at someone or something that refuses to act.",
+  "image": {
+    "file": "images/cmon-do-something.jpg",
+    "width": 448,
+    "height": 519
+  },
+  "boxes": [
+    {
+      "role": "the frustrated demand",
+      "x": 0.45,
+      "y": 0.05,
+      "w": 0.5,
+      "h": 0.22
+    },
+    {
+      "role": "the thing that should do something",
+      "x": 0.52,
+      "y": 0.55,
+      "w": 0.43,
+      "h": 0.2
+    }
+  ]
+}

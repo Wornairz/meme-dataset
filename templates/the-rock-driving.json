@@ -1,0 +1,31 @@
+{
+  "name": "The Rock Driving",
+  "aliases": [
+    "rock driving",
+    "what's your favorite",
+    "dwayne driving"
+  ],
+  "description": "A comic-like sequence from a car ride: a man at the wheel talks, the woman beside him answers with a worried look, and he looks back at the road, startled. Two empty speech bubbles sit at the top right.",
+  "usage": "To stage a short conversation where one answer takes the other by surprise: first question, then the answer.",
+  "image": {
+    "file": "images/the-rock-driving.jpg",
+    "width": 568,
+    "height": 700
+  },
+  "boxes": [
+    {
+      "role": "the driver's question",
+      "x": 0.57,
+      "y": 0.05,
+      "w": 0.4,
+      "h": 0.16
+    },
+    {
+      "role": "the passenger's answer",
+      "x": 0.58,
+      "y": 0.38,
+      "w": 0.38,
+      "h": 0.14
+    }
+  ]
+}

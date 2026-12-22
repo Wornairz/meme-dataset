@@ -1,0 +1,31 @@
+{
+  "name": "Grim Reaper Knocking Door",
+  "aliases": [
+    "death knocking",
+    "grim reaper door",
+    "reaper at the door"
+  ],
+  "description": "A cartoon skeleton in a dark robe knocks at a door at the end of a corridor. Blood stains the floor in front of the doors it has already visited.",
+  "usage": "To show something relentless coming for the next victim after the others have already fallen.",
+  "image": {
+    "file": "images/grim-reaper-knocking-door.jpg",
+    "width": 500,
+    "height": 312
+  },
+  "boxes": [
+    {
+      "role": "the earlier victim",
+      "x": 0.07,
+      "y": 0.12,
+      "w": 0.14,
+      "h": 0.3
+    },
+    {
+      "role": "the one it comes for next",
+      "x": 0.7,
+      "y": 0.12,
+      "w": 0.18,
+      "h": 0.35
+    }
+  ]
+}

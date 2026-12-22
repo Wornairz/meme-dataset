@@ -1,0 +1,30 @@
+{
+  "name": "I Too Like To Live Dangerously",
+  "aliases": [
+    "live dangerously",
+    "austin powers dangerous"
+  ],
+  "description": "A man in a red jacket with lace cuffs and thick black glasses smiles slyly into the camera.",
+  "usage": "To describe a tiny, harmless risk in an overdramatic way: 'I too like to live dangerously' as the punchline.",
+  "image": {
+    "file": "images/i-too-like-to-live-dangerously.jpg",
+    "width": 480,
+    "height": 320
+  },
+  "boxes": [
+    {
+      "role": "the mild risk",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the dramatic claim",
+      "x": 0.03,
+      "y": 0.78,
+      "w": 0.94,
+      "h": 0.2
+    }
+  ]
+}

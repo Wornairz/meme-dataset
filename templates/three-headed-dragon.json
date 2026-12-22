@@ -1,0 +1,38 @@
+{
+  "name": "Three-headed Dragon",
+  "aliases": [
+    "three headed dragon",
+    "ghidorah heads",
+    "dragon heads"
+  ],
+  "description": "A three-headed golden dragon: a fierce head on the left, a serious one in the middle, and a silly head on the right with its tongue out.",
+  "usage": "To compare three levels of the same thing, from aggressive to calm to goofy.",
+  "image": {
+    "file": "images/three-headed-dragon.jpg",
+    "width": 680,
+    "height": 544
+  },
+  "boxes": [
+    {
+      "role": "the fierce one",
+      "x": 0.04,
+      "y": 0.62,
+      "w": 0.28,
+      "h": 0.3
+    },
+    {
+      "role": "the serious one",
+      "x": 0.38,
+      "y": 0.62,
+      "w": 0.26,
+      "h": 0.3
+    },
+    {
+      "role": "the silly one",
+      "x": 0.72,
+      "y": 0.62,
+      "w": 0.26,
+      "h": 0.3
+    }
+  ]
+}

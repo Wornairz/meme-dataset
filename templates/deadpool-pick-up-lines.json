@@ -1,0 +1,30 @@
+{
+  "name": "Deadpool Pick Up Lines",
+  "aliases": [
+    "deadpool swords",
+    "deadpool pose"
+  ],
+  "description": "A comic-style superhero in a red-and-black suit stands with two swords drawn over his shoulders, against a bold red and white starburst.",
+  "usage": "To deliver a sassy line or a joke with a confident pose: the setup on top, the punchline at the bottom.",
+  "image": {
+    "file": "images/deadpool-pick-up-lines.jpg",
+    "width": 500,
+    "height": 673
+  },
+  "boxes": [
+    {
+      "role": "the setup",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.15
+    },
+    {
+      "role": "the punchline",
+      "x": 0.03,
+      "y": 0.83,
+      "w": 0.94,
+      "h": 0.15
+    }
+  ]
+}

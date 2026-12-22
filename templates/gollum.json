@@ -1,0 +1,31 @@
+{
+  "name": "Gollum",
+  "aliases": [
+    "smeagol",
+    "precious",
+    "gollum smile"
+  ],
+  "description": "A thin, pale creature with huge eyes and bad teeth grins with a mad, gleeful look.",
+  "usage": "To express obsessive desire or sneaky delight over something: the thing wanted on top, the wish at the bottom.",
+  "image": {
+    "file": "images/gollum.jpg",
+    "width": 395,
+    "height": 394
+  },
+  "boxes": [
+    {
+      "role": "the object of obsession",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the creepy line",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

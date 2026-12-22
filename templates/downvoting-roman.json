@@ -1,0 +1,31 @@
+{
+  "name": "Downvoting Roman",
+  "aliases": [
+    "thumbs down roman",
+    "emperor thumbs down",
+    "rejecting emperor"
+  ],
+  "description": "A man in ancient Roman dress gives a thumbs-down with a cold stare, as if sentencing someone.",
+  "usage": "To reject something firmly, like a thumbs-down: the thing being judged on top, the verdict below.",
+  "image": {
+    "file": "images/downvoting-roman.jpg",
+    "width": 550,
+    "height": 414
+  },
+  "boxes": [
+    {
+      "role": "what is being judged",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the harsh verdict",
+      "x": 0.03,
+      "y": 0.78,
+      "w": 0.94,
+      "h": 0.2
+    }
+  ]
+}

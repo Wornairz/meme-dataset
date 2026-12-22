@@ -1,0 +1,31 @@
+{
+  "name": "Unsettled Tom",
+  "aliases": [
+    "uncomfortable tom",
+    "tom the cat staring",
+    "suspicious tom"
+  ],
+  "description": "A close-up of a cartoon cat with wide yellow eyes and a tense, uneasy look.",
+  "usage": "To show unease about something strange or awkward: the situation on top, the reaction below.",
+  "image": {
+    "file": "images/unsettled-tom.jpg",
+    "width": 680,
+    "height": 550
+  },
+  "boxes": [
+    {
+      "role": "the uncomfortable situation",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.15
+    },
+    {
+      "role": "the uneasy reaction",
+      "x": 0.03,
+      "y": 0.82,
+      "w": 0.94,
+      "h": 0.15
+    }
+  ]
+}

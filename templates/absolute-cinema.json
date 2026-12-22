@@ -1,0 +1,24 @@
+{
+  "name": "Absolute Cinema",
+  "aliases": [
+    "scorsese hands up",
+    "cinema guy",
+    "absolute cinema"
+  ],
+  "description": "A black-and-white portrait of an older man in a jacket sitting back in an armchair with both hands raised, looking serious.",
+  "usage": "To praise something as a masterpiece with exaggerated, solemn admiration.",
+  "image": {
+    "file": "images/absolute-cinema.png",
+    "width": 936,
+    "height": 725
+  },
+  "boxes": [
+    {
+      "role": "the thing being called a masterpiece",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.17
+    }
+  ]
+}

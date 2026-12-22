@@ -1,0 +1,30 @@
+{
+  "name": "Malicious Advice Mallard",
+  "aliases": [
+    "evil duck",
+    "bad advice duck"
+  ],
+  "description": "A mallard duck with a reddish head glides across the water, looking like it plots something.",
+  "usage": "To give terrible, mischievous advice: the situation on top, the bad idea at the bottom.",
+  "image": {
+    "file": "images/malicious-advice-mallard.jpg",
+    "width": 500,
+    "height": 355
+  },
+  "boxes": [
+    {
+      "role": "the situation",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the terrible advice",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

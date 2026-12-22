@@ -1,0 +1,31 @@
+{
+  "name": "You know, I'm something of a scientist myself",
+  "aliases": [
+    "something of a scientist",
+    "scientist myself",
+    "smug man in suit"
+  ],
+  "description": "A smiling man in a suit and tie stands in a city park, looking at the camera with a polite, smug expression.",
+  "usage": "To present your qualification for a subject you only know a little about.",
+  "image": {
+    "file": "images/youre-something-of-a-scientist-myself.jpg",
+    "width": 1200,
+    "height": 600
+  },
+  "boxes": [
+    {
+      "role": "the topic you claim to know",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.15
+    },
+    {
+      "role": "your 'scientific' credentials",
+      "x": 0.03,
+      "y": 0.84,
+      "w": 0.94,
+      "h": 0.14
+    }
+  ]
+}

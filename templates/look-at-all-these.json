@@ -1,0 +1,31 @@
+{
+  "name": "Look At All These",
+  "aliases": [
+    "sound of music hills",
+    "twirling in the meadow",
+    "look at all these"
+  ],
+  "description": "A woman in a blue dress spins in a green and yellow alpine meadow with her arms out wide, under snowy mountains.",
+  "usage": "To show joy about a huge amount of things, or to mock overabundance: 'Look at all these ...'.",
+  "image": {
+    "file": "images/look-at-all-these.jpg",
+    "width": 278,
+    "height": 181
+  },
+  "boxes": [
+    {
+      "role": "what she is surrounded by",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.15
+    },
+    {
+      "role": "the commentary",
+      "x": 0.03,
+      "y": 0.82,
+      "w": 0.94,
+      "h": 0.15
+    }
+  ]
+}

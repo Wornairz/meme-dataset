@@ -1,0 +1,31 @@
+{
+  "name": "Two guys on a bus",
+  "aliases": [
+    "gloomy vs happy passenger",
+    "two passengers on a bus",
+    "sad guy and happy guy"
+  ],
+  "description": "A cartoon bus ride through the mountains. On the left side a gloomy man sits next to a dark rock wall; on the right a cheerful boy looks at a sunset through the window.",
+  "usage": "To show two people on the same journey who see it very differently: pessimist on the left, optimist on the right.",
+  "image": {
+    "file": "images/two-guys-on-a-bus.jpg",
+    "width": 762,
+    "height": 675
+  },
+  "boxes": [
+    {
+      "role": "what the gloomy passenger sees",
+      "x": 0.02,
+      "y": 0.15,
+      "w": 0.3,
+      "h": 0.25
+    },
+    {
+      "role": "what the cheerful passenger sees",
+      "x": 0.6,
+      "y": 0.25,
+      "w": 0.36,
+      "h": 0.18
+    }
+  ]
+}

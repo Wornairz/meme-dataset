@@ -1,0 +1,30 @@
+{
+  "name": "Weird Stuff I Do Potoo",
+  "aliases": [
+    "potoo bird",
+    "weird stuff potoo"
+  ],
+  "description": "A nocturnal bird with huge yellow eyes stares into the dark, perched still like a tree stump.",
+  "usage": "To confess a strange habit: the unusual behavior on top, the explanation at the bottom.",
+  "image": {
+    "file": "images/weird-stuff-i-do-potoo.jpg",
+    "width": 570,
+    "height": 367
+  },
+  "boxes": [
+    {
+      "role": "the weird thing",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.15
+    },
+    {
+      "role": "the explanation",
+      "x": 0.03,
+      "y": 0.82,
+      "w": 0.94,
+      "h": 0.15
+    }
+  ]
+}

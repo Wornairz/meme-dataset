@@ -1,0 +1,31 @@
+{
+  "name": "Who Would Win?",
+  "aliases": [
+    "who would win",
+    "versus",
+    "fight comparison"
+  ],
+  "description": "A white page with the heading 'Who would win?' and a vertical line dividing two empty columns, one for each contender.",
+  "usage": "To compare two opponents and ask which would win: one contender on each side.",
+  "image": {
+    "file": "images/who-would-win.jpg",
+    "width": 802,
+    "height": 500
+  },
+  "boxes": [
+    {
+      "role": "the first contender",
+      "x": 0.02,
+      "y": 0.2,
+      "w": 0.47,
+      "h": 0.76
+    },
+    {
+      "role": "the second contender",
+      "x": 0.52,
+      "y": 0.2,
+      "w": 0.46,
+      "h": 0.76
+    }
+  ]
+}

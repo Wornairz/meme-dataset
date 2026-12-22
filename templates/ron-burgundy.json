@@ -1,0 +1,31 @@
+{
+  "name": "Ron Burgundy",
+  "aliases": [
+    "anchorman news",
+    "news anchor",
+    "ron burgundy news"
+  ],
+  "description": "A news anchor with a mustache sits at a desk in front of a studio backdrop, holding papers, looking serious.",
+  "usage": "To report a ridiculous 'news' item with a straight face: the headline on top, the twist at the bottom.",
+  "image": {
+    "file": "images/ron-burgundy.jpg",
+    "width": 500,
+    "height": 332
+  },
+  "boxes": [
+    {
+      "role": "the news story",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.12
+    },
+    {
+      "role": "the absurd twist",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.17
+    }
+  ]
+}

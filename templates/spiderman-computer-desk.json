@@ -1,0 +1,30 @@
+{
+  "name": "Spiderman Computer Desk",
+  "aliases": [
+    "spiderman at desk",
+    "spiderman office"
+  ],
+  "description": "A cartoon hero in a red-and-blue suit sits behind a large desk in an office, with a portrait of himself on the wall.",
+  "usage": "To describe a bossy or self-important person at work: the statement on top, the follow-up at the bottom.",
+  "image": {
+    "file": "images/spiderman-computer-desk.jpg",
+    "width": 469,
+    "height": 359
+  },
+  "boxes": [
+    {
+      "role": "the first line",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the follow-up",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

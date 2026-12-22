@@ -1,0 +1,31 @@
+{
+  "name": "Gus Fring we are not the same",
+  "aliases": [
+    "we are not the same",
+    "gus fring suit",
+    "not the same"
+  ],
+  "description": "A serious older man in a grey suit adjusts his tie while looking straight at the camera against a dark blue background.",
+  "usage": "To contrast yourself with someone else in a calm way: 'you do this, I do that, we are not the same'.",
+  "image": {
+    "file": "images/gus-fring-we-are-not-the-same.png",
+    "width": 700,
+    "height": 1000
+  },
+  "boxes": [
+    {
+      "role": "what you do",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.15
+    },
+    {
+      "role": "what I do instead",
+      "x": 0.03,
+      "y": 0.82,
+      "w": 0.94,
+      "h": 0.15
+    }
+  ]
+}

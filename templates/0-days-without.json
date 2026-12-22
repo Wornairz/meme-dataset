@@ -1,0 +1,24 @@
+{
+  "name": "0 days without",
+  "aliases": [
+    "zero days without",
+    "lenny sign",
+    "days without incident"
+  ],
+  "description": "A cartoon man changes the number on a sign that reads 'Days without', resetting the counter to zero.",
+  "usage": "To announce that something happened again and the streak is back to zero.",
+  "image": {
+    "file": "images/0-days-without.png",
+    "width": 619,
+    "height": 403
+  },
+  "boxes": [
+    {
+      "role": "what you could not go without",
+      "x": 0.52,
+      "y": 0.36,
+      "w": 0.45,
+      "h": 0.14
+    }
+  ]
+}

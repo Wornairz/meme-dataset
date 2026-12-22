@@ -1,0 +1,31 @@
+{
+  "name": "Scooby doo mask reveal",
+  "aliases": [
+    "unmasking",
+    "scooby doo unmask",
+    "reveal the villain"
+  ],
+  "description": "A cartoon in two panels. A young man in a white shirt and orange scarf pulls the sheet off a tied-up ghost, revealing a grumpy man underneath.",
+  "usage": "To reveal that the mysterious problem was caused by something simple and ordinary: the disguise on top, the true identity below.",
+  "image": {
+    "file": "images/scooby-doo-mask-reveal.jpg",
+    "width": 720,
+    "height": 960
+  },
+  "boxes": [
+    {
+      "role": "what it looks like at first",
+      "x": 0.03,
+      "y": 0.28,
+      "w": 0.3,
+      "h": 0.2
+    },
+    {
+      "role": "who it turns out to be",
+      "x": 0.03,
+      "y": 0.78,
+      "w": 0.3,
+      "h": 0.16
+    }
+  ]
+}
