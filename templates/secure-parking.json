@@ -1,0 +1,30 @@
+{
+  "name": "Secure Parking",
+  "aliases": [
+    "car in a tree",
+    "parked in a tree"
+  ],
+  "description": "A white car sits on the high branches of a tree.",
+  "usage": "To show an extreme way of doing something simple.",
+  "image": {
+    "file": "images/secure-parking.jpg",
+    "width": 500,
+    "height": 362
+  },
+  "boxes": [
+    {
+      "role": "the situation",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the extreme solution",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

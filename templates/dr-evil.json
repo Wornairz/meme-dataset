@@ -1,0 +1,30 @@
+{
+  "name": "Dr. Evil",
+  "aliases": [
+    "austin powers dr evil",
+    "dr evil pinky"
+  ],
+  "description": "A bald man in a gray suit rests a finger on his lip in a pose of mock-evil scheming.",
+  "usage": "To present an absurd villainous plan or demand.",
+  "image": {
+    "file": "images/dr-evil.jpg",
+    "width": 350,
+    "height": 430
+  },
+  "boxes": [
+    {
+      "role": "the plan",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the ridiculous detail",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "name": "Bad Luck Bear",
+  "aliases": [
+    "picnic bear",
+    "bear at picnic table"
+  ],
+  "description": "A black bear sits at a wooden picnic table in a park, looking calm and a little sad.",
+  "usage": "To tell how bad luck follows you in an everyday situation.",
+  "image": {
+    "file": "images/bad-luck-bear.jpg",
+    "width": 500,
+    "height": 398
+  },
+  "boxes": [
+    {
+      "role": "the situation",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the bad luck",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

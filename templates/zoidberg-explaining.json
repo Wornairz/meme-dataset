@@ -1,0 +1,30 @@
+{
+  "name": "Zoidberg Explaining",
+  "aliases": [
+    "futurama zoidberg",
+    "zoidberg why not"
+  ],
+  "description": "A red cartoon alien with a squid-like face and claws speaks in a lab coat, shrugging.",
+  "usage": "To state a strange idea in a confident, naive way.",
+  "image": {
+    "file": "images/zoidberg-explaining.jpg",
+    "width": 548,
+    "height": 420
+  },
+  "boxes": [
+    {
+      "role": "the setup",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the punchline",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

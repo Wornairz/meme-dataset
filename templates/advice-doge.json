@@ -1,0 +1,30 @@
+{
+  "name": "Advice Doge",
+  "aliases": [
+    "doge advice",
+    "shiba on rainbow"
+  ],
+  "description": "A cutout of a shiba inu on a bright rainbow-coloured background.",
+  "usage": "To give a piece of advice in doge speak.",
+  "image": {
+    "file": "images/advice-doge.jpg",
+    "width": 620,
+    "height": 620
+  },
+  "boxes": [
+    {
+      "role": "the setup",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the doge advice",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

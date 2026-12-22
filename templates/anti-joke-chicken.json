@@ -1,0 +1,30 @@
+{
+  "name": "Anti-Joke Chicken",
+  "aliases": [
+    "anti joke chicken",
+    "chicken anti joke"
+  ],
+  "description": "A close-up of a hen's head on a colourful, bright background.",
+  "usage": "To tell a joke setup and then end it with a plain, unfunny answer.",
+  "image": {
+    "file": "images/anti-joke-chicken.jpg",
+    "width": 500,
+    "height": 500
+  },
+  "boxes": [
+    {
+      "role": "the joke setup",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the plain ending",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

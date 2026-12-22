@@ -1,0 +1,30 @@
+{
+  "name": "This Is Sparta",
+  "aliases": [
+    "this is sparta",
+    "300 leonidas"
+  ],
+  "description": "A bearded warrior screams in the middle of a battlefield, holding a spear and a shield.",
+  "usage": "To shout a short, dramatic declaration.",
+  "image": {
+    "file": "images/sparta-leonidas.jpg",
+    "width": 500,
+    "height": 263
+  },
+  "boxes": [
+    {
+      "role": "the provocation",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the roaring answer",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

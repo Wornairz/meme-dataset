@@ -1,0 +1,30 @@
+{
+  "name": "Wolf of Wall Street Laughing",
+  "aliases": [
+    "leo laughing sunglasses",
+    "leo laughing two frames"
+  ],
+  "description": "Two frames of a man in sunglasses laughing on a boat, first with a fist pump and then with his head thrown back.",
+  "usage": "To react with delighted laughter to a joke or a mistake.",
+  "image": {
+    "file": "images/wolf-of-wall-street-laughing.jpg",
+    "width": 500,
+    "height": 589
+  },
+  "boxes": [
+    {
+      "role": "the joke",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the laughing reaction",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

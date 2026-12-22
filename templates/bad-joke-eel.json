@@ -1,0 +1,30 @@
+{
+  "name": "Bad Joke Eel",
+  "aliases": [
+    "eel bad joke",
+    "moray eel"
+  ],
+  "description": "A moray eel with a wide-eyed expression and an open mouth looks pleased with its terrible pun.",
+  "usage": "To tell a really bad pun: the setup on top, the groan-worthy punchline below.",
+  "image": {
+    "file": "images/bad-joke-eel.jpg",
+    "width": 500,
+    "height": 371
+  },
+  "boxes": [
+    {
+      "role": "the joke setup",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the bad punchline",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

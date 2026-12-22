@@ -1,0 +1,30 @@
+{
+  "name": "Sergeant Hartmann",
+  "aliases": [
+    "drill sergeant",
+    "full metal jacket"
+  ],
+  "description": "A stern sergeant in a hat points at the viewer.",
+  "usage": "To bark an order at someone who is doing something wrong.",
+  "image": {
+    "file": "images/sergeant-hartmann.jpg",
+    "width": 500,
+    "height": 373
+  },
+  "boxes": [
+    {
+      "role": "what's wrong",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the order",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "name": "Bear Grylls",
+  "aliases": [
+    "survival guy",
+    "bear grylls drink"
+  ],
+  "description": "A man in a yellow jacket stands in a snowy mountain landscape, looking serious.",
+  "usage": "To suggest a gross or extreme survival solution to a minor problem.",
+  "image": {
+    "file": "images/bear-grylls.jpg",
+    "width": 468,
+    "height": 520
+  },
+  "boxes": [
+    {
+      "role": "the problem",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the extreme survival tip",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

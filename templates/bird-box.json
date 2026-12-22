@@ -1,0 +1,30 @@
+{
+  "name": "Bird Box",
+  "aliases": [
+    "blindfolded woman",
+    "blindfold boat"
+  ],
+  "description": "A woman wearing a blindfold sits in a boat on a foggy river.",
+  "usage": "To describe carrying on while not looking at something.",
+  "image": {
+    "file": "images/bird-box.jpg",
+    "width": 1400,
+    "height": 1400
+  },
+  "boxes": [
+    {
+      "role": "what you refuse to see",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the consequence",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

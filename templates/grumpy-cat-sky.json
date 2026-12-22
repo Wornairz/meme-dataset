@@ -1,0 +1,29 @@
+{
+  "name": "Grumpy Cat in the Sky",
+  "aliases": [
+    "grumpy cat clouds"
+  ],
+  "description": "The corner of a scowling cat's face peeks into a wide picture of a cloudy blue sky.",
+  "usage": "To grumble about something big and gloomy: the complaint on top, the sour punchline below.",
+  "image": {
+    "file": "images/grumpy-cat-sky.jpg",
+    "width": 500,
+    "height": 333
+  },
+  "boxes": [
+    {
+      "role": "the complaint",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the sour comment",
+      "x": 0.4,
+      "y": 0.8,
+      "w": 0.57,
+      "h": 0.18
+    }
+  ]
+}

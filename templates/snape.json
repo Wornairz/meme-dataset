@@ -1,0 +1,30 @@
+{
+  "name": "Snape",
+  "aliases": [
+    "professor snape",
+    "snape dramatic"
+  ],
+  "description": "A man in black robes in front of a tall window, with his head thrown back as if he is leaning backward in a dramatic way.",
+  "usage": "To make a gloomy, dramatic reply.",
+  "image": {
+    "file": "images/snape.jpg",
+    "width": 500,
+    "height": 316
+  },
+  "boxes": [
+    {
+      "role": "the setup",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the punchline",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

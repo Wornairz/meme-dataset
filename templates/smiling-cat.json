@@ -1,0 +1,30 @@
+{
+  "name": "Smiling Cat",
+  "aliases": [
+    "happy cat",
+    "grinning kitten"
+  ],
+  "description": "A close-up of a happy cat with wide eyes and a beaming smile.",
+  "usage": "To share a cheerful thought or a hopeful plan.",
+  "image": {
+    "file": "images/smiling-cat.jpg",
+    "width": 620,
+    "height": 620
+  },
+  "boxes": [
+    {
+      "role": "the setup",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the punchline",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

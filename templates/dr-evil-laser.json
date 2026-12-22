@@ -1,0 +1,30 @@
+{
+  "name": "Dr. Evil Laser",
+  "aliases": [
+    "dr evil air quotes",
+    "laser quotes"
+  ],
+  "description": "A bald villain in a grey suit makes air quotes with both hands in front of a spaceship wall.",
+  "usage": "To put a word in sarcastic quotation marks, as if making a ridiculous demand.",
+  "image": {
+    "file": "images/dr-evil-laser.jpg",
+    "width": 500,
+    "height": 405
+  },
+  "boxes": [
+    {
+      "role": "the ridiculous setup",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the quoted term",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

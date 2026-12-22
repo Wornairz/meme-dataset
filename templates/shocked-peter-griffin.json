@@ -1,0 +1,30 @@
+{
+  "name": "Shocked Peter Griffin",
+  "aliases": [
+    "family guy peter",
+    "peter griffin shocked"
+  ],
+  "description": "A cartoon man with round glasses and a wide open mouth looks astonished.",
+  "usage": "To show astonishment at something absurd.",
+  "image": {
+    "file": "images/shocked-peter-griffin.jpg",
+    "width": 254,
+    "height": 198
+  },
+  "boxes": [
+    {
+      "role": "the setup",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the punchline",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "name": "You Underestimate My Power",
+  "aliases": [
+    "anakin power",
+    "it's over"
+  ],
+  "description": "A young man with scarred eyes stares fiercely forward in front of a lava flow.",
+  "usage": "To warn someone who thinks they have the advantage.",
+  "image": {
+    "file": "images/you-underestimate-my-power.jpg",
+    "width": 500,
+    "height": 372
+  },
+  "boxes": [
+    {
+      "role": "the overconfident claim",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the ominous warning",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

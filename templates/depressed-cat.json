@@ -1,0 +1,30 @@
+{
+  "name": "Depressed Cat",
+  "aliases": [
+    "sad tabby",
+    "gloomy cat"
+  ],
+  "description": "A tabby cat with droopy eyes stares forward gloomily.",
+  "usage": "To express gloom about an ordinary situation.",
+  "image": {
+    "file": "images/depressed-cat.jpg",
+    "width": 500,
+    "height": 666
+  },
+  "boxes": [
+    {
+      "role": "the setup",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the punchline",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

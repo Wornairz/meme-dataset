@@ -1,0 +1,30 @@
+{
+  "name": "Hoody Cat",
+  "aliases": [
+    "cat in hoodie",
+    "hoodie kitten"
+  ],
+  "description": "A cat wearing a dark hooded sweatshirt walks across a floor.",
+  "usage": "To suggest a cool but lazy attitude.",
+  "image": {
+    "file": "images/hoody-cat.jpg",
+    "width": 485,
+    "height": 323
+  },
+  "boxes": [
+    {
+      "role": "the setup",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the punchline",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

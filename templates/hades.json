@@ -1,0 +1,30 @@
+{
+  "name": "Hades",
+  "aliases": [
+    "hades hercules",
+    "blue flame hades"
+  ],
+  "description": "A blue-skinned character with fiery blue hair and a gray robe raises one hand, looking bored.",
+  "usage": "To make a sarcastic or irritated complaint.",
+  "image": {
+    "file": "images/hades.jpg",
+    "width": 500,
+    "height": 299
+  },
+  "boxes": [
+    {
+      "role": "the setup",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the punchline",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

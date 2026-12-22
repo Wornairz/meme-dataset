@@ -1,0 +1,30 @@
+{
+  "name": "Joker Rainbow Hands",
+  "aliases": [
+    "joker shrug rainbow",
+    "joker with rainbow"
+  ],
+  "description": "A man in clown makeup and a green vest shrugs with both hands raised and a rainbow arching over him.",
+  "usage": "To make a cynical or ironic remark about naive optimism.",
+  "image": {
+    "file": "images/joker-rainbow-hands.jpg",
+    "width": 500,
+    "height": 432
+  },
+  "boxes": [
+    {
+      "role": "the setup",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the punchline",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

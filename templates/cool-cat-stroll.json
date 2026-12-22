@@ -1,0 +1,30 @@
+{
+  "name": "Cool Cat Stroll",
+  "aliases": [
+    "walking cat",
+    "cat walking upright"
+  ],
+  "description": "A cat struts on its hind legs along a wooden floor with an air of attitude.",
+  "usage": "To show confident swagger after small success.",
+  "image": {
+    "file": "images/cool-cat-stroll.jpg",
+    "width": 330,
+    "height": 478
+  },
+  "boxes": [
+    {
+      "role": "the small victory",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the swagger",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

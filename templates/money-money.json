@@ -1,0 +1,30 @@
+{
+  "name": "Money Money",
+  "aliases": [
+    "mask money",
+    "money in hands"
+  ],
+  "description": "A man with a green face in a yellow hat and suit holds a fistful of cash in each hand.",
+  "usage": "To celebrate a windfall or an obsession with money.",
+  "image": {
+    "file": "images/money-money.jpg",
+    "width": 500,
+    "height": 375
+  },
+  "boxes": [
+    {
+      "role": "the source of the money",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the excited reaction",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

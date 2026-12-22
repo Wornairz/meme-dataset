@@ -1,0 +1,30 @@
+{
+  "name": "Grumpy Cat Does Not Believe",
+  "aliases": [
+    "grumpy cat peter pan",
+    "i don't believe in"
+  ],
+  "description": "Two frames: a cartoon boy in green who speaks gently to a small fairy, and a scowling cat below.",
+  "usage": "To dismiss a magical claim: the optimistic claim above and the grumpy denial below.",
+  "image": {
+    "file": "images/grumpy-cat-does-not-believe.jpg",
+    "width": 303,
+    "height": 521
+  },
+  "boxes": [
+    {
+      "role": "the claim",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the grumpy denial",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

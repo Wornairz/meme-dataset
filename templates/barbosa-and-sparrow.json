@@ -1,0 +1,30 @@
+{
+  "name": "Barbosa and Sparrow",
+  "aliases": [
+    "pirates talking",
+    "two pirates"
+  ],
+  "description": "Two pirates lean in close to each other and talk, one bearded and one with dreadlocks and a headband.",
+  "usage": "To show two friends sharing a plan or a secret.",
+  "image": {
+    "file": "images/barbosa-and-sparrow.jpg",
+    "width": 500,
+    "height": 312
+  },
+  "boxes": [
+    {
+      "role": "what one pirate says",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "what the other answers",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

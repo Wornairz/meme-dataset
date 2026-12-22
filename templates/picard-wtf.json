@@ -1,0 +1,30 @@
+{
+  "name": "Picard WTF",
+  "aliases": [
+    "picard what",
+    "captain picard questioning"
+  ],
+  "description": "A starship captain in a red uniform spreads his hand and frowns, as if asking 'what is going on?' on a bridge.",
+  "usage": "To react with bewilderment to a strange situation.",
+  "image": {
+    "file": "images/picard-wtf.jpg",
+    "width": 500,
+    "height": 350
+  },
+  "boxes": [
+    {
+      "role": "the strange situation",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the baffled question",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

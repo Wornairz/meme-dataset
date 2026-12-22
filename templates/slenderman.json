@@ -1,0 +1,30 @@
+{
+  "name": "Slenderman",
+  "aliases": [
+    "slender man",
+    "faceless suit man"
+  ],
+  "description": "A tall faceless man in a black suit stands in a dark forest.",
+  "usage": "To add a creepy twist to an everyday situation.",
+  "image": {
+    "file": "images/slenderman.jpg",
+    "width": 500,
+    "height": 500
+  },
+  "boxes": [
+    {
+      "role": "the normal setup",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the creepy twist",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "name": "Mystery Machine",
+  "aliases": [
+    "scooby doo van",
+    "scooby gang"
+  ],
+  "description": "A cartoon crew of detectives and their dog panic inside a colourful green van.",
+  "usage": "To show a group in a panic while driving or running from a threat.",
+  "image": {
+    "file": "images/mystery-machine.jpg",
+    "width": 445,
+    "height": 415
+  },
+  "boxes": [
+    {
+      "role": "the threat",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the panicked reaction",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

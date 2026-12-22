@@ -1,0 +1,30 @@
+{
+  "name": "Burn Kitty",
+  "aliases": [
+    "grumpy cat fire",
+    "house on fire cat"
+  ],
+  "description": "A house burns in the background while a grumpy-looking cat watches in the corner.",
+  "usage": "To show someone satisfied after causing or watching chaos.",
+  "image": {
+    "file": "images/burn-kitty.jpg",
+    "width": 500,
+    "height": 326
+  },
+  "boxes": [
+    {
+      "role": "the disaster",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the calm commentary",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

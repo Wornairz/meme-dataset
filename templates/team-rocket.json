@@ -1,0 +1,30 @@
+{
+  "name": "Team Rocket",
+  "aliases": [
+    "pokemon team rocket",
+    "prepare for trouble"
+  ],
+  "description": "Two cartoon villains pose with a cat in a cheerful pose.",
+  "usage": "To announce a silly scheme or declare 'we're blasting off again'.",
+  "image": {
+    "file": "images/team-rocket.jpg",
+    "width": 500,
+    "height": 452
+  },
+  "boxes": [
+    {
+      "role": "the plan",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the failed outcome",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

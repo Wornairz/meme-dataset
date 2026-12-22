@@ -1,0 +1,30 @@
+{
+  "name": "Pity the Fool",
+  "aliases": [
+    "i pity the fool",
+    "mr t"
+  ],
+  "description": "A man with a mohawk and a lot of gold chains points at the camera.",
+  "usage": "To scold someone for a foolish choice: 'I pity the fool who ...'.",
+  "image": {
+    "file": "images/mr-t-pity-the-fool.jpg",
+    "width": 500,
+    "height": 500
+  },
+  "boxes": [
+    {
+      "role": "the foolish choice",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the pity",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

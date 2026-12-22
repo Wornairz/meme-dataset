@@ -1,0 +1,30 @@
+{
+  "name": "Frustrated Boromir",
+  "aliases": [
+    "boromir facepalm",
+    "one does not simply facepalm"
+  ],
+  "description": "A man with long brown hair and a leather jacket rubs his forehead in frustration.",
+  "usage": "To show exasperation at someone's foolish behaviour.",
+  "image": {
+    "file": "images/frustrated-boromir.jpg",
+    "width": 500,
+    "height": 402
+  },
+  "boxes": [
+    {
+      "role": "the foolish situation",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the frustrated reaction",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

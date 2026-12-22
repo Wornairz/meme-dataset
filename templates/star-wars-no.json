@@ -1,0 +1,30 @@
+{
+  "name": "Star Wars No",
+  "aliases": [
+    "luke no",
+    "darth vader no"
+  ],
+  "description": "Two frames from a space film: a dark masked villain looks forward, and a young hero in despair screams.",
+  "usage": "To dramatize a shocking revelation, with the villain's statement and the hero's refusal.",
+  "image": {
+    "file": "images/star-wars-no.jpg",
+    "width": 620,
+    "height": 664
+  },
+  "boxes": [
+    {
+      "role": "the shocking statement",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the refusal",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

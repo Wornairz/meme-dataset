@@ -1,0 +1,30 @@
+{
+  "name": "Chill Out Lemur",
+  "aliases": [
+    "lemur calm down",
+    "calm lemur"
+  ],
+  "description": "A lemur with red eyes holds its hand up as if telling someone to calm down.",
+  "usage": "To advise someone to calm down or to take things easy.",
+  "image": {
+    "file": "images/chill-out-lemur.jpg",
+    "width": 597,
+    "height": 597
+  },
+  "boxes": [
+    {
+      "role": "the cause of stress",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the calming advice",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

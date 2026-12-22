@@ -1,0 +1,30 @@
+{
+  "name": "Me and the Boys",
+  "aliases": [
+    "me and the bois",
+    "villain group"
+  ],
+  "description": "Four cartoon villains stand shoulder to shoulder, grinning confidently.",
+  "usage": "To describe a group's ridiculous plan: 'Me and the boys ...'.",
+  "image": {
+    "file": "images/me-and-the-boys.jpg",
+    "width": 720,
+    "height": 476
+  },
+  "boxes": [
+    {
+      "role": "me and the boys",
+      "x": 0.03,
+      "y": 0.01,
+      "w": 0.94,
+      "h": 0.13
+    },
+    {
+      "role": "what we do",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.17
+    }
+  ]
+}

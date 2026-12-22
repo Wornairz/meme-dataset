@@ -1,0 +1,30 @@
+{
+  "name": "Business Cat",
+  "aliases": [
+    "cat in tie",
+    "office cat"
+  ],
+  "description": "A black cat in a shirt and a yellow tie sits against a colourful background.",
+  "usage": "To share corporate-style advice from a cat.",
+  "image": {
+    "file": "images/business-cat.jpg",
+    "width": 500,
+    "height": 500
+  },
+  "boxes": [
+    {
+      "role": "the corporate setup",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the cat's advice",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "name": "Well, That Escalated Quickly",
+  "aliases": [
+    "escalated quickly",
+    "anchorman escalated"
+  ],
+  "description": "A man in a blue suit with a mustache sits at a desk holding a drink and looks wide-eyed.",
+  "usage": "To comment on a situation that went from ordinary to absurd in no time.",
+  "image": {
+    "file": "images/well-that-escalated-quickly.jpg",
+    "width": 480,
+    "height": 360
+  },
+  "boxes": [
+    {
+      "role": "how it started",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "how it ended",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

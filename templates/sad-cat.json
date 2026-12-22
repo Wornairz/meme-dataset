@@ -1,0 +1,30 @@
+{
+  "name": "Sad Cat",
+  "aliases": [
+    "sad kitten",
+    "lonely kitten"
+  ],
+  "description": "A fluffy gray kitten sits on a white surface and looks upward with sad eyes.",
+  "usage": "To describe a sad situation in a cute way.",
+  "image": {
+    "file": "images/sad-cat.jpg",
+    "width": 260,
+    "height": 194
+  },
+  "boxes": [
+    {
+      "role": "the setup",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the punchline",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

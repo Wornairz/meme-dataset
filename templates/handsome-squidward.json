@@ -1,0 +1,30 @@
+{
+  "name": "Handsome Squidward",
+  "aliases": [
+    "squidward handsome vs ugly",
+    "squidward before and after"
+  ],
+  "description": "Two panels: a cartoon octopus looks glamorous and radiant in the top, and ugly and tired in the bottom.",
+  "usage": "To contrast how things look at their best with how they really are.",
+  "image": {
+    "file": "images/handsome-squidward.jpg",
+    "width": 500,
+    "height": 750
+  },
+  "boxes": [
+    {
+      "role": "the glamorous version",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the ugly reality",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "name": "Bill Murray Golf",
+  "aliases": [
+    "golf wave",
+    "bill murray golfer"
+  ],
+  "description": "A man in a bucket hat and golf gloves waves casually on a golf course.",
+  "usage": "To show someone who is relaxed and cheerful in an unexpected place.",
+  "image": {
+    "file": "images/bill-murray-golf.jpg",
+    "width": 414,
+    "height": 610
+  },
+  "boxes": [
+    {
+      "role": "the setup",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the punchline",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

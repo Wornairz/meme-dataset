@@ -1,0 +1,30 @@
+{
+  "name": "Jon Stewart Skeptical",
+  "aliases": [
+    "jon stewart",
+    "skeptical host"
+  ],
+  "description": "A man in a dark suit sits in an armchair and looks at the camera with raised eyebrows.",
+  "usage": "To express doubt about a claim.",
+  "image": {
+    "file": "images/jon-stewart-skeptical.jpg",
+    "width": 500,
+    "height": 414
+  },
+  "boxes": [
+    {
+      "role": "the claim",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the doubtful remark",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

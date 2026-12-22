@@ -1,0 +1,30 @@
+{
+  "name": "Ryan Gosling",
+  "aliases": [
+    "hey girl",
+    "gosling"
+  ],
+  "description": "A man in a white shirt with a serious, handsome look looks straight at the camera.",
+  "usage": "To say something suave or earnest, as if flirting.",
+  "image": {
+    "file": "images/ryan-gosling.jpg",
+    "width": 214,
+    "height": 314
+  },
+  "boxes": [
+    {
+      "role": "the setup",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the punchline",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

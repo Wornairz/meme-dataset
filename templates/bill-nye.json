@@ -1,0 +1,30 @@
+{
+  "name": "Bill Nye the Science Guy",
+  "aliases": [
+    "bill nye",
+    "science guy"
+  ],
+  "description": "A man in a lab coat and bow tie holds his hand to his head with a startled face.",
+  "usage": "To react to a scientific fact or a lack of scientific thinking.",
+  "image": {
+    "file": "images/bill-nye.jpg",
+    "width": 362,
+    "height": 360
+  },
+  "boxes": [
+    {
+      "role": "the science claim",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the stunned reaction",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

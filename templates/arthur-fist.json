@@ -1,0 +1,30 @@
+{
+  "name": "Arthur's Fist",
+  "aliases": [
+    "arthur clenched fist",
+    "clenched fist"
+  ],
+  "description": "A close-up of a cartoon character's clenched fist in a yellow sleeve.",
+  "usage": "To show suppressed anger or frustration.",
+  "image": {
+    "file": "images/arthur-fist.jpg",
+    "width": 583,
+    "height": 328
+  },
+  "boxes": [
+    {
+      "role": "the annoying situation",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the restrained reaction",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "name": "Nice Guy Loki",
+  "aliases": [
+    "loki",
+    "loki smirk"
+  ],
+  "description": "A man with slicked-back dark hair looks at the camera with a slight, mischievous smile.",
+  "usage": "To make a sly comment that hints at something wicked.",
+  "image": {
+    "file": "images/nice-guy-loki.jpg",
+    "width": 500,
+    "height": 700
+  },
+  "boxes": [
+    {
+      "role": "the setup",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the punchline",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

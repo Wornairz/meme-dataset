@@ -1,0 +1,30 @@
+{
+  "name": "Sad Keanu",
+  "aliases": [
+    "sad keanu",
+    "bench keanu"
+  ],
+  "description": "A man sits alone on a park bench with a sandwich, looking down while a pigeon stands nearby.",
+  "usage": "To show loneliness or a quiet moment of sadness.",
+  "image": {
+    "file": "images/sad-keanu.jpg",
+    "width": 500,
+    "height": 346
+  },
+  "boxes": [
+    {
+      "role": "the sad situation",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the lonely remark",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

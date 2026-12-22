@@ -1,0 +1,30 @@
+{
+  "name": "Puss in Boots Eyes",
+  "aliases": [
+    "shrek cat",
+    "puss in boots"
+  ],
+  "description": "A ginger cat with enormous wide eyes looks up in a pleading way.",
+  "usage": "To plead for something with irresistible cuteness.",
+  "image": {
+    "file": "images/shrek-cat.jpg",
+    "width": 520,
+    "height": 395
+  },
+  "boxes": [
+    {
+      "role": "the request",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the plea",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

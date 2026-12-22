@@ -1,0 +1,30 @@
+{
+  "name": "Car Salesman Slaps Roof Of Car",
+  "aliases": [
+    "this bad boy can fit",
+    "slaps roof of car"
+  ],
+  "description": "A salesman in a dark suit slaps the roof of a car while he talks to a customer.",
+  "usage": "To sell an ordinary thing with a ridiculous pitch: 'This bad boy can fit so much ...'.",
+  "image": {
+    "file": "images/car-salesman-slaps-roof-of-car.jpg",
+    "width": 800,
+    "height": 450
+  },
+  "boxes": [
+    {
+      "role": "the thing being sold",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the pitch",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "name": "Bubbles",
+  "aliases": [
+    "trailer park boys bubbles",
+    "bubbles with glasses"
+  ],
+  "description": "A man in thick glasses and a plaid shirt stands by a trailer with a digger in the background, looking forward.",
+  "usage": "To describe a naive, odd person's statement or plan.",
+  "image": {
+    "file": "images/bubbles-trailer-park.jpg",
+    "width": 500,
+    "height": 281
+  },
+  "boxes": [
+    {
+      "role": "the setup",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the punchline",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

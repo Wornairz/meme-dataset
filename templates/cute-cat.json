@@ -1,0 +1,30 @@
+{
+  "name": "Cute Cat",
+  "aliases": [
+    "standing kitten",
+    "kitten standing"
+  ],
+  "description": "A fluffy orange kitten stands upright on its hind legs with big round eyes.",
+  "usage": "To pair something adorable with an innocent plea or a cheeky demand.",
+  "image": {
+    "file": "images/cute-cat.jpg",
+    "width": 480,
+    "height": 532
+  },
+  "boxes": [
+    {
+      "role": "the cute setup",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the innocent request",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

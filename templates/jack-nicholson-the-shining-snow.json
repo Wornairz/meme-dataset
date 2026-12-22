@@ -1,0 +1,30 @@
+{
+  "name": "Frozen in the Snow",
+  "aliases": [
+    "the shining snow",
+    "frozen face"
+  ],
+  "description": "A man's face is covered in frost and ice, staring in the snow.",
+  "usage": "To show someone suffering through cold, a long wait or a bad situation.",
+  "image": {
+    "file": "images/jack-nicholson-the-shining-snow.jpg",
+    "width": 620,
+    "height": 464
+  },
+  "boxes": [
+    {
+      "role": "the ordeal",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the frozen conclusion",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

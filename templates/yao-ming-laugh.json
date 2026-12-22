@@ -1,0 +1,30 @@
+{
+  "name": "Yao Ming Face",
+  "aliases": [
+    "yao ming",
+    "bwahaha rage face"
+  ],
+  "description": "A hand-drawn face with squinted eyes laughs out loud with its mouth wide open.",
+  "usage": "To show hearty laughter at something funny or absurd.",
+  "image": {
+    "file": "images/yao-ming-laugh.jpg",
+    "width": 500,
+    "height": 623
+  },
+  "boxes": [
+    {
+      "role": "the setup",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the punchline",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

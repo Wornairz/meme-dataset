@@ -1,0 +1,30 @@
+{
+  "name": "Liam Neeson Taken",
+  "aliases": [
+    "i will find you",
+    "taken phone call"
+  ],
+  "description": "A man on the phone in a dark room speaks in a calm and threatening tone.",
+  "usage": "To make a calm, over-the-top promise to hunt down whatever bothers you.",
+  "image": {
+    "file": "images/liam-neeson-taken.jpg",
+    "width": 300,
+    "height": 300
+  },
+  "boxes": [
+    {
+      "role": "the problem",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the grim promise",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

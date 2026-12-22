@@ -1,0 +1,30 @@
+{
+  "name": "Consuela",
+  "aliases": [
+    "family guy maid",
+    "no no no consuela"
+  ],
+  "description": "A cartoon housekeeper in a pink uniform and yellow gloves talks on a phone.",
+  "usage": "To reply with a dismissive, silly phrase about something nobody wants to do.",
+  "image": {
+    "file": "images/consuela.jpg",
+    "width": 480,
+    "height": 360
+  },
+  "boxes": [
+    {
+      "role": "the setup",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the punchline",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "name": "Sidious Error",
+  "aliases": [
+    "palpatine mistake",
+    "hooded villain"
+  ],
+  "description": "A hooded old man with a smirk looks at the camera from the shadows.",
+  "usage": "To confess to a clever trap that you've set.",
+  "image": {
+    "file": "images/sidious-error.jpg",
+    "width": 364,
+    "height": 375
+  },
+  "boxes": [
+    {
+      "role": "the plan",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the smug reveal",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

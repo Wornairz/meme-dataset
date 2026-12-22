@@ -1,0 +1,30 @@
+{
+  "name": "The Problem Is",
+  "aliases": [
+    "painting of boy on couch",
+    "doctor and boy"
+  ],
+  "description": "A vintage painting of a doctor and a boy sitting side by side, with the boy covering his face in worry.",
+  "usage": "To describe a serious problem someone has to face.",
+  "image": {
+    "file": "images/the-problem-is.jpg",
+    "width": 500,
+    "height": 643
+  },
+  "boxes": [
+    {
+      "role": "the problem",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the explanation",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "name": "So I Guess You Can Say Things Are Getting Pretty Serious",
+  "aliases": [
+    "things are getting pretty serious",
+    "napoleon dynamite"
+  ],
+  "description": "A young man in glasses and a light shirt stirs a drink at a counter and stares blankly into the distance.",
+  "usage": "To make a deadpan remark about something that has escalated.",
+  "image": {
+    "file": "images/so-i-guess-you-can-say-things-are-getting-pretty-serious.jpg",
+    "width": 300,
+    "height": 193
+  },
+  "boxes": [
+    {
+      "role": "the escalation",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the deadpan remark",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

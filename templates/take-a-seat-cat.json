@@ -1,0 +1,30 @@
+{
+  "name": "Take A Seat Cat",
+  "aliases": [
+    "serious cat at desk",
+    "sit down cat"
+  ],
+  "description": "A tabby cat sits behind a counter facing the camera, as if about to deliver a serious talk.",
+  "usage": "To start a serious conversation: 'We need to talk'.",
+  "image": {
+    "file": "images/take-a-seat-cat.jpg",
+    "width": 500,
+    "height": 668
+  },
+  "boxes": [
+    {
+      "role": "the opening",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the announcement",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

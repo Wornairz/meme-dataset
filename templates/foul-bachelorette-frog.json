@@ -1,0 +1,29 @@
+{
+  "name": "Foul Bachelorette Frog",
+  "aliases": [
+    "bachelorette frog"
+  ],
+  "description": "A green frog with red eyes stares at the camera in a pink and purple background.",
+  "usage": "To describe the messy and rude behaviours of an unfussy single life.",
+  "image": {
+    "file": "images/foul-bachelorette-frog.jpg",
+    "width": 500,
+    "height": 500
+  },
+  "boxes": [
+    {
+      "role": "the habit",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the unpleasant twist",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

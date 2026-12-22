@@ -1,0 +1,30 @@
+{
+  "name": "No, Patrick",
+  "aliases": [
+    "no patrick this is a trumpet",
+    "patrick trumpet"
+  ],
+  "description": "A pink starfish with a trumpet stands among sea friends, looking puzzled.",
+  "usage": "To correct someone who misunderstood something basic.",
+  "image": {
+    "file": "images/no-patrick.jpg",
+    "width": 306,
+    "height": 306
+  },
+  "boxes": [
+    {
+      "role": "the basic mistake",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the correction",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

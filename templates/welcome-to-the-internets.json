@@ -1,0 +1,30 @@
+{
+  "name": "Welcome to the Internets",
+  "aliases": [
+    "unicorn cat",
+    "cat on a unicorn"
+  ],
+  "description": "A cat with laser eyes rides a rearing horse over a rainbow while firing a pistol, in a surreal fantasy picture.",
+  "usage": "To welcome someone to the chaos of the internet.",
+  "image": {
+    "file": "images/welcome-to-the-internets.jpg",
+    "width": 500,
+    "height": 524
+  },
+  "boxes": [
+    {
+      "role": "the first warning",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the chaotic reveal",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

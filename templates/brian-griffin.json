@@ -1,0 +1,30 @@
+{
+  "name": "Brian Griffin",
+  "aliases": [
+    "family guy brian",
+    "brian dog"
+  ],
+  "description": "A white cartoon dog with a red collar stands with open arms against a white background.",
+  "usage": "To make a witty or exasperated aside.",
+  "image": {
+    "file": "images/brian-griffin.jpg",
+    "width": 300,
+    "height": 300
+  },
+  "boxes": [
+    {
+      "role": "the setup",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the punchline",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

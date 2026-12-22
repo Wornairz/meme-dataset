@@ -1,0 +1,30 @@
+{
+  "name": "Hipster Ariel",
+  "aliases": [
+    "ariel with glasses",
+    "hipster mermaid"
+  ],
+  "description": "A cartoon mermaid with red hair and thick-framed glasses looks worried and annoyed.",
+  "usage": "To complain with hipster-style irony.",
+  "image": {
+    "file": "images/hipster-ariel.jpg",
+    "width": 400,
+    "height": 412
+  },
+  "boxes": [
+    {
+      "role": "the mainstream thing",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the hipster complaint",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

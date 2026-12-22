@@ -1,0 +1,30 @@
+{
+  "name": "And Just Like That",
+  "aliases": [
+    "forrest gump and just like that",
+    "gump disappointed"
+  ],
+  "description": "A man with a worried, tired face looks forward outdoors with a soft blurred background.",
+  "usage": "To note an abrupt change: 'And just like that, ...'.",
+  "image": {
+    "file": "images/and-just-like-that.jpg",
+    "width": 1012,
+    "height": 675
+  },
+  "boxes": [
+    {
+      "role": "the situation",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the abrupt change",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

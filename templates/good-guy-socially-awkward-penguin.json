@@ -1,0 +1,29 @@
+{
+  "name": "Good Guy Socially Awkward Penguin",
+  "aliases": [
+    "good guy awkward penguin"
+  ],
+  "description": "A penguin on a blue background above a close-up of a man's smiling mouth and chin.",
+  "usage": "To tell a story that begins with an awkward act and ends with a kind surprise.",
+  "image": {
+    "file": "images/good-guy-socially-awkward-penguin.jpg",
+    "width": 500,
+    "height": 500
+  },
+  "boxes": [
+    {
+      "role": "the awkward act",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the kind turn",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

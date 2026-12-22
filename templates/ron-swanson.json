@@ -1,0 +1,30 @@
+{
+  "name": "Ron Swanson",
+  "aliases": [
+    "ron swanson serious",
+    "swanson advice"
+  ],
+  "description": "A man with a mustache and a brown jacket stares directly into the camera with a deadpan look.",
+  "usage": "To state a firm, no-nonsense opinion.",
+  "image": {
+    "file": "images/ron-swanson.jpg",
+    "width": 300,
+    "height": 259
+  },
+  "boxes": [
+    {
+      "role": "the topic",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the blunt opinion",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

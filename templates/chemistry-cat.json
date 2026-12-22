@@ -1,0 +1,30 @@
+{
+  "name": "Chemistry Cat",
+  "aliases": [
+    "science cat",
+    "nerdy cat"
+  ],
+  "description": "A fluffy white cat with round glasses and a bow tie sits at a lab table with flasks, in front of a blackboard full of formulas.",
+  "usage": "To make a nerdy chemistry pun or a bit of science wisdom.",
+  "image": {
+    "file": "images/chemistry-cat.jpg",
+    "width": 552,
+    "height": 545
+  },
+  "boxes": [
+    {
+      "role": "the science setup",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the nerdy punchline",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

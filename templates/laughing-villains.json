@@ -1,0 +1,30 @@
+{
+  "name": "Laughing Villains",
+  "aliases": [
+    "evil laughing",
+    "dr evil laughing"
+  ],
+  "description": "A group of villains in dark outfits burst out laughing together.",
+  "usage": "To show a group laughing at someone's plan or misfortune.",
+  "image": {
+    "file": "images/laughing-villains.jpg",
+    "width": 500,
+    "height": 360
+  },
+  "boxes": [
+    {
+      "role": "the ridiculous idea",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the laughter",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

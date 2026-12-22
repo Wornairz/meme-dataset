@@ -1,0 +1,30 @@
+{
+  "name": "Excited Cat",
+  "aliases": [
+    "yay cat",
+    "happy kitten mouth open"
+  ],
+  "description": "A ginger kitten with its mouth wide open looks thrilled.",
+  "usage": "To show thrilled excitement about something small.",
+  "image": {
+    "file": "images/excited-cat.jpg",
+    "width": 343,
+    "height": 271
+  },
+  "boxes": [
+    {
+      "role": "the good news",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the excited reaction",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

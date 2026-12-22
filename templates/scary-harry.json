@@ -1,0 +1,30 @@
+{
+  "name": "Scary Harry",
+  "aliases": [
+    "dumb and dumber harry",
+    "surprised scream"
+  ],
+  "description": "A man with wild light hair looks upward with his mouth open in a scream.",
+  "usage": "To show shock or panic at a sudden realization.",
+  "image": {
+    "file": "images/scary-harry.jpg",
+    "width": 450,
+    "height": 247
+  },
+  "boxes": [
+    {
+      "role": "the sudden event",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the panicked reaction",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

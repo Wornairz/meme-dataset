@@ -1,0 +1,30 @@
+{
+  "name": "Evil Otter",
+  "aliases": [
+    "scheming otter",
+    "otter hands"
+  ],
+  "description": "An otter stands up and rubs its paws together with a mischievous grin.",
+  "usage": "To share an evil plan in a funny way.",
+  "image": {
+    "file": "images/evil-otter.jpg",
+    "width": 400,
+    "height": 535
+  },
+  "boxes": [
+    {
+      "role": "the plan",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the evil detail",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}

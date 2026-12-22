@@ -1,0 +1,30 @@
+{
+  "name": "Put It Somewhere Else, Patrick",
+  "aliases": [
+    "patrick put it somewhere else",
+    "pointing starfish"
+  ],
+  "description": "Two panels of a pink starfish pointing and shouting at a crowd of sea creatures.",
+  "usage": "To tell someone to take their stuff elsewhere.",
+  "image": {
+    "file": "images/put-it-somewhere-else-patrick.jpg",
+    "width": 343,
+    "height": 604
+  },
+  "boxes": [
+    {
+      "role": "the annoying thing",
+      "x": 0.03,
+      "y": 0.02,
+      "w": 0.94,
+      "h": 0.18
+    },
+    {
+      "role": "the order to go away",
+      "x": 0.03,
+      "y": 0.8,
+      "w": 0.94,
+      "h": 0.18
+    }
+  ]
+}
