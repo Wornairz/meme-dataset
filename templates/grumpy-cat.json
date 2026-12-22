@@ -1,0 +1,30 @@
+{
+  "name": "Grumpy Cat",
+  "aliases": [
+    "grumpy cat",
+    "tardar sauce"
+  ],
+  "description": "A cat with a scowl on its face looks to the side, and its fur is cream and brown.",
+  "usage": "To say no or complain about anything with a grumpy attitude.",
+  "image": {
+    "file": "images/grumpy-cat.jpg",
+    "width": 500,
+    "height": 617
+  },
+  "boxes": [
+    {
+      "role": "the question or suggestion",
+      "x": 0,
+      "y": 0,
+      "w": 1.0,
+      "h": 0.2
+    },
+    {
+      "role": "the grumpy answer",
+      "x": 0,
+      "y": 0.8,
+      "w": 1.0,
+      "h": 0.2
+    }
+  ]
+}

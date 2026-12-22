@@ -1,0 +1,30 @@
+{
+  "name": "Everything The Light Touches",
+  "aliases": [
+    "lion king light",
+    "simba and mufasa"
+  ],
+  "description": "A big lion and a cub stand on a cliff looking over a savanna at sunrise.",
+  "usage": "To explain a kingdom of things that belong to you: 'Everything the light touches is ...'.",
+  "image": {
+    "file": "images/everything-the-light-touches.jpg",
+    "width": 954,
+    "height": 576
+  },
+  "boxes": [
+    {
+      "role": "everything the light touches is",
+      "x": 0,
+      "y": 0,
+      "w": 1.0,
+      "h": 0.2
+    },
+    {
+      "role": "the exception",
+      "x": 0,
+      "y": 0.8,
+      "w": 1.0,
+      "h": 0.2
+    }
+  ]
+}

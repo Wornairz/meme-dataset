@@ -1,0 +1,30 @@
+{
+  "name": "Unpopular Opinion Puffin",
+  "aliases": [
+    "opinion puffin",
+    "puffin"
+  ],
+  "description": "A puffin stands on grass with one leg raised, seemingly mid-step.",
+  "usage": "To share an opinion that will be disliked by most people.",
+  "image": {
+    "file": "images/unpopular-opinion-puffin.jpg",
+    "width": 620,
+    "height": 465
+  },
+  "boxes": [
+    {
+      "role": "the unpopular opinion",
+      "x": 0,
+      "y": 0,
+      "w": 1.0,
+      "h": 0.2
+    },
+    {
+      "role": "the justification",
+      "x": 0,
+      "y": 0.8,
+      "w": 1.0,
+      "h": 0.2
+    }
+  ]
+}

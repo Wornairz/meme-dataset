@@ -1,0 +1,30 @@
+{
+  "name": "What Year Is It?",
+  "aliases": [
+    "jumanji what year",
+    "robin williams what year"
+  ],
+  "description": "A man with long hair and a long beard stares around in confusion, as if he has been away for a long time.",
+  "usage": "To show someone who has just come back from a long absence and asks what year it is.",
+  "image": {
+    "file": "images/what-year-is-it.jpg",
+    "width": 965,
+    "height": 719
+  },
+  "boxes": [
+    {
+      "role": "what he missed",
+      "x": 0,
+      "y": 0,
+      "w": 1.0,
+      "h": 0.2
+    },
+    {
+      "role": "the shocked question",
+      "x": 0,
+      "y": 0.8,
+      "w": 1.0,
+      "h": 0.2
+    }
+  ]
+}

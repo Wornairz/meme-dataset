@@ -1,0 +1,29 @@
+{
+  "name": "Foul Bachelor Frog",
+  "aliases": [
+    "bachelor frog"
+  ],
+  "description": "A frog with a frowning face on a green abstract background.",
+  "usage": "To describe a messy, dirty or lazy single life, played for a laugh.",
+  "image": {
+    "file": "images/foul-bachelor-frog.jpg",
+    "width": 450,
+    "height": 448
+  },
+  "boxes": [
+    {
+      "role": "the disgusting habit",
+      "x": 0,
+      "y": 0,
+      "w": 1.0,
+      "h": 0.2
+    },
+    {
+      "role": "the lazy conclusion",
+      "x": 0,
+      "y": 0.8,
+      "w": 1.0,
+      "h": 0.2
+    }
+  ]
+}

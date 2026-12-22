@@ -1,0 +1,30 @@
+{
+  "name": "Creepy Condescending Wonka",
+  "aliases": [
+    "condescending wonka",
+    "wonka"
+  ],
+  "description": "A man in a purple coat and top hat smiles smugly, with his head resting on his hand.",
+  "usage": "To mock someone sarcastically with an exaggerated, falsely polite question.",
+  "image": {
+    "file": "images/creepy-condescending-wonka.jpg",
+    "width": 480,
+    "height": 345
+  },
+  "boxes": [
+    {
+      "role": "the sarcastic setup",
+      "x": 0,
+      "y": 0,
+      "w": 1.0,
+      "h": 0.2
+    },
+    {
+      "role": "the condescending question",
+      "x": 0,
+      "y": 0.8,
+      "w": 1.0,
+      "h": 0.2
+    }
+  ]
+}

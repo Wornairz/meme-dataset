@@ -1,0 +1,30 @@
+{
+  "name": "Aaaaand It's Gone",
+  "aliases": [
+    "and it's gone",
+    "south park news anchor"
+  ],
+  "description": "A cartoon news anchor sits at a desk behind a computer, looking at the camera with a blank face.",
+  "usage": "To announce that something has just disappeared, usually with bad timing.",
+  "image": {
+    "file": "images/and-its-gone.jpg",
+    "width": 918,
+    "height": 720
+  },
+  "boxes": [
+    {
+      "role": "the thing at stake",
+      "x": 0,
+      "y": 0,
+      "w": 1.0,
+      "h": 0.2
+    },
+    {
+      "role": "the sudden loss",
+      "x": 0,
+      "y": 0.8,
+      "w": 1.0,
+      "h": 0.2
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "name": "Socially Awkward Awesome Penguin",
+  "aliases": [
+    "awkward awesome penguin"
+  ],
+  "description": "A penguin walks across an image split into a blue top half and a red bottom half, showing an awkward start that ends well.",
+  "usage": "To tell a story that starts badly and ends in a great way.",
+  "image": {
+    "file": "images/socially-awkward-awesome-penguin.jpg",
+    "width": 500,
+    "height": 500
+  },
+  "boxes": [
+    {
+      "role": "the awkward start (blue part)",
+      "x": 0,
+      "y": 0,
+      "w": 1.0,
+      "h": 0.2
+    },
+    {
+      "role": "the happy ending (red part)",
+      "x": 0,
+      "y": 0.8,
+      "w": 1.0,
+      "h": 0.2
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "name": "Inigo Montoya",
+  "aliases": [
+    "you killed my father",
+    "you keep using that word"
+  ],
+  "description": "A man with long dark hair and a mustache looks straight at the camera with an intense, determined expression.",
+  "usage": "To say 'You keep using that word. I do not think it means what you think it means' or a similar quote.",
+  "image": {
+    "file": "images/inigo-montoya.jpg",
+    "width": 1600,
+    "height": 871
+  },
+  "boxes": [
+    {
+      "role": "the claim",
+      "x": 0,
+      "y": 0,
+      "w": 1.0,
+      "h": 0.2
+    },
+    {
+      "role": "the correction",
+      "x": 0,
+      "y": 0.8,
+      "w": 1.0,
+      "h": 0.2
+    }
+  ]
+}

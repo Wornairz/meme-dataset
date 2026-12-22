@@ -1,0 +1,30 @@
+{
+  "name": "Conspiracy Keanu",
+  "aliases": [
+    "whoa keanu",
+    "keanu conspiracy"
+  ],
+  "description": "A man with long dark hair stares forward with a stunned, worried expression.",
+  "usage": "To voice a stunned thought, like 'What if ...?'.",
+  "image": {
+    "file": "images/conspiracy-keanu.jpg",
+    "width": 551,
+    "height": 549
+  },
+  "boxes": [
+    {
+      "role": "the strange realization",
+      "x": 0,
+      "y": 0,
+      "w": 1.0,
+      "h": 0.2
+    },
+    {
+      "role": "the stunned question",
+      "x": 0,
+      "y": 0.8,
+      "w": 1.0,
+      "h": 0.2
+    }
+  ]
+}

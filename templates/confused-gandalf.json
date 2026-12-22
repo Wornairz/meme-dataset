@@ -1,0 +1,30 @@
+{
+  "name": "Confused Gandalf",
+  "aliases": [
+    "gandalf confused",
+    "gandalf three panels"
+  ],
+  "description": "Three stacked frames of a wizard with a long gray beard and a pointed hat, looking increasingly puzzled.",
+  "usage": "To express confusion that grows through three steps.",
+  "image": {
+    "file": "images/confused-gandalf.jpg",
+    "width": 500,
+    "height": 607
+  },
+  "boxes": [
+    {
+      "role": "the first statement",
+      "x": 0,
+      "y": 0,
+      "w": 1.0,
+      "h": 0.2
+    },
+    {
+      "role": "the confused conclusion",
+      "x": 0,
+      "y": 0.8,
+      "w": 1.0,
+      "h": 0.2
+    }
+  ]
+}

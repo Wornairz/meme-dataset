@@ -1,0 +1,29 @@
+{
+  "name": "Socially Awesome Penguin",
+  "aliases": [
+    "awesome penguin"
+  ],
+  "description": "A penguin strolls on a red background, with an air of confidence.",
+  "usage": "To describe a smooth, impressive social success.",
+  "image": {
+    "file": "images/socially-awesome-penguin.jpg",
+    "width": 500,
+    "height": 500
+  },
+  "boxes": [
+    {
+      "role": "the situation",
+      "x": 0,
+      "y": 0,
+      "w": 1.0,
+      "h": 0.2
+    },
+    {
+      "role": "the awesome action",
+      "x": 0,
+      "y": 0.8,
+      "w": 1.0,
+      "h": 0.2
+    }
+  ]
+}

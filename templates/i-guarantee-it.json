@@ -1,0 +1,29 @@
+{
+  "name": "I Guarantee It",
+  "aliases": [
+    "you're going to like the way you look"
+  ],
+  "description": "A smiling older man with a gray beard looks warmly into the camera, like a salesman in a commercial.",
+  "usage": "To make a confident promise: the claim on top and the guarantee at the bottom.",
+  "image": {
+    "file": "images/i-guarantee-it.jpg",
+    "width": 488,
+    "height": 359
+  },
+  "boxes": [
+    {
+      "role": "the claim",
+      "x": 0,
+      "y": 0,
+      "w": 1.0,
+      "h": 0.2
+    },
+    {
+      "role": "the guarantee",
+      "x": 0,
+      "y": 0.8,
+      "w": 1.0,
+      "h": 0.2
+    }
+  ]
+}

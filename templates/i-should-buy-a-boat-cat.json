@@ -1,0 +1,30 @@
+{
+  "name": "I Should Buy A Boat Cat",
+  "aliases": [
+    "boat cat",
+    "fancy cat reading the newspaper"
+  ],
+  "description": "A cat in a suit sits by a window with a newspaper and a cup, as if calm and rich.",
+  "usage": "To announce a rash plan after a stroke of good luck: 'I should buy a boat'.",
+  "image": {
+    "file": "images/i-should-buy-a-boat-cat.jpg",
+    "width": 541,
+    "height": 398
+  },
+  "boxes": [
+    {
+      "role": "the lucky event",
+      "x": 0,
+      "y": 0,
+      "w": 1.0,
+      "h": 0.2
+    },
+    {
+      "role": "the extravagant plan",
+      "x": 0,
+      "y": 0.8,
+      "w": 1.0,
+      "h": 0.2
+    }
+  ]
+}

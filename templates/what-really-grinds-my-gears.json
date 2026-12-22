@@ -1,0 +1,30 @@
+{
+  "name": "What Really Grinds My Gears",
+  "aliases": [
+    "peter griffin news",
+    "grinds my gears"
+  ],
+  "description": "A cartoon news anchor in a suit stands at a desk beside a sign with a gear logo.",
+  "usage": "To complain about a small, annoying detail of daily life.",
+  "image": {
+    "file": "images/what-really-grinds-my-gears.jpg",
+    "width": 620,
+    "height": 464
+  },
+  "boxes": [
+    {
+      "role": "what really grinds my gears",
+      "x": 0,
+      "y": 0,
+      "w": 1.0,
+      "h": 0.2
+    },
+    {
+      "role": "the complaint",
+      "x": 0,
+      "y": 0.8,
+      "w": 1.0,
+      "h": 0.2
+    }
+  ]
+}

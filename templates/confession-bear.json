@@ -1,0 +1,30 @@
+{
+  "name": "Confession Bear",
+  "aliases": [
+    "bear confession",
+    "sun bear"
+  ],
+  "description": "A dark bear rests its chin on its paws on a log and gazes sadly forward, as if about to admit something.",
+  "usage": "To confess something embarrassing, ending with a guilty twist.",
+  "image": {
+    "file": "images/confession-bear.jpg",
+    "width": 460,
+    "height": 480
+  },
+  "boxes": [
+    {
+      "role": "the start of the confession",
+      "x": 0,
+      "y": 0,
+      "w": 1.0,
+      "h": 0.2
+    },
+    {
+      "role": "the guilty twist",
+      "x": 0,
+      "y": 0.8,
+      "w": 1.0,
+      "h": 0.2
+    }
+  ]
+}

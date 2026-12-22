@@ -1,0 +1,30 @@
+{
+  "name": "Captain Hindsight",
+  "aliases": [
+    "hindsight",
+    "south park hero"
+  ],
+  "description": "A cartoon superhero in a yellow and red costume points proudly into the sky in front of a crowd of workers.",
+  "usage": "To state the obvious solution that would have helped, once the problem is already over.",
+  "image": {
+    "file": "images/captain-hindsight.jpg",
+    "width": 600,
+    "height": 450
+  },
+  "boxes": [
+    {
+      "role": "the problem",
+      "x": 0,
+      "y": 0,
+      "w": 1.0,
+      "h": 0.2
+    },
+    {
+      "role": "the obvious solution after the fact",
+      "x": 0,
+      "y": 0.8,
+      "w": 1.0,
+      "h": 0.2
+    }
+  ]
+}

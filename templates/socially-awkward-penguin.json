@@ -1,0 +1,29 @@
+{
+  "name": "Socially Awkward Penguin",
+  "aliases": [
+    "awkward penguin"
+  ],
+  "description": "A penguin walks on a blue background with a weighed-down look.",
+  "usage": "To describe a social blunder: a normal setup, followed by an embarrassing action.",
+  "image": {
+    "file": "images/socially-awkward-penguin.jpg",
+    "width": 500,
+    "height": 500
+  },
+  "boxes": [
+    {
+      "role": "the normal situation",
+      "x": 0,
+      "y": 0,
+      "w": 1.0,
+      "h": 0.2
+    },
+    {
+      "role": "the awkward action",
+      "x": 0,
+      "y": 0.8,
+      "w": 1.0,
+      "h": 0.2
+    }
+  ]
+}

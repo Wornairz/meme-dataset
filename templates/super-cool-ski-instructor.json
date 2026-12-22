@@ -1,0 +1,30 @@
+{
+  "name": "Super Cool Ski Instructor",
+  "aliases": [
+    "ski instructor",
+    "you're gonna have a bad time"
+  ],
+  "description": "A cartoon ski instructor in a red suit stands on a snowy slope with an uneasy look.",
+  "usage": "To warn someone: 'If you do X, you're gonna have a bad time'.",
+  "image": {
+    "file": "images/super-cool-ski-instructor.png",
+    "width": 600,
+    "height": 404
+  },
+  "boxes": [
+    {
+      "role": "the thing you plan to do",
+      "x": 0,
+      "y": 0,
+      "w": 1.0,
+      "h": 0.2
+    },
+    {
+      "role": "the warning",
+      "x": 0,
+      "y": 0.8,
+      "w": 1.0,
+      "h": 0.2
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "name": "Afraid To Ask Andy",
+  "aliases": [
+    "andy dwyer",
+    "not afraid to ask"
+  ],
+  "description": "A broad-shouldered man in a short-sleeved shirt and tie looks sheepishly at the camera.",
+  "usage": "To ask an embarrassing question that everyone wants answered.",
+  "image": {
+    "file": "images/afraid-to-ask-andy.jpg",
+    "width": 680,
+    "height": 667
+  },
+  "boxes": [
+    {
+      "role": "the introduction to the question",
+      "x": 0,
+      "y": 0,
+      "w": 1.0,
+      "h": 0.2
+    },
+    {
+      "role": "the embarrassing question",
+      "x": 0,
+      "y": 0.8,
+      "w": 1.0,
+      "h": 0.2
+    }
+  ]
+}

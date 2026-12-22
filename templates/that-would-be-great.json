@@ -1,0 +1,30 @@
+{
+  "name": "That Would Be Great",
+  "aliases": [
+    "office space bill lumbergh",
+    "lumbergh"
+  ],
+  "description": "A manager in suspenders holds a coffee mug and speaks with a fake-polite smile in an open-plan office.",
+  "usage": "To politely ask for something unreasonable: 'If you could ..., that would be great'.",
+  "image": {
+    "file": "images/that-would-be-great.jpg",
+    "width": 526,
+    "height": 440
+  },
+  "boxes": [
+    {
+      "role": "the unreasonable request",
+      "x": 0,
+      "y": 0,
+      "w": 1.0,
+      "h": 0.2
+    },
+    {
+      "role": "the polite pressure",
+      "x": 0,
+      "y": 0.8,
+      "w": 1.0,
+      "h": 0.2
+    }
+  ]
+}

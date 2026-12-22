@@ -1,0 +1,30 @@
+{
+  "name": "You Were The Chosen One",
+  "aliases": [
+    "obi wan chosen one",
+    "it was said that you would"
+  ],
+  "description": "A man in robes with a lava planet behind him cries out with grief and fury.",
+  "usage": "To lament that someone failed the great promise they were given.",
+  "image": {
+    "file": "images/you-were-the-chosen-one.jpg",
+    "width": 600,
+    "height": 342
+  },
+  "boxes": [
+    {
+      "role": "what you were supposed to do",
+      "x": 0,
+      "y": 0,
+      "w": 1.0,
+      "h": 0.2
+    },
+    {
+      "role": "what you did instead",
+      "x": 0,
+      "y": 0.8,
+      "w": 1.0,
+      "h": 0.2
+    }
+  ]
+}

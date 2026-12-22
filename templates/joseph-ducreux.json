@@ -1,0 +1,31 @@
+{
+  "name": "Archaic Rap",
+  "aliases": [
+    "joseph ducreux",
+    "archaic rap",
+    "ducreux portrait"
+  ],
+  "description": "An old oil portrait of a man in a large hat who points toward the viewer with a smirk.",
+  "usage": "To rephrase a modern remark in a stuffy, old-fashioned way.",
+  "image": {
+    "file": "images/joseph-ducreux.jpg",
+    "width": 590,
+    "height": 775
+  },
+  "boxes": [
+    {
+      "role": "the old-fashioned opening",
+      "x": 0,
+      "y": 0,
+      "w": 1.0,
+      "h": 0.2
+    },
+    {
+      "role": "the formal rewording",
+      "x": 0,
+      "y": 0.8,
+      "w": 1.0,
+      "h": 0.2
+    }
+  ]
+}

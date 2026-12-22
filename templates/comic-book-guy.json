@@ -1,0 +1,30 @@
+{
+  "name": "Comic Book Guy",
+  "aliases": [
+    "worst ever",
+    "simpsons comic book guy"
+  ],
+  "description": "A cartoon man with a ponytail and a sour expression throws out his hand dismissively.",
+  "usage": "To deliver a pedantic criticism: 'Worst ... ever'.",
+  "image": {
+    "file": "images/comic-book-guy.jpg",
+    "width": 550,
+    "height": 338
+  },
+  "boxes": [
+    {
+      "role": "the subject",
+      "x": 0,
+      "y": 0,
+      "w": 1.0,
+      "h": 0.2
+    },
+    {
+      "role": "the harsh verdict",
+      "x": 0,
+      "y": 0.8,
+      "w": 1.0,
+      "h": 0.2
+    }
+  ]
+}

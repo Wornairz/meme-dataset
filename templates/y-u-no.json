@@ -1,0 +1,30 @@
+{
+  "name": "Y U NO",
+  "aliases": [
+    "y u no guy",
+    "why you no"
+  ],
+  "description": "A stick-figure face with a tense expression reaches out with its arms, as if demanding an explanation.",
+  "usage": "To demand why somebody does not do the obvious thing: 'Y U NO ...?'.",
+  "image": {
+    "file": "images/y-u-no.jpg",
+    "width": 498,
+    "height": 374
+  },
+  "boxes": [
+    {
+      "role": "the person asked",
+      "x": 0,
+      "y": 0,
+      "w": 1.0,
+      "h": 0.2
+    },
+    {
+      "role": "the complaint",
+      "x": 0,
+      "y": 0.8,
+      "w": 1.0,
+      "h": 0.2
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "name": "So I Got That Goin For Me, Which Is Nice",
+  "aliases": [
+    "caddyshack",
+    "got that going for me"
+  ],
+  "description": "A man in a bucket hat looks into the camera with a resigned, relaxed expression.",
+  "usage": "To describe a bad situation and then name the one small thing that is good about it.",
+  "image": {
+    "file": "images/so-i-got-that-goin-for-me.jpg",
+    "width": 2916,
+    "height": 2100
+  },
+  "boxes": [
+    {
+      "role": "the bad situation",
+      "x": 0,
+      "y": 0,
+      "w": 1.0,
+      "h": 0.2
+    },
+    {
+      "role": "the small consolation",
+      "x": 0,
+      "y": 0.8,
+      "w": 1.0,
+      "h": 0.2
+    }
+  ]
+}

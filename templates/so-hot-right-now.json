@@ -1,0 +1,30 @@
+{
+  "name": "So Hot Right Now",
+  "aliases": [
+    "mugatu so hot",
+    "zoolander so hot right now"
+  ],
+  "description": "A man with white hair and a red costume points out a trend in front of two people in a red-lit crowd.",
+  "usage": "To declare something suddenly very popular: '... is so hot right now'.",
+  "image": {
+    "file": "images/so-hot-right-now.png",
+    "width": 620,
+    "height": 497
+  },
+  "boxes": [
+    {
+      "role": "the unexpected trend",
+      "x": 0,
+      "y": 0,
+      "w": 1.0,
+      "h": 0.2
+    },
+    {
+      "role": "the declaration of popularity",
+      "x": 0,
+      "y": 0.8,
+      "w": 1.0,
+      "h": 0.2
+    }
+  ]
+}

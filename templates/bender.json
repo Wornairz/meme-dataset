@@ -1,0 +1,30 @@
+{
+  "name": "Bender",
+  "aliases": [
+    "bender futurama",
+    "bender with a cigar"
+  ],
+  "description": "A cartoon robot with a cigar and an arrogant grin sits at a table.",
+  "usage": "To pose a lazy, selfish idea: 'I'll make my own ..., with blackjack and ...'.",
+  "image": {
+    "file": "images/bender.jpg",
+    "width": 450,
+    "height": 334
+  },
+  "boxes": [
+    {
+      "role": "the plan",
+      "x": 0,
+      "y": 0,
+      "w": 1.0,
+      "h": 0.2
+    },
+    {
+      "role": "the cynical add-on",
+      "x": 0,
+      "y": 0.8,
+      "w": 1.0,
+      "h": 0.2
+    }
+  ]
+}

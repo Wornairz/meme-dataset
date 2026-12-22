@@ -1,0 +1,30 @@
+{
+  "name": "The Most Interesting Man In The World",
+  "aliases": [
+    "i don't always",
+    "most interesting man"
+  ],
+  "description": "A silver-haired man with a beard in a dark suit sits at a table with a beer, looking self-assured.",
+  "usage": "To start with 'I don't always ...' and finish with 'but when I do ...'.",
+  "image": {
+    "file": "images/the-most-interesting-man-in-the-world.jpg",
+    "width": 529,
+    "height": 670
+  },
+  "boxes": [
+    {
+      "role": "I don't always do something",
+      "x": 0,
+      "y": 0,
+      "w": 1.0,
+      "h": 0.2
+    },
+    {
+      "role": "but when I do, I do it this way",
+      "x": 0,
+      "y": 0.8,
+      "w": 1.0,
+      "h": 0.2
+    }
+  ]
+}

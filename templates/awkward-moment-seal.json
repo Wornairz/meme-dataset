@@ -1,0 +1,30 @@
+{
+  "name": "Awkward Moment Seal",
+  "aliases": [
+    "awkward moment sealion",
+    "awkward seal"
+  ],
+  "description": "A gray seal tilts its head and stares at the camera with wide, uneasy eyes.",
+  "usage": "To describe a painfully awkward social moment: the situation on top, the cringe at the end.",
+  "image": {
+    "file": "images/awkward-moment-seal.jpg",
+    "width": 680,
+    "height": 382
+  },
+  "boxes": [
+    {
+      "role": "the awkward situation",
+      "x": 0,
+      "y": 0,
+      "w": 1.0,
+      "h": 0.2
+    },
+    {
+      "role": "the cringe punchline",
+      "x": 0,
+      "y": 0.8,
+      "w": 1.0,
+      "h": 0.2
+    }
+  ]
+}

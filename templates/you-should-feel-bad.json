@@ -1,0 +1,30 @@
+{
+  "name": "You Should Feel Bad",
+  "aliases": [
+    "zoidberg feel bad",
+    "zoidberg"
+  ],
+  "description": "A cartoon crab-like alien in a theatre box holds his face in his hands, surrounded by other onlookers.",
+  "usage": "To shame someone for a petty act: 'You should feel bad'.",
+  "image": {
+    "file": "images/you-should-feel-bad.jpg",
+    "width": 480,
+    "height": 360
+  },
+  "boxes": [
+    {
+      "role": "the thing someone did",
+      "x": 0,
+      "y": 0,
+      "w": 1.0,
+      "h": 0.2
+    },
+    {
+      "role": "the scolding",
+      "x": 0,
+      "y": 0.8,
+      "w": 1.0,
+      "h": 0.2
+    }
+  ]
+}

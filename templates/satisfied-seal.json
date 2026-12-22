@@ -1,0 +1,30 @@
+{
+  "name": "Satisfied Seal",
+  "aliases": [
+    "happy seal",
+    "seal smiling"
+  ],
+  "description": "A close-up of a seal with closed eyes and a content smile.",
+  "usage": "To express quiet satisfaction after a small win or a simple pleasure.",
+  "image": {
+    "file": "images/satisfied-seal.jpg",
+    "width": 620,
+    "height": 412
+  },
+  "boxes": [
+    {
+      "role": "the pleasant situation",
+      "x": 0,
+      "y": 0,
+      "w": 1.0,
+      "h": 0.2
+    },
+    {
+      "role": "the satisfied result",
+      "x": 0,
+      "y": 0.8,
+      "w": 1.0,
+      "h": 0.2
+    }
+  ]
+}

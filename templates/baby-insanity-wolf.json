@@ -1,0 +1,30 @@
+{
+  "name": "Baby Insanity Wolf",
+  "aliases": [
+    "baby wolf",
+    "wolf pup"
+  ],
+  "description": "A wolf pup howls upward in a field of purple flowers.",
+  "usage": "To pair an adorable surface with a dark or over-the-top thought.",
+  "image": {
+    "file": "images/baby-insanity-wolf.jpg",
+    "width": 539,
+    "height": 405
+  },
+  "boxes": [
+    {
+      "role": "the cute setup",
+      "x": 0,
+      "y": 0,
+      "w": 1.0,
+      "h": 0.2
+    },
+    {
+      "role": "the extreme thought",
+      "x": 0,
+      "y": 0.8,
+      "w": 1.0,
+      "h": 0.2
+    }
+  ]
+}

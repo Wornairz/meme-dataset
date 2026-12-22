@@ -1,0 +1,30 @@
+{
+  "name": "Yo Dawg, Heard You Like",
+  "aliases": [
+    "xzibit yo dawg",
+    "yo dawg"
+  ],
+  "description": "A smiling man with braids and a long necklace looks directly at the camera.",
+  "usage": "To nest one thing inside another: 'Yo dawg, I heard you like X so I put X in your X'.",
+  "image": {
+    "file": "images/yo-dawg-heard-you-like.jpg",
+    "width": 554,
+    "height": 369
+  },
+  "boxes": [
+    {
+      "role": "yo dawg, I heard you like something",
+      "x": 0,
+      "y": 0,
+      "w": 1.0,
+      "h": 0.2
+    },
+    {
+      "role": "so I put it inside itself",
+      "x": 0,
+      "y": 0.8,
+      "w": 1.0,
+      "h": 0.2
+    }
+  ]
+}

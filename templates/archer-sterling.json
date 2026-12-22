@@ -1,0 +1,30 @@
+{
+  "name": "Archer",
+  "aliases": [
+    "sterling archer",
+    "archer deadpan"
+  ],
+  "description": "A cartoon spy in a suit with a calm, deadpan face stands in an office.",
+  "usage": "To deliver a dry, sarcastic line: the setup above and the deadpan reply below.",
+  "image": {
+    "file": "images/archer-sterling.jpg",
+    "width": 650,
+    "height": 597
+  },
+  "boxes": [
+    {
+      "role": "the setup",
+      "x": 0,
+      "y": 0,
+      "w": 1.0,
+      "h": 0.2
+    },
+    {
+      "role": "the deadpan reply",
+      "x": 0,
+      "y": 0.8,
+      "w": 1.0,
+      "h": 0.2
+    }
+  ]
+}

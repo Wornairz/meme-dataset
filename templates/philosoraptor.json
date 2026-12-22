@@ -1,0 +1,30 @@
+{
+  "name": "Philosoraptor",
+  "aliases": [
+    "philosophy raptor",
+    "thinking dinosaur"
+  ],
+  "description": "A green dinosaur with a hand to its chin appears to be thinking deeply.",
+  "usage": "To pose a mind-bending question or paradox.",
+  "image": {
+    "file": "images/philosoraptor.jpg",
+    "width": 432,
+    "height": 432
+  },
+  "boxes": [
+    {
+      "role": "the premise",
+      "x": 0,
+      "y": 0,
+      "w": 1.0,
+      "h": 0.2
+    },
+    {
+      "role": "the paradoxical question",
+      "x": 0,
+      "y": 0.8,
+      "w": 1.0,
+      "h": 0.2
+    }
+  ]
+}

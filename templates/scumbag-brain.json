@@ -1,0 +1,30 @@
+{
+  "name": "Scumbag Brain",
+  "aliases": [
+    "brain scumbag",
+    "traitor brain"
+  ],
+  "description": "A photo of a human brain against a pale background.",
+  "usage": "To describe how your own mind sabotages you at the worst moment.",
+  "image": {
+    "file": "images/scumbag-brain.png",
+    "width": 600,
+    "height": 421
+  },
+  "boxes": [
+    {
+      "role": "what your brain does",
+      "x": 0,
+      "y": 0,
+      "w": 1.0,
+      "h": 0.2
+    },
+    {
+      "role": "the unhelpful timing",
+      "x": 0,
+      "y": 0.8,
+      "w": 1.0,
+      "h": 0.2
+    }
+  ]
+}
