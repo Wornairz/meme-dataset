@@ -33,6 +33,8 @@
   button:hover:not(:disabled) { border-color: var(--muted); }
   button:disabled { opacity: .55; cursor: default; }
   button.primary { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); font-weight: 600; }
+  button.danger { color: var(--danger); }
+  button.danger.solid { background: var(--danger); border-color: var(--danger); color: var(--panel); font-weight: 600; }
   button.link { border: 0; background: none; padding: 0; color: var(--accent); text-decoration: underline; }
   input[type=text], input[type=search], input[type=password], textarea {
     width: 100%; border: 1px solid var(--line); background: var(--panel); border-radius: 8px; padding: 9px 11px;
@@ -274,6 +276,7 @@
       <button type="submit" form="eForm" class="primary" id="save">Save</button>
       <button type="button" id="cancel">Cancel</button>
       <span class="msg" id="msg" role="status" aria-live="polite"></span>
+      <button type="button" id="eDelete" class="danger" hidden>Delete meme</button>
     </div>
   </section>
 </main>
@@ -307,6 +310,7 @@
         <button id="dNext" aria-label="Next meme" title="Next (→)">→</button>
         <span class="grow"></span>
         <a id="dGh" class="small" target="_blank" rel="noopener">View data on GitHub</a>
+        <button id="dDelete" class="danger">Delete</button>
         <button id="dEdit" class="primary">Edit</button>
       </div>
     </div>
@@ -317,9 +321,9 @@
 <dialog id="tokenDlg" aria-labelledby="tkTitle" style="max-width:520px">
   <form method="dialog" id="tokenForm" style="padding:20px">
     <h2 id="tkTitle" style="margin:0 0 8px;font-size:18px">GitHub token</h2>
-    <p class="small" style="margin-top:0">Reading the memes needs no token. To <b>save</b>, the page opens a pull request, which needs one:
+    <p class="small" style="margin-top:0">Reading the memes needs no token. To <b>save or delete</b>, the page commits to the repository, which needs one:
       <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">create a fine-grained token</a>
-      for the meme-dataset repository only, with <b>Contents</b> and <b>Pull requests</b> read and write permissions.
+      for the meme-dataset repository only, with <b>Contents</b> read and write permission.
       It is kept only in this browser.</p>
     <input id="token" type="password" placeholder="github_pat_…" autocomplete="off" aria-label="GitHub token">
     <div style="display:flex;gap:8px;margin-top:14px;justify-content:flex-end">
@@ -328,6 +332,19 @@
       <button type="submit" class="primary" value="save">Save token</button>
     </div>
   </form>
+</dialog>
+
+<!-- ===== delete confirmation ===== -->
+<dialog id="delDlg" aria-labelledby="delTitle" style="max-width:460px">
+  <div style="padding:20px">
+    <h2 id="delTitle" style="margin:0 0 8px;font-size:18px"></h2>
+    <p class="small" id="delText" style="margin:0"></p>
+    <p class="msg err" id="delMsg" role="alert" style="margin:10px 0 0"></p>
+    <div style="display:flex;gap:8px;margin-top:16px;justify-content:flex-end">
+      <button type="button" id="delCancel">Cancel</button>
+      <button type="button" id="delOk" class="danger solid">Delete</button>
+    </div>
+  </div>
 </dialog>
 
 <div id="toast" role="status" hidden></div>
@@ -459,12 +476,19 @@ const github = {
       let d = data[sha];
       if (!d) {
         const res = await fetch(fileUrl(`templates/${slug}.json`));
-        if (!res.ok) { done++; return; }
-        const bytes = new Uint8Array(await res.arrayBuffer());
-        d = JSON.parse(new TextDecoder().decode(bytes));
-        // keep it only if it is exactly the version listed (a CDN can lag behind)
+        let bytes = res.ok ? new Uint8Array(await res.arrayBuffer()) : null;
+        // the CDN can lag a few minutes behind a commit: then ask the API for the exact version
         let same = false;
-        try { same = (await gitBlobSha(bytes)) === sha; } catch {}
+        try { same = !!bytes && (await gitBlobSha(bytes)) === sha; } catch {}
+        if (!same && crypto.subtle) {
+          try {
+            const blob = await gh(`/repos/${REPO}/git/blobs/${sha}`);
+            bytes = Uint8Array.from(atob(blob.content.replace(/\s/g, '')), c => c.charCodeAt(0));
+            same = true;
+          } catch {}
+        }
+        if (!bytes) { done++; return; }
+        d = JSON.parse(new TextDecoder().decode(bytes));
         if (same) fresh[sha] = d;
       } else fresh[sha] = d;
       out.push({ slug, ...d });
@@ -473,34 +497,63 @@ const github = {
     store.set('memeCache', JSON.stringify({ list, data: fresh }));
     return out;
   },
-  imageUrl: async m => fileUrl(m.image.file),
+  // images saved in this visit are shown from memory until the CDN catches up
+  imageUrl: async m => blobUrls.get(m.slug) || fileUrl(m.image.file),
 
-  // opens a pull request: the author is whoever owns the token
   async save({ slug, data, file, oldImage, isNew }) {
-    if (!token()) throw Object.assign(new Error('Add your GitHub token first.'), { needToken: true });
-    const user = await gh('/user');
-    const author = { name: user.name || user.login, email: `${user.id}+${user.login}@users.noreply.github.com` };
-    const repo = `/repos/${REPO}`;
-    const head = (await gh(`${repo}/git/ref/heads/${BASE}`)).object.sha;
-    const baseTree = (await gh(`${repo}/git/commits/${head}`)).tree.sha;
-    const entry = (path, extra) => ({ path, mode: '100644', type: 'blob', ...extra });
-    const tree = [entry(`templates/${slug}.json`, { content: JSON.stringify(data, null, 2) + '\n' })];
-    if (file) {
-      const blob = await gh(`${repo}/git/blobs`, { body: { content: await toBase64(file), encoding: 'base64' } });
-      tree.push(entry(data.image.file, { sha: blob.sha }));
-      if (oldImage && oldImage !== data.image.file) tree.push(entry(oldImage, { sha: null }));
-    }
-    const newTree = await gh(`${repo}/git/trees`, { body: { base_tree: baseTree, tree } });
-    const message = `${isNew ? 'Add' : 'Edit'} meme ${data.name}`;
-    const commit = await gh(`${repo}/git/commits`, { body: { message, tree: newTree.sha, parents: [head], author, committer: author } });
-    const branch = `meme/${slug}-${Date.now()}`;
-    await gh(`${repo}/git/refs`, { body: { ref: `refs/heads/${branch}`, sha: commit.sha } });
-    const pr = await gh(`${repo}/pulls`, { body: { title: message, head: branch, base: BASE, body: 'Opened from the meme form.' } });
-    return { url: pr.html_url, kind: 'pr' };
+    let blob;
+    if (file) blob = await gh(`/repos/${REPO}/git/blobs`, { body: { content: await toBase64(file), encoding: 'base64' } });
+    await commitToBase(`${isNew ? 'Add' : 'Edit'} meme ${data.name}`, async () => {
+      const tree = [treeEntry(`templates/${slug}.json`, { content: JSON.stringify(data, null, 2) + '\n' })];
+      if (blob) {
+        tree.push(treeEntry(data.image.file, { sha: blob.sha }));
+        if (oldImage && oldImage !== data.image.file) tree.push(treeEntry(oldImage, { sha: null }));
+      }
+      return tree;
+    });
+    if (file) setBlobUrl(slug, URL.createObjectURL(file));
+  },
+  async remove(m, keepImage) {
+    await commitToBase(`Delete meme ${m.name}`, async head => {
+      // only delete what is still there, so that a second delete is harmless
+      const { tree } = await gh(`/repos/${REPO}/git/trees/${head}?recursive=1`);
+      const there = new Set(tree.map(f => f.path));
+      return [`templates/${m.slug}.json`, !keepImage && m.image.file]
+        .filter(p => p && there.has(p)).map(p => treeEntry(p, { sha: null }));
+    });
+    setBlobUrl(m.slug, null);
   },
 };
 
+const treeEntry = (path, extra) => ({ path, mode: '100644', type: 'blob', ...extra });
+
+// one commit on the base branch, authored by whoever owns the token; retried if the branch moved meanwhile
+async function commitToBase(message, buildTree) {
+  if (!token()) throw new Error('Add your GitHub token first.');
+  const user = await gh('/user');
+  const author = { name: user.name || user.login, email: `${user.id}+${user.login}@users.noreply.github.com` };
+  const repo = `/repos/${REPO}`;
+  for (let attempt = 1; ; attempt++) {
+    const head = (await gh(`${repo}/git/ref/heads/${BASE}`)).object.sha;
+    const baseTree = (await gh(`${repo}/git/commits/${head}`)).tree.sha;
+    const tree = await buildTree(head);
+    if (!tree.length) return;
+    const newTree = await gh(`${repo}/git/trees`, { body: { base_tree: baseTree, tree } });
+    const commit = await gh(`${repo}/git/commits`, { body: { message, tree: newTree.sha, parents: [head], author, committer: author } });
+    try {
+      await gh(`${repo}/git/refs/heads/${BASE}`, { method: 'PATCH', body: { sha: commit.sha } });
+      return;
+    } catch (e) {
+      if (e.status !== 422 || attempt === 3) throw e;
+    }
+  }
+}
+
 const blobUrls = new Map();
+function setBlobUrl(slug, url) {
+  if (blobUrls.has(slug)) URL.revokeObjectURL(blobUrls.get(slug));
+  url ? blobUrls.set(slug, url) : blobUrls.delete(slug);
+}
 const local = {
   async load(progress) {
     const tdir = await S.root.getDirectoryHandle('templates');
@@ -536,8 +589,17 @@ const local = {
       if (oldImage && oldImage !== data.image.file) await idir.removeEntry(oldImage.split('/').pop()).catch(() => {});
     }
     await write(tdir, `${slug}.json`, JSON.stringify(data, null, 2) + '\n');
-    if (blobUrls.has(slug)) { URL.revokeObjectURL(blobUrls.get(slug)); blobUrls.delete(slug); }
-    return { kind: 'folder' };
+    setBlobUrl(slug, null);
+  },
+  async remove(m, keepImage) {
+    const gone = e => { if (e.name !== 'NotFoundError') throw e; };
+    const tdir = await S.root.getDirectoryHandle('templates');
+    await tdir.removeEntry(`${m.slug}.json`).catch(gone);
+    if (!keepImage) {
+      try { await (await S.root.getDirectoryHandle('images')).removeEntry(m.image.file.split('/').pop()); }
+      catch (e) { gone(e); }
+    }
+    setBlobUrl(m.slug, null);
   },
 };
 const source = () => S.mode === 'local' ? local : github;
@@ -774,7 +836,7 @@ function renderSource() {
     btn.textContent = S.root ? 'Change folder' : 'Choose folder';
     btn.onclick = chooseFolder;
   } else {
-    info.textContent = token() ? 'Reading from GitHub. Saving opens a pull request.' : 'Reading from GitHub. Saving opens a pull request and needs a token.';
+    info.textContent = token() ? 'Reading from GitHub. Saving commits to main.' : 'Reading from GitHub. Saving commits to main and needs a token.';
     btn.textContent = token() ? 'Change token' : 'Add token';
     btn.onclick = () => askToken();
   }
@@ -847,7 +909,7 @@ function step(delta) {
 const E = { slug: null, loaded: null, file: null, blobUrl: null, boxes: [], aliases: [], drag: null };
 
 function updateSaveLabel() {
-  $('save').textContent = S.mode === 'local' ? 'Save to folder' : 'Open pull request';
+  $('save').textContent = S.mode === 'local' ? 'Save to folder' : 'Save to GitHub';
 }
 
 function setMsg(text, kind, link) {
@@ -930,6 +992,7 @@ function resetEditor(m) {
   $('drop').hidden = !!m;
   for (const e of document.querySelectorAll('#eForm [aria-invalid]')) e.removeAttribute('aria-invalid');
   setMsg('');
+  $('eDelete').hidden = !m;
   renderAliases();
   updateSlugLine();
   updateSaveLabel();
@@ -1050,33 +1113,78 @@ function collect() {
   return { slug, data: { name, aliases: [...E.aliases], description, usage, image, layout } };
 }
 
+// make sure the current mode can write; call it first thing after a click (the browser asks for one)
+async function canWrite() {
+  if (S.mode !== 'local') return !!token() || askToken();
+  if (!S.root) {
+    try { await pickFolder(); } catch (e) { if (e.name === 'AbortError') return false; throw e; }
+  } else if ((await S.root.queryPermission({ mode: 'readwrite' })) !== 'granted' && (await S.root.requestPermission({ mode: 'readwrite' })) !== 'granted') {
+    throw new Error('Access to the folder was not given.');
+  }
+  return true;
+}
+
+// show the new state without loading everything again
+function refresh(list) {
+  for (const m of S.memes) io.unobserve(m._img);
+  setMemes(list);
+  if (S.mode === 'github') {
+    let cache = {};
+    try { cache = JSON.parse(store.get('memeCache') || '{}'); } catch {}
+    // the saved file list is now stale: drop it so it is never used as a fallback
+    store.set('memeCache', JSON.stringify({ data: cache.data }));
+  }
+  applyFilter();
+}
+
 async function save() {
   const { slug, data } = collect();
   const isNew = !E.slug;
-  if (S.mode === 'local') {
-    // the folder picker needs the click that started this save
-    if (!S.root) { try { await pickFolder(); } catch (e) { if (e.name === 'AbortError') return; throw e; } }
-    else if ((await S.root.queryPermission({ mode: 'readwrite' })) !== 'granted' && (await S.root.requestPermission({ mode: 'readwrite' })) !== 'granted') {
-      fail('Access to the folder was not given.');
-    }
-  } else if (!token()) {
-    if (!(await askToken())) return;
-  }
+  if (!(await canWrite())) return;
   setMsg('Saving…');
-  const result = await source().save({ slug, data, file: E.file, oldImage: E.loaded?.image.file, isNew });
-  if (result.kind === 'pr') {
-    setMsg('Pull request opened. The meme will show up here once it is merged.', 'ok', { href: result.url, text: 'Open it' });
-    return;
-  }
-  // local: reflect the change right away
-  const meme = { slug, ...data };
-  const rest = S.memes.filter(m => m.slug !== slug);
-  const old = S.bySlug.get(slug);
-  if (old) io.unobserve(old._img);
-  setMemes([...rest, meme]);
-  applyFilter();
+  await source().save({ slug, data, file: E.file, oldImage: E.loaded?.image.file, isNew });
+  refresh([...S.memes.filter(m => m.slug !== slug), { slug, ...data }]);
+  setMsg('Saved.', 'ok');
   location.hash = `meme/${encodeURIComponent(slug)}`;
-  toast(`Saved templates/${slug}.json${E.file ? ` and ${data.image.file}` : ''} in ${S.root.name || 'the folder'}. Commit it with git when you are ready.`, null, null, 9000);
+  toast(S.mode === 'local'
+    ? `Saved templates/${slug}.json${E.file ? ` and ${data.image.file}` : ''} in ${S.root.name || 'the folder'}. Commit it with git when you are ready.`
+    : `Saved “${data.name}” to GitHub. The published page updates in a minute or two.`, null, null, 9000);
+}
+
+/* ================================================================== delete */
+function askDelete(slug) {
+  const m = S.bySlug.get(slug);
+  if (!m) return;
+  const keepImage = S.memes.some(o => o !== m && o.image.file === m.image.file);
+  const files = `templates/${m.slug}.json${keepImage ? '' : ` and ${m.image.file}`}`;
+  const dlg = $('delDlg');
+  $('delTitle').textContent = `Delete “${m.name}”?`;
+  $('delText').textContent = S.mode === 'local'
+    ? `This removes ${files} from your folder. Until you commit, git can bring them back.`
+    : `This commits the removal of ${files} to GitHub. It stays in the git history.`;
+  $('delMsg').textContent = '';
+  const busy = v => { $('delOk').disabled = $('delCancel').disabled = v; };
+  busy(false);
+  $('delCancel').onclick = () => dlg.close();
+  dlg.oncancel = e => { if ($('delOk').disabled) e.preventDefault(); };
+  $('delOk').onclick = async () => {
+    busy(true);
+    try {
+      if (!(await canWrite())) return busy(false);
+      await source().remove(m, keepImage);
+    } catch (e) {
+      $('delMsg').textContent = e.name === 'NotAllowedError' ? 'The browser did not allow writing to the folder.' : e.message;
+      return busy(false);
+    }
+    dlg.close();
+    if ($('detail').open) $('detail').close();
+    E.slug = E.loaded = E.file = null;
+    history.replaceState(null, '', location.pathname + location.search);
+    route();
+    refresh(S.memes.filter(o => o.slug !== m.slug));
+    toast(S.mode === 'local' ? `Deleted ${files}. Commit it with git when you are ready.` : `Deleted “${m.name}” from GitHub.`, null, null, 9000);
+  };
+  dlg.showModal();
 }
 
 /* ================================================================== token dialog */
@@ -1135,7 +1243,7 @@ $('q').addEventListener('input', () => {
 document.addEventListener('keydown', e => {
   const typing = /^(INPUT|TEXTAREA|SELECT)$/.test(document.activeElement?.tagName);
   if (e.key === '/' && !typing && !$('detail').open && S.view === 'browse') { e.preventDefault(); $('q').focus(); $('q').select(); }
-  if ($('detail').open && !typing && (e.key === 'ArrowLeft' || e.key === 'ArrowRight')) step(e.key === 'ArrowLeft' ? -1 : 1);
+  if ($('detail').open && !$('delDlg').open && !typing && (e.key === 'ArrowLeft' || e.key === 'ArrowRight')) step(e.key === 'ArrowLeft' ? -1 : 1);
 });
 for (const c of document.querySelectorAll('.chip[data-filter]')) c.onclick = () => { S.filter = c.dataset.filter; syncChips(); applyFilter(); };
 for (const r of document.querySelectorAll('input[name=mode]')) r.onchange = () => setMode(r.value);
@@ -1156,6 +1264,8 @@ $('dPrev').onclick = () => step(-1);
 $('dNext').onclick = () => step(1);
 $('dShow').onchange = () => { $('dOv').hidden = !$('dShow').checked; };
 $('dEdit').onclick = () => { location.hash = `edit/${encodeURIComponent(current)}`; };
+$('dDelete').onclick = () => askDelete(current);
+$('eDelete').onclick = () => askDelete(E.slug);
 
 $('name').addEventListener('input', updateSlugLine);
 $('aliasIn').addEventListener('keydown', e => {

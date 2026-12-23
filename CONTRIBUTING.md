@@ -5,9 +5,9 @@
 The [meme page](https://wornairz.github.io/meme-dataset/) lets you browse and search every meme, and add or edit one. It has two modes:
 
 - **This computer** (Chrome, Edge or another Chromium browser): open `index.html` from your clone, choose the repository folder once, and saving writes `templates/<name>.json` and the image straight into it. Commit them with git afterwards. No token needed.
-- **GitHub**: the default on the published page. Reading needs nothing; saving opens a pull request, which needs a [GitHub token](https://github.com/settings/personal-access-tokens/new) limited to this repository, with **Contents** and **Pull requests** read and write permissions. It is stored only in your browser.
+- **GitHub**: the default on the published page. Reading needs nothing; saving commits to `main`, which needs write access and a [GitHub token](https://github.com/settings/personal-access-tokens/new) limited to this repository, with **Contents** read and write permission. The token is stored only in your browser.
 
-To add a meme, press "Add a meme", drop the image, fill in the fields and say where the text goes. To edit one, open it and press "Edit".
+To add a meme, press "Add a meme", drop the image, fill in the fields and say where the text goes. To edit or remove one, open it and press "Edit" or "Delete".
 
 If you don't have write access to the repository, fork it, use the page in "This computer" mode on your fork (or edit the files by hand) and open a pull request.
 
