@@ -5,28 +5,28 @@
     "drakeposting",
     "drake hotline bling"
   ],
-  "description": "Drake in two panels: in the top one he turns away and raises his hand to refuse, in the bottom one he points and smiles with approval.",
+  "description": "Drake in two panels: in the top one he turns away and raises his hand to refuse, in the bottom one he points and smiles with approval. The right half of the image is blank for text.",
   "usage": "To say you prefer one thing over another: the rejected option on top, the chosen one at the bottom.",
   "image": {
     "file": "images/drake-yes-no.png",
-    "width": 446,
+    "width": 892,
     "height": 698
   },
   "layout": {
     "boxes": [
       {
         "role": "the rejected option",
-        "x": 0,
-        "y": 0,
-        "w": 1,
-        "h": 0.2
+        "x": 0.52,
+        "y": 0.02,
+        "w": 0.46,
+        "h": 0.46
       },
       {
         "role": "the preferred option",
-        "x": 0,
-        "y": 0.8,
-        "w": 1,
-        "h": 0.2
+        "x": 0.52,
+        "y": 0.52,
+        "w": 0.46,
+        "h": 0.46
       }
     ]
   }

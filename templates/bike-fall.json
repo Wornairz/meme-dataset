@@ -16,10 +16,10 @@
     "boxes": [
       {
         "role": "the cyclist (the person)",
-        "x": 0.05,
-        "y": 0.02,
-        "w": 0.9,
-        "h": 0.09
+        "x": 0.45,
+        "y": 0.03,
+        "w": 0.47,
+        "h": 0.1
       },
       {
         "role": "the stick they put in their own wheel",
