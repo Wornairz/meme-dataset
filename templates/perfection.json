@@ -15,10 +15,10 @@
     "boxes": [
       {
         "role": "the first option",
-        "x": 0,
-        "y": 0,
-        "w": 0.5,
-        "h": 0.333
+        "x": 0.015,
+        "y": 0.012,
+        "w": 0.47,
+        "h": 0.309
       },
       {
         "role": "the reaction to it",
@@ -29,10 +29,10 @@
       },
       {
         "role": "the second option",
-        "x": 0,
-        "y": 0.333,
-        "w": 0.5,
-        "h": 0.333
+        "x": 0.015,
+        "y": 0.345,
+        "w": 0.47,
+        "h": 0.309
       },
       {
         "role": "the reaction to it",
@@ -43,10 +43,10 @@
       },
       {
         "role": "the third option",
-        "x": 0,
-        "y": 0.666,
-        "w": 0.5,
-        "h": 0.333
+        "x": 0.015,
+        "y": 0.678,
+        "w": 0.47,
+        "h": 0.309
       },
       {
         "role": "the final verdict",

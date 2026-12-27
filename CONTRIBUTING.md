@@ -47,6 +47,7 @@ Each meme has two files with the same name, lowercase with hyphens: `templates/<
 
 - They are listed in reading order. `x` and `y` are the top left corner, `w` and `h` the size, all as fractions of the image (0 to 1).
 - `role` says what to write there.
+- `angle` (optional) tilts the box around its center, in degrees, counterclockwise: use it for text on a tilted sign or sheet. Keep the box inside the surface the text is written on.
 
 ## Pictures
 

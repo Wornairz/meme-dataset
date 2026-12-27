@@ -36,7 +36,7 @@
   button.danger { color: var(--danger); }
   button.danger.solid { background: var(--danger); border-color: var(--danger); color: var(--panel); font-weight: 600; }
   button.link { border: 0; background: none; padding: 0; color: var(--accent); text-decoration: underline; }
-  input[type=text], input[type=search], input[type=password], textarea {
+  input[type=text], input[type=search], input[type=password], input[type=number], textarea {
     width: 100%; border: 1px solid var(--line); background: var(--panel); border-radius: 8px; padding: 9px 11px;
   }
   textarea { resize: vertical; }
@@ -162,6 +162,7 @@
   .box.pic.hl, .obox.pic.hl { background: rgba(22,163,74,.45); }
   .box.pic b, .box.pic i, .obox.pic b, .boxrow.pic b, .layoutlist .tag.pic { background: #16a34a; color: #fff; }
   .boxrow select { flex: none; }
+  .boxrow input[type=number] { flex: none; width: 5em; }
   .drawseg { display: flex; flex-wrap: wrap; gap: 4px 12px; border: 0; padding: 0; margin: 0; font-size: 13px; }
   .slugline { font-size: 13px; color: var(--muted); margin-top: 4px; }
   .slugline.bad { color: var(--danger); }
@@ -880,7 +881,7 @@ function overlay(container, layout, pictures) {
     if (bands.bottom) container.append(el('div', { class: 'oband bottom', text: 'Bottom text' }));
   }
   (layout.boxes || []).forEach((b, i) => {
-    const o = el('div', { class: 'obox', style: `left:${b.x * 100}%;top:${b.y * 100}%;width:${b.w * 100}%;height:${b.h * 100}%` }, el('b', { text: i + 1 }));
+    const o = el('div', { class: 'obox', style: placeStyle(b) }, el('b', { text: i + 1 }));
     rows.push(o);
     container.append(o);
   });
@@ -926,7 +927,8 @@ async function openDetail(slug) {
   }
   (m.layout.boxes || []).forEach((b, i) => {
     const li = el('li', {}, el('span', { class: 'tag', text: i + 1 }), b.role,
-      el('code', { text: `x ${b.x} · y ${b.y} · ${b.w} × ${b.h}`, title: 'Left, top, width, height as fractions of the image' }));
+      el('code', { text: `x ${b.x} · y ${b.y} · ${b.w} × ${b.h}${b.angle ? ` · ${b.angle}°` : ''}`,
+        title: 'Left, top, width, height as fractions of the image, and tilt' }));
     const on = v => { li.classList.toggle('hl', v); boxEls[i].classList.toggle('hl', v); };
     li.onmouseenter = () => on(true); li.onmouseleave = () => on(false);
     boxEls[i].parentElement.style.pointerEvents = 'none';
@@ -1079,7 +1081,7 @@ function drawRows() {
   const noImage = $('eImgWrap').hidden;
   $('boxHelp').textContent = noImage
     ? 'Add the image first, then draw the boxes on it.'
-    : 'Drag on the image to draw a box, in reading order. Drag a box to move it, or its corner to resize it.';
+    : 'Drag on the image to draw a box, in reading order. Drag a box to move it, or its corner to resize it. If it sits on a tilted surface, set its tilt in degrees.';
   $('picHelp').textContent = noImage
     ? 'Add the image first, then draw on it.'
     : 'Draw around a face from forehead to chin, or where an object should stand. Give the same name to the same person in different panels.';
@@ -1094,7 +1096,16 @@ function drawRows() {
     role.onblur = node.onmouseleave = () => on(false);
     return node;
   };
-  $('rows').replaceChildren(...E.boxes.map((b, i) => row('boxes', b, i, i + 1, 'What goes here, e.g. the rejected option')));
+  $('rows').replaceChildren(...E.boxes.map((b, i) => {
+    const tilt = el('input', { type: 'number', min: -180, max: 180, step: 1, value: b.angle || 0,
+      title: 'Tilt in degrees, counterclockwise', 'aria-label': `Tilt of box ${i + 1}, degrees counterclockwise` });
+    tilt.oninput = () => {
+      b.angle = Number(tilt.value) || 0;
+      const node = ov.querySelector(`.box[data-set="boxes"][data-i="${i}"]`);
+      if (node) node.style.transform = `rotate(${-b.angle}deg)`;
+    };
+    return row('boxes', b, i, i + 1, 'What goes here, e.g. the rejected option', tilt, el('span', { text: '°' }));
+  }));
   $('picRows').replaceChildren(...E.pics.map((p, i) => {
     const kind = el('select', { 'aria-label': 'Kind of place' },
       el('option', { value: 'face', text: 'face' }), el('option', { value: 'object', text: 'object' }));
@@ -1188,9 +1199,9 @@ function collect() {
   }
   if ($('useBoxes').checked) {
     if (!E.boxes.length) fail('Draw at least one box on the image.', $('useBoxes'));
-    const empty = [...$('rows').querySelectorAll('input')].find((_, i) => !E.boxes[i].role.trim());
+    const empty = [...$('rows').querySelectorAll('input[type=text]')].find((_, i) => !E.boxes[i].role.trim());
     if (empty) fail('Say what goes in every box.', empty);
-    layout.boxes = E.boxes.map(b => ({ role: b.role.trim(), x: b.x, y: b.y, w: b.w, h: b.h }));
+    layout.boxes = E.boxes.map(b => ({ role: b.role.trim(), x: b.x, y: b.y, w: b.w, h: b.h, ...(b.angle && { angle: b.angle }) }));
   }
   if (!Object.keys(layout).length) fail('Choose where the text goes: top and bottom, boxes, or both.', $('useTtbt'));
   const img = $('eImg');
