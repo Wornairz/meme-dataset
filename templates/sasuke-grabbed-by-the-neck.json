@@ -1,0 +1,21 @@
+{
+  "name": "Sasuke Grabbed by the Neck",
+  "aliases": [
+    "sasuke choke",
+    "you're weak sasuke",
+    "you lack hatred",
+    "itachi choking sasuke"
+  ],
+  "description": "Anime scene from Naruto: Sasuke, head hanging and beaten, is held by the neck by a hand reaching in from the right. Whoever is holding him is out of the frame.",
+  "usage": "To have someone put Sasuke in his place: that person's picture goes beside this one, on the right, as the one holding him, with their line as a caption above, often a twist on 'you're weak, you lack...'.",
+  "image": {
+    "file": "images/sasuke-grabbed-by-the-neck.jpg",
+    "width": 325,
+    "height": 321
+  },
+  "layout": {
+    "ttbt": {
+      "top": "what is said to Sasuke"
+    }
+  }
+}
