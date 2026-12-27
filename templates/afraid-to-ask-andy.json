@@ -16,5 +16,19 @@
       "top": "the introduction to the question",
       "bottom": "the embarrassing question"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "Andy",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.283,
+          "y": 0.176,
+          "w": 0.208,
+          "h": 0.284
+        }
+      ]
+    }
+  ]
 }

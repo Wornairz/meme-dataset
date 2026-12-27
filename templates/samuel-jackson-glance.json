@@ -16,5 +16,20 @@
       "top": "the statement",
       "bottom": "the glare"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "the man",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.195,
+          "y": 0.007,
+          "w": 0.434,
+          "h": 0.902,
+          "angle": 11
+        }
+      ]
+    }
+  ]
 }

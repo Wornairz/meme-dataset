@@ -16,5 +16,19 @@
       "top": "the mainstream thing",
       "bottom": "the hipster judgment"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "the cat's head",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.353,
+          "y": 0.391,
+          "w": 0.349,
+          "h": 0.387
+        }
+      ]
+    }
+  ]
 }

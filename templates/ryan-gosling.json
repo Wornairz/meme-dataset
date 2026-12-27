@@ -16,5 +16,19 @@
       "top": "the setup",
       "bottom": "the punchline"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "Ryan Gosling",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.31,
+          "y": 0.128,
+          "w": 0.396,
+          "h": 0.39
+        }
+      ]
+    }
+  ]
 }

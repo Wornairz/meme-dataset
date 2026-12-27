@@ -36,5 +36,43 @@
         "h": 0.35
       }
     ]
-  }
+  },
+  "pictures": [
+    {
+      "role": "the boyfriend",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.499,
+          "y": 0.189,
+          "w": 0.088,
+          "h": 0.168
+        }
+      ]
+    },
+    {
+      "role": "the girlfriend",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.77,
+          "y": 0.316,
+          "w": 0.069,
+          "h": 0.15
+        }
+      ]
+    },
+    {
+      "role": "the woman in red",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.218,
+          "y": 0.26,
+          "w": 0.118,
+          "h": 0.241
+        }
+      ]
+    }
+  ]
 }

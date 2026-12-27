@@ -16,5 +16,19 @@
       "top": "the strange realization",
       "bottom": "the stunned question"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "Keanu",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.271,
+          "y": 0.17,
+          "w": 0.517,
+          "h": 0.692
+        }
+      ]
+    }
+  ]
 }

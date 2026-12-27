@@ -16,5 +16,19 @@
       "top": "the situation",
       "bottom": "the smug reaction"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "Peter Parker",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.239,
+          "y": 0.086,
+          "w": 0.442,
+          "h": 0.761
+        }
+      ]
+    }
+  ]
 }

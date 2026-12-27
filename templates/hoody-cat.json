@@ -16,5 +16,19 @@
       "top": "the setup",
       "bottom": "the punchline"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "the cat's head",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.478,
+          "y": 0.256,
+          "w": 0.149,
+          "h": 0.225
+        }
+      ]
+    }
+  ]
 }

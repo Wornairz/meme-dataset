@@ -16,5 +16,19 @@
       "top": "the topic",
       "bottom": "the critic's verdict"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "the critic",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.385,
+          "y": 0.136,
+          "w": 0.203,
+          "h": 0.278
+        }
+      ]
+    }
+  ]
 }

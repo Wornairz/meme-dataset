@@ -16,5 +16,19 @@
       "top": "the provocation",
       "bottom": "the roaring answer"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "Leonidas",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.496,
+          "y": 0.152,
+          "w": 0.145,
+          "h": 0.384
+        }
+      ]
+    }
+  ]
 }

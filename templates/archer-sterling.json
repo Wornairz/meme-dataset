@@ -16,5 +16,19 @@
       "top": "the setup",
       "bottom": "the deadpan reply"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "Archer",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.316,
+          "y": 0.211,
+          "w": 0.377,
+          "h": 0.534
+        }
+      ]
+    }
+  ]
 }

@@ -17,5 +17,19 @@
       "top": "what everyone gets",
       "bottom": "the final giveaway"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "Oprah",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.458,
+          "y": 0.237,
+          "w": 0.114,
+          "h": 0.194
+        }
+      ]
+    }
+  ]
 }

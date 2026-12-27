@@ -16,5 +16,19 @@
       "top": "the setup",
       "bottom": "the punchline"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "the Joker",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.396,
+          "y": 0.301,
+          "w": 0.105,
+          "h": 0.161
+        }
+      ]
+    }
+  ]
 }

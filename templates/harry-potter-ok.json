@@ -16,5 +16,19 @@
       "top": "what happened",
       "bottom": "the resigned reply"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "the face",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.344,
+          "y": 0.283,
+          "w": 0.232,
+          "h": 0.293
+        }
+      ]
+    }
+  ]
 }

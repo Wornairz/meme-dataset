@@ -17,5 +17,19 @@
       "top": "the joke or statement",
       "bottom": "the laughing reaction"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "the man laughing",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.542,
+          "y": 0.14,
+          "w": 0.205,
+          "h": 0.447
+        }
+      ]
+    }
+  ]
 }

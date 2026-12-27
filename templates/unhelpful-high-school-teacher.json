@@ -16,5 +16,19 @@
       "top": "the student's question",
       "bottom": "the unhelpful answer"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "the teacher",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.286,
+          "y": 0.186,
+          "w": 0.192,
+          "h": 0.364
+        }
+      ]
+    }
+  ]
 }

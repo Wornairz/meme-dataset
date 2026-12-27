@@ -16,5 +16,19 @@
       "top": "the question or popular belief",
       "bottom": "the stern correction"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "Dwight",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.361,
+          "y": 0.198,
+          "w": 0.304,
+          "h": 0.613
+        }
+      ]
+    }
+  ]
 }

@@ -16,5 +16,19 @@
       "top": "the sudden event",
       "bottom": "the panicked reaction"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "the man",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.362,
+          "y": 0.111,
+          "w": 0.252,
+          "h": 0.694
+        }
+      ]
+    }
+  ]
 }

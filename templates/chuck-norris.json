@@ -16,5 +16,19 @@
       "top": "the setup",
       "bottom": "the exaggerated fact"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "Chuck Norris",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.291,
+          "y": 0.174,
+          "w": 0.379,
+          "h": 0.471
+        }
+      ]
+    }
+  ]
 }

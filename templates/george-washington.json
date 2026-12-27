@@ -16,5 +16,19 @@
       "top": "the setup",
       "bottom": "the historical quote"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "George Washington",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.38,
+          "y": 0.197,
+          "w": 0.235,
+          "h": 0.276
+        }
+      ]
+    }
+  ]
 }

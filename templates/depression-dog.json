@@ -16,5 +16,19 @@
       "top": "the setup",
       "bottom": "the punchline"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "the dog's head",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.32,
+          "y": 0.309,
+          "w": 0.369,
+          "h": 0.591
+        }
+      ]
+    }
+  ]
 }

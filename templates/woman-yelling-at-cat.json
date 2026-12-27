@@ -29,5 +29,43 @@
         "h": 0.19
       }
     ]
-  }
+  },
+  "pictures": [
+    {
+      "role": "the yelling woman",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.129,
+          "y": 0.391,
+          "w": 0.153,
+          "h": 0.335
+        }
+      ]
+    },
+    {
+      "role": "the friend holding her",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.325,
+          "y": 0.309,
+          "w": 0.136,
+          "h": 0.293
+        }
+      ]
+    },
+    {
+      "role": "the cat",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.703,
+          "y": 0.508,
+          "w": 0.099,
+          "h": 0.171
+        }
+      ]
+    }
+  ]
 }

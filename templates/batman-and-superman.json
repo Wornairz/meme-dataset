@@ -16,5 +16,19 @@
       "top": "the first character's line",
       "bottom": "the second character's reply"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "Superman",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.376,
+          "y": 0.256,
+          "w": 0.112,
+          "h": 0.195
+        }
+      ]
+    }
+  ]
 }

@@ -16,5 +16,19 @@
       "top": "the sight",
       "bottom": "the horrified reaction"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "the man",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.133,
+          "y": 0.0,
+          "w": 0.614,
+          "h": 1.0
+        }
+      ]
+    }
+  ]
 }

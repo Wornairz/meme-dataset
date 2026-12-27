@@ -16,5 +16,19 @@
       "top": "the problem",
       "bottom": "the extreme survival tip"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "Bear Grylls",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.358,
+          "y": 0.128,
+          "w": 0.316,
+          "h": 0.42
+        }
+      ]
+    }
+  ]
 }

@@ -16,5 +16,19 @@
       "top": "what the grandma is confused by",
       "bottom": "her baffled reaction"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "the grandma",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.453,
+          "y": 0.216,
+          "w": 0.276,
+          "h": 0.482
+        }
+      ]
+    }
+  ]
 }

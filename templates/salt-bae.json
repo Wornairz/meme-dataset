@@ -16,5 +16,20 @@
       "top": "what he is seasoning",
       "bottom": "the flourish"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "the chef",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.327,
+          "y": 0.217,
+          "w": 0.2,
+          "h": 0.253,
+          "angle": -20
+        }
+      ]
+    }
+  ]
 }

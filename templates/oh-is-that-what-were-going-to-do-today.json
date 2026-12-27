@@ -16,5 +16,19 @@
       "top": "the bait",
       "bottom": "the sarcastic reply"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "the man",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.447,
+          "y": 0.202,
+          "w": 0.234,
+          "h": 0.366
+        }
+      ]
+    }
+  ]
 }

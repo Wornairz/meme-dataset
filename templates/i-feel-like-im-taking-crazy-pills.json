@@ -16,5 +16,19 @@
       "top": "the obvious thing nobody sees",
       "bottom": "the shouted reaction"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "Mugatu",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.418,
+          "y": 0.348,
+          "w": 0.197,
+          "h": 0.419
+        }
+      ]
+    }
+  ]
 }

@@ -16,5 +16,20 @@
       "top": "the science setup",
       "bottom": "the nerdy punchline"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "the cat's head",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.407,
+          "y": 0.285,
+          "w": 0.155,
+          "h": 0.206,
+          "angle": -13
+        }
+      ]
+    }
+  ]
 }

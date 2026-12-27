@@ -16,5 +16,19 @@
       "top": "the setup",
       "bottom": "the punchline"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "Snape",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.369,
+          "y": 0.161,
+          "w": 0.181,
+          "h": 0.362
+        }
+      ]
+    }
+  ]
 }

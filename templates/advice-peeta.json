@@ -16,5 +16,19 @@
       "top": "the situation",
       "bottom": "the advice"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "Peeta",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.349,
+          "y": 0.366,
+          "w": 0.282,
+          "h": 0.362
+        }
+      ]
+    }
+  ]
 }

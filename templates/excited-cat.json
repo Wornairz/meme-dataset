@@ -16,5 +16,19 @@
       "top": "the good news",
       "bottom": "the excited reaction"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "the cat's head",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.248,
+          "y": 0.069,
+          "w": 0.656,
+          "h": 0.921
+        }
+      ]
+    }
+  ]
 }

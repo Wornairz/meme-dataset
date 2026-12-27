@@ -16,5 +16,19 @@
       "top": "the request",
       "bottom": "the plea"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "the cat's head",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.37,
+          "y": 0.125,
+          "w": 0.546,
+          "h": 0.875
+        }
+      ]
+    }
+  ]
 }

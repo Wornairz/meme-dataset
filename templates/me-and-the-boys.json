@@ -16,5 +16,55 @@
       "top": "me and the boys",
       "bottom": "what we do"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "the first from the left",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.06,
+          "y": 0.66,
+          "w": 0.17,
+          "h": 0.3
+        }
+      ]
+    },
+    {
+      "role": "the second from the left",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.27,
+          "y": 0.45,
+          "w": 0.14,
+          "h": 0.24
+        }
+      ]
+    },
+    {
+      "role": "the third from the left",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.53,
+          "y": 0.4,
+          "w": 0.15,
+          "h": 0.3
+        }
+      ]
+    },
+    {
+      "role": "the fourth from the left",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.73,
+          "y": 0.45,
+          "w": 0.15,
+          "h": 0.26
+        }
+      ]
+    }
+  ]
 }

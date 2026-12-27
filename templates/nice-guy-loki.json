@@ -16,5 +16,20 @@
       "top": "the setup",
       "bottom": "the punchline"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "Loki",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.29,
+          "y": 0.173,
+          "w": 0.595,
+          "h": 0.556,
+          "angle": 10
+        }
+      ]
+    }
+  ]
 }

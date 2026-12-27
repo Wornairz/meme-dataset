@@ -16,5 +16,19 @@
       "top": "the ordeal",
       "bottom": "the frozen conclusion"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "the frozen man",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.396,
+          "y": 0.263,
+          "w": 0.22,
+          "h": 0.395
+        }
+      ]
+    }
+  ]
 }

@@ -17,5 +17,20 @@
       "top": "the mystery to be explained",
       "bottom": "the ridiculous explanation"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "the man",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.41,
+          "y": 0.246,
+          "w": 0.276,
+          "h": 0.419,
+          "angle": -12
+        }
+      ]
+    }
+  ]
 }

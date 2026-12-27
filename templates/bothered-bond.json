@@ -16,5 +16,19 @@
       "top": "what is annoying him",
       "bottom": "the dry reaction"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "Bond",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.153,
+          "y": 0.188,
+          "w": 0.397,
+          "h": 0.524
+        }
+      ]
+    }
+  ]
 }

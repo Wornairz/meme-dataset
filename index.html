@@ -158,6 +158,11 @@
   .box.hl { background: rgba(37,99,235,.45); }
   .box i { position: absolute; right: -2px; bottom: -2px; width: 20px; height: 20px; background: var(--accent); cursor: nwse-resize; border-radius: 4px 0 0 0; }
   #eStage.draw { cursor: crosshair; touch-action: none; user-select: none; }
+  .box.pic, .obox.pic { border-color: #16a34a; background: rgba(22,163,74,.22); }
+  .box.pic.hl, .obox.pic.hl { background: rgba(22,163,74,.45); }
+  .box.pic b, .box.pic i, .obox.pic b, .boxrow.pic b, .layoutlist .tag.pic { background: #16a34a; color: #fff; }
+  .boxrow select { flex: none; }
+  .drawseg { display: flex; flex-wrap: wrap; gap: 4px 12px; border: 0; padding: 0; margin: 0; font-size: 13px; }
   .slugline { font-size: 13px; color: var(--muted); margin-top: 4px; }
   .slugline.bad { color: var(--danger); }
   .savebar { position: sticky; bottom: 0; margin: 12px -16px -16px; padding: 12px 16px; background: color-mix(in srgb, var(--bg) 96%, transparent); backdrop-filter: blur(8px); border-top: 1px solid var(--line); display: flex; gap: 12px; align-items: center; flex-wrap: wrap; }
@@ -203,6 +208,7 @@
         <button class="chip" data-filter="all" aria-pressed="true">All</button>
         <button class="chip" data-filter="ttbt" aria-pressed="false" title="Top text and bottom text">Top &amp; bottom text</button>
         <button class="chip" data-filter="boxes" aria-pressed="false" title="Text in specific spots">Text boxes</button>
+        <button class="chip" data-filter="pictures" aria-pressed="false" title="A user's own photo can go inside">Takes a picture</button>
       </div>
       <span class="small" id="resultInfo" aria-live="polite"></span>
     </div>
@@ -226,6 +232,12 @@
         </div>
         <div id="eImgWrap" hidden>
           <div id="eStage" class="stage"><img id="eImg" alt="The meme image" draggable="false"><div id="eOv" class="ov"></div></div>
+          <fieldset class="drawseg" id="drawSeg" hidden>
+            <legend class="sr">What dragging on the image draws</legend>
+            <span>Dragging draws:</span>
+            <label><input type="radio" name="draw" value="boxes" checked> text boxes</label>
+            <label><input type="radio" name="draw" value="pics"> picture places</label>
+          </fieldset>
           <div style="margin-top:8px;display:flex;gap:10px;align-items:center;flex-wrap:wrap">
             <button type="button" id="replaceImg">Replace image</button>
             <span class="small" id="eImgInfo"></span>
@@ -270,6 +282,16 @@
           </div>
           <p class="hint">Pick one or both, if the meme works either way.</p>
         </fieldset>
+        <fieldset class="field">
+          <legend>Can people add their own picture? <span class="small" style="font-weight:400">(optional)</span></legend>
+          <div class="opt">
+            <label><input type="checkbox" id="usePics"><span>Places for a picture<small>A face that can be replaced, or a spot where an object can go.</small></span></label>
+            <div class="inner" id="picFields" hidden>
+              <p class="small" style="margin:0" id="picHelp"></p>
+              <div id="picRows" style="display:grid;gap:6px"></div>
+            </div>
+          </div>
+        </fieldset>
       </form>
     </div>
     <div class="savebar">
@@ -293,7 +315,7 @@
     <button id="dClose" class="dclose" aria-label="Close">✕</button>
     <div class="dimg">
       <div class="stage" id="dStage"><img id="dImg" alt=""><div id="dOv" class="ov"></div></div>
-      <label class="small"><input type="checkbox" id="dShow" checked> Show where the text goes</label>
+      <label class="small"><input type="checkbox" id="dShow" checked> Show the boxes</label>
     </div>
     <div class="dinfo">
       <h2 id="dTitle"></h2>
@@ -304,6 +326,8 @@
       <p id="dUse"></p>
       <h3>Where the text goes</h3>
       <ul class="layoutlist" id="dLayout"></ul>
+      <h3 id="dPicsHead">Where your own picture can go</h3>
+      <ul class="layoutlist" id="dPics"></ul>
       <p class="small" id="dFile" style="margin-top:12px"></p>
       <div class="dfoot">
         <button id="dPrev" aria-label="Previous meme" title="Previous (←)">←</button>
@@ -646,6 +670,7 @@ function indexMeme(m) {
   const roles = [];
   for (const b of m.layout?.boxes || []) roles.push(b.role);
   if (m.layout?.ttbt) roles.push(m.layout.ttbt.top, m.layout.ttbt.bottom);
+  for (const p of m.pictures || []) roles.push(p.role);
   m._ix = [
     [6, words(`${m.name} ${m.slug.replace(/-/g, ' ')}`)],
     [5, words((m.aliases || []).join(' '))],
@@ -709,7 +734,8 @@ function buildCard(m) {
     el('div', { class: 'cmeta' }, m._name_el, m._use_el,
       el('div', { class: 'badges' },
         m.layout.ttbt && el('span', { class: 'badge', text: 'top/bottom' }),
-        m.layout.boxes && el('span', { class: 'badge', text: `${m.layout.boxes.length} box${m.layout.boxes.length > 1 ? 'es' : ''}` }))));
+        m.layout.boxes && el('span', { class: 'badge', text: `${m.layout.boxes.length} box${m.layout.boxes.length > 1 ? 'es' : ''}` }),
+        m.pictures?.length && el('span', { class: 'badge', text: 'picture' }))));
   io.observe(img);
 }
 
@@ -722,7 +748,7 @@ function setMemes(list) {
 function applyFilter() {
   const tokens = words(S.query);
   const phrase = norm(S.query).trim();
-  let list = S.memes.filter(m => S.filter === 'all' || m.layout[S.filter]);
+  let list = S.memes.filter(m => S.filter === 'all' || (S.filter === 'pictures' ? m.pictures?.length : m.layout[S.filter]));
   if (tokens.length) {
     list = list.map(m => [m, scoreMeme(m, tokens, tokens.length > 1 ? phrase : '')]).filter(x => x[1] > 0)
       .sort((a, b) => b[1] - a[1] || a[0].name.localeCompare(b[0].name, 'en')).map(x => x[0]);
@@ -844,7 +870,8 @@ function renderSource() {
 
 /* ================================================================== detail */
 let current = null;      // slug shown in the detail dialog
-function overlay(container, layout, onHover) {
+const placeStyle = b => `left:${b.x * 100}%;top:${b.y * 100}%;width:${b.w * 100}%;height:${b.h * 100}%;transform:rotate(${-(b.angle || 0)}deg)`;
+function overlay(container, layout, pictures) {
   container.replaceChildren();
   const rows = [];
   const bands = layout.ttbt;
@@ -857,7 +884,12 @@ function overlay(container, layout, onHover) {
     rows.push(o);
     container.append(o);
   });
-  return rows;
+  const places = (pictures || []).map((p, i) => p.boxes.map(b => {
+    const o = el('div', { class: 'obox pic', style: placeStyle(b) }, el('b', { text: i + 1 }));
+    container.append(o);
+    return o;
+  }));
+  return { boxes: rows, places };
 }
 
 async function openDetail(slug) {
@@ -875,7 +907,14 @@ async function openDetail(slug) {
   $('dImg').alt = m.name;
   source().imageUrl(m).then(u => { if (current === slug) $('dImg').src = u; }).catch(() => {});
 
-  const boxEls = overlay($('dOv'), m.layout);
+  const { boxes: boxEls, places } = overlay($('dOv'), m.layout, m.pictures);
+  $('dPicsHead').hidden = !m.pictures?.length;
+  $('dPics').replaceChildren(...(m.pictures || []).map((p, i) => {
+    const li = el('li', {}, el('span', { class: 'tag pic', text: i + 1 }), p.role, el('code', { text: p.kind }));
+    const on = v => places[i].forEach(o => o.classList.toggle('hl', v));
+    li.onmouseenter = () => on(true); li.onmouseleave = () => on(false);
+    return li;
+  }));
   $('dOv').hidden = !$('dShow').checked;
   const list = $('dLayout');
   list.replaceChildren();
@@ -906,7 +945,7 @@ function step(delta) {
 }
 
 /* ================================================================== editor */
-const E = { slug: null, loaded: null, file: null, blobUrl: null, boxes: [], aliases: [], drag: null };
+const E = { slug: null, loaded: null, file: null, blobUrl: null, boxes: [], pics: [], aliases: [], drag: null };
 
 function updateSaveLabel() {
   $('save').textContent = S.mode === 'local' ? 'Save to folder' : 'Save to GitHub';
@@ -945,11 +984,29 @@ function updateSlugLine() {
   } else line.textContent = `File: templates/${slug}.json`;
 }
 
+// which list a drag on the image adds to: "boxes" (texts), "pics" (picture places) or null
+function drawTarget() {
+  const boxes = $('useBoxes').checked, pics = $('usePics').checked;
+  if (boxes && pics) return document.querySelector('input[name=draw]:checked').value;
+  return boxes ? 'boxes' : pics ? 'pics' : null;
+}
 function showLayouts() {
   $('ttbtFields').hidden = !$('useTtbt').checked;
   $('boxFields').hidden = !$('useBoxes').checked;
-  $('eStage').classList.toggle('draw', $('useBoxes').checked);
+  $('picFields').hidden = !$('usePics').checked;
+  $('drawSeg').hidden = !($('useBoxes').checked && $('usePics').checked);
+  $('eStage').classList.toggle('draw', !!drawTarget());
   drawRows();
+}
+// boxes with the same name and kind are one picture, shown in several panels
+function groupPics() {
+  const groups = new Map();
+  for (const { role, kind, ...box } of E.pics) {
+    const key = JSON.stringify([role.trim(), kind]);
+    if (!groups.has(key)) groups.set(key, { role: role.trim(), kind, boxes: [] });
+    groups.get(key).boxes.push(box);
+  }
+  return [...groups.values()];
 }
 
 function setImage(url, info) {
@@ -975,7 +1032,9 @@ function takeFile(file) {
 function resetEditor(m) {
   if (E.blobUrl) URL.revokeObjectURL(E.blobUrl);
   Object.assign(E, { slug: m ? m.slug : null, loaded: m, file: null, blobUrl: null, drag: null,
-    boxes: (m?.layout.boxes || []).map(b => ({ ...b })), aliases: [...(m?.aliases || [])] });
+    boxes: (m?.layout.boxes || []).map(b => ({ ...b })), aliases: [...(m?.aliases || [])],
+    pics: (m?.pictures || []).flatMap(p => p.boxes.map(b => ({ role: p.role, kind: p.kind, ...b }))) });
+  document.querySelector('input[name=draw][value=boxes]').checked = true;
   $('eTitle').textContent = m ? `Edit “${m.name}”` : 'Add a meme';
   $('name').value = m?.name || '';
   $('name').disabled = false;
@@ -984,6 +1043,7 @@ function resetEditor(m) {
   $('usage').value = m?.usage || '';
   $('useTtbt').checked = m ? !!m.layout.ttbt : true;
   $('useBoxes').checked = m ? !!m.layout.boxes : false;
+  $('usePics').checked = !!m?.pictures?.length;
   $('top').value = m?.layout.ttbt?.top || '';
   $('bottom').value = m?.layout.ttbt?.bottom || '';
   $('file').value = '';
@@ -1007,23 +1067,48 @@ function drawRows() {
   const ov = $('eOv');
   ov.replaceChildren();
   ov.style.pointerEvents = 'none';
-  const useBoxes = $('useBoxes').checked;
-  if (useBoxes) {
-    E.boxes.forEach((b, i) => ov.append(el('div', { class: 'box', 'data-i': i, style: `left:${b.x * 100}%;top:${b.y * 100}%;width:${b.w * 100}%;height:${b.h * 100}%;pointer-events:auto` },
-      el('b', { text: i + 1 }), el('i'))));
-  }
-  $('boxHelp').textContent = $('eImgWrap').hidden
+  const draw = (set, items, number) => items.forEach((b, i) => ov.append(el('div',
+    // only the boxes being drawn can be grabbed: the others would be in the way
+    { class: set === 'pics' ? 'box pic' : 'box', 'data-set': set, 'data-i': i, style: `${placeStyle(b)};pointer-events:${set === drawTarget() ? 'auto' : 'none'}` },
+    el('b', { text: number(b, i) }), el('i'))));
+  const keys = [...new Set(E.pics.map(p => JSON.stringify([p.role.trim(), p.kind])))];
+  const picNumber = p => keys.indexOf(JSON.stringify([p.role.trim(), p.kind])) + 1;
+  if ($('useBoxes').checked) draw('boxes', E.boxes, (b, i) => i + 1);
+  if ($('usePics').checked) draw('pics', E.pics, picNumber);
+
+  const noImage = $('eImgWrap').hidden;
+  $('boxHelp').textContent = noImage
     ? 'Add the image first, then draw the boxes on it.'
     : 'Drag on the image to draw a box, in reading order. Drag a box to move it, or its corner to resize it.';
-  $('rows').replaceChildren(...E.boxes.map((b, i) => {
-    const role = el('input', { type: 'text', value: b.role, placeholder: 'What goes here, e.g. the rejected option', 'aria-label': `What goes in box ${i + 1}` });
+  $('picHelp').textContent = noImage
+    ? 'Add the image first, then draw on it.'
+    : 'Draw around a face from forehead to chin, or where an object should stand. Give the same name to the same person in different panels.';
+
+  const row = (set, b, i, number, placeholder, ...extra) => {
+    const role = el('input', { type: 'text', value: b.role, placeholder, 'aria-label': `Name of ${set === 'pics' ? 'picture place' : 'box'} ${number}` });
     role.oninput = () => { b.role = role.value; role.removeAttribute('aria-invalid'); };
-    const row = el('div', { class: 'boxrow' }, el('b', { text: i + 1 }), role,
-      el('button', { type: 'button', text: 'Remove', onclick: () => { E.boxes.splice(i, 1); drawRows(); } }));
-    const on = v => { row.classList.toggle('hl', v); ov.querySelector(`.box[data-i="${i}"]`)?.classList.toggle('hl', v); };
-    role.onfocus = row.onmouseenter = () => on(true);
-    role.onblur = row.onmouseleave = () => on(false);
-    return row;
+    const node = el('div', { class: set === 'pics' ? 'boxrow pic' : 'boxrow' }, el('b', { text: number }), role, ...extra,
+      el('button', { type: 'button', text: 'Remove', onclick: () => { E[set].splice(i, 1); drawRows(); } }));
+    const on = v => { node.classList.toggle('hl', v); ov.querySelector(`.box[data-set="${set}"][data-i="${i}"]`)?.classList.toggle('hl', v); };
+    role.onfocus = node.onmouseenter = () => on(true);
+    role.onblur = node.onmouseleave = () => on(false);
+    return node;
+  };
+  $('rows').replaceChildren(...E.boxes.map((b, i) => row('boxes', b, i, i + 1, 'What goes here, e.g. the rejected option')));
+  $('picRows').replaceChildren(...E.pics.map((p, i) => {
+    const kind = el('select', { 'aria-label': 'Kind of place' },
+      el('option', { value: 'face', text: 'face' }), el('option', { value: 'object', text: 'object' }));
+    kind.value = p.kind;
+    kind.onchange = () => { p.kind = kind.value; drawRows(); };
+    const node = row('pics', p, i, picNumber(p), 'Whose face or what object, e.g. Drake', kind);
+    // renumber when the name is finished, without stealing the focus while typing
+    node.querySelector('input').addEventListener('change', () => {
+      keys.length = 0;
+      keys.push(...new Set(E.pics.map(q => JSON.stringify([q.role.trim(), q.kind]))));
+      [...$('picRows').children].forEach((r, j) => { r.querySelector('b').textContent = picNumber(E.pics[j]); });
+      ov.querySelectorAll('.box.pic b').forEach((label, j) => { label.textContent = picNumber(E.pics[j]); });
+    });
+    return node;
   }));
 }
 
@@ -1032,17 +1117,19 @@ function pointOnImage(e) {
   return { x: clamp((e.clientX - r.left) / r.width, 0, 1), y: clamp((e.clientY - r.top) / r.height, 0, 1) };
 }
 $('eStage').addEventListener('pointerdown', e => {
-  if (!$('useBoxes').checked || e.button > 0) return;
+  const target = drawTarget();
+  if (!target || e.button > 0) return;
   e.preventDefault();
   const p = pointOnImage(e);
   const node = e.target.closest('.box');
   if (node) {
-    const box = E.boxes[node.dataset.i];
-    E.drag = { box, mode: e.target.tagName === 'I' ? 'resize' : 'move', dx: p.x - box.x, dy: p.y - box.y };
+    const set = node.dataset.set, box = E[set][node.dataset.i];
+    E.drag = { set, box, mode: e.target.tagName === 'I' ? 'resize' : 'move', dx: p.x - box.x, dy: p.y - box.y };
   } else {
     const box = { role: '', x: p.x, y: p.y, w: 0, h: 0 };
-    E.boxes.push(box);
-    E.drag = { box, mode: 'new', from: p };
+    if (target === 'pics') box.kind = 'face';
+    E[target].push(box);
+    E.drag = { set: target, box, mode: 'new', from: p };
   }
   $('eStage').setPointerCapture(e.pointerId);
 });
@@ -1060,7 +1147,7 @@ $('eStage').addEventListener('pointermove', e => {
     b.x = round(Math.min(p.x, d.from.x)); b.y = round(Math.min(p.y, d.from.y));
     b.w = round(Math.abs(p.x - d.from.x)); b.h = round(Math.abs(p.y - d.from.y));
   }
-  const node = $('eOv').querySelector(`.box[data-i="${E.boxes.indexOf(b)}"]`);
+  const node = $('eOv').querySelector(`.box[data-set="${d.set}"][data-i="${E[d.set].indexOf(b)}"]`);
   if (node) Object.assign(node.style, { left: `${b.x * 100}%`, top: `${b.y * 100}%`, width: `${b.w * 100}%`, height: `${b.h * 100}%` });
   else drawRows();
 });
@@ -1068,9 +1155,9 @@ function endDrag() {
   const d = E.drag;
   if (!d) return;
   E.drag = null;
-  if (d.mode === 'new' && (d.box.w < .02 || d.box.h < .02)) E.boxes.splice(E.boxes.indexOf(d.box), 1);
+  if (d.mode === 'new' && (d.box.w < .02 || d.box.h < .02)) E[d.set].splice(E[d.set].indexOf(d.box), 1);
   drawRows();
-  if (d.mode === 'new') $('rows').querySelector('.boxrow:last-child input')?.focus();
+  if (d.mode === 'new') $(d.set === 'pics' ? 'picRows' : 'rows').querySelector('.boxrow:last-child input')?.focus();
 }
 $('eStage').addEventListener('pointerup', endDrag);
 $('eStage').addEventListener('pointercancel', endDrag);
@@ -1110,7 +1197,14 @@ function collect() {
   const image = E.file
     ? { file: `images/${slug}.${EXT[E.file.type]}`, width: img.naturalWidth, height: img.naturalHeight }
     : E.loaded.image;
-  return { slug, data: { name, aliases: [...E.aliases], description, usage, image, layout } };
+  const data = { name, aliases: [...E.aliases], description, usage, image, layout };
+  if ($('usePics').checked) {
+    if (!E.pics.length) fail('Draw at least one picture place on the image.', $('usePics'));
+    const empty = [...$('picRows').querySelectorAll('input')].find((_, i) => !E.pics[i].role.trim());
+    if (empty) fail('Say whose face or what object goes in every place.', empty);
+    data.pictures = groupPics();
+  }
+  return { slug, data };
 }
 
 // make sure the current mode can write; call it first thing after a click (the browser asks for one)
@@ -1273,7 +1367,8 @@ $('aliasIn').addEventListener('keydown', e => {
   else if (e.key === 'Backspace' && !$('aliasIn').value && E.aliases.length) { E.aliases.pop(); renderAliases(); }
 });
 $('aliasIn').addEventListener('blur', commitAlias);
-$('useTtbt').onchange = $('useBoxes').onchange = showLayouts;
+$('useTtbt').onchange = $('useBoxes').onchange = $('usePics').onchange = showLayouts;
+for (const r of document.querySelectorAll('input[name=draw]')) r.onchange = showLayouts;
 $('pickImg').onclick = $('replaceImg').onclick = () => $('file').click();
 $('file').onchange = () => takeFile($('file').files[0]);
 for (const ev of ['dragenter', 'dragover']) $('drop').addEventListener(ev, e => { e.preventDefault(); $('drop').classList.add('over'); });

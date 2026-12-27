@@ -16,5 +16,19 @@
       "top": "the unpopular opinion",
       "bottom": "the justification"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "the puffin's head",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.596,
+          "y": 0.232,
+          "w": 0.12,
+          "h": 0.183
+        }
+      ]
+    }
+  ]
 }

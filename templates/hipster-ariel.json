@@ -16,5 +16,19 @@
       "top": "the mainstream thing",
       "bottom": "the hipster complaint"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "Ariel",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.374,
+          "y": 0.296,
+          "w": 0.405,
+          "h": 0.517
+        }
+      ]
+    }
+  ]
 }

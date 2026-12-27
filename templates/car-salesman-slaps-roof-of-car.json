@@ -16,5 +16,31 @@
       "top": "the thing being sold",
       "bottom": "the pitch"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "the salesman",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.649,
+          "y": 0.082,
+          "w": 0.082,
+          "h": 0.207
+        }
+      ]
+    },
+    {
+      "role": "the customer",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.787,
+          "y": 0.093,
+          "w": 0.08,
+          "h": 0.227
+        }
+      ]
+    }
+  ]
 }

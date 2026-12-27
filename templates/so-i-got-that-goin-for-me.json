@@ -16,5 +16,20 @@
       "top": "the bad situation",
       "bottom": "the small consolation"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "Bill Murray",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.343,
+          "y": 0.182,
+          "w": 0.286,
+          "h": 0.549,
+          "angle": 12
+        }
+      ]
+    }
+  ]
 }

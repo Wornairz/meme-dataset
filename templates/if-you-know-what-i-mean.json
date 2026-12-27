@@ -16,5 +16,19 @@
       "top": "the innocent sentence",
       "bottom": "the knowing add-on"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "the face",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.363,
+          "y": 0.22,
+          "w": 0.153,
+          "h": 0.305
+        }
+      ]
+    }
+  ]
 }

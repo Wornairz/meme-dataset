@@ -16,5 +16,19 @@
       "top": "the suspect",
       "bottom": "the suspicion"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "the cat's head",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.081,
+          "y": 0.206,
+          "w": 0.562,
+          "h": 0.794
+        }
+      ]
+    }
+  ]
 }

@@ -16,5 +16,19 @@
       "top": "what happened",
       "bottom": "the upset reaction"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "the face",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.247,
+          "y": 0.154,
+          "w": 0.636,
+          "h": 0.597
+        }
+      ]
+    }
+  ]
 }

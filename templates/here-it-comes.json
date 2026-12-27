@@ -33,5 +33,19 @@
         "h": 0.18
       }
     ]
-  }
+  },
+  "pictures": [
+    {
+      "role": "the screaming man",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.523,
+          "y": 0.0,
+          "w": 0.291,
+          "h": 0.772
+        }
+      ]
+    }
+  ]
 }

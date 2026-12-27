@@ -16,5 +16,19 @@
       "top": "the setup",
       "bottom": "the punchline"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "the face",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.14,
+          "y": 0.261,
+          "w": 0.498,
+          "h": 0.559
+        }
+      ]
+    }
+  ]
 }

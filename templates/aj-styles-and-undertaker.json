@@ -29,5 +29,31 @@
         "h": 0.3
       }
     ]
-  }
+  },
+  "pictures": [
+    {
+      "role": "the man in front",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.43,
+          "y": 0.32,
+          "w": 0.121,
+          "h": 0.302
+        }
+      ]
+    },
+    {
+      "role": "the man behind him",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.546,
+          "y": 0.19,
+          "w": 0.125,
+          "h": 0.311
+        }
+      ]
+    }
+  ]
 }

@@ -16,5 +16,19 @@
       "top": "the topic",
       "bottom": "the blunt opinion"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "Ron Swanson",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.482,
+          "y": 0.181,
+          "w": 0.287,
+          "h": 0.424
+        }
+      ]
+    }
+  ]
 }

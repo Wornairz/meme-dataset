@@ -17,5 +17,19 @@
       "top": "the object of obsession",
       "bottom": "the creepy line"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "Gollum",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.177,
+          "y": 0.144,
+          "w": 0.578,
+          "h": 0.733
+        }
+      ]
+    }
+  ]
 }

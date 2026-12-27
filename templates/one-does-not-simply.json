@@ -16,5 +16,20 @@
       "top": "the start of the warning: One does not simply...",
       "bottom": "the task that is harder than it looks"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "Boromir",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.335,
+          "y": 0.166,
+          "w": 0.297,
+          "h": 0.582,
+          "angle": 20
+        }
+      ]
+    }
+  ]
 }

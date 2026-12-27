@@ -16,5 +16,31 @@
       "top": "what the customer asks for",
       "bottom": "the lowball answer 'best I can do'"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "the man on the left",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.242,
+          "y": 0.126,
+          "w": 0.132,
+          "h": 0.286
+        }
+      ]
+    },
+    {
+      "role": "the man on the right",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.716,
+          "y": 0.145,
+          "w": 0.1,
+          "h": 0.226
+        }
+      ]
+    }
+  ]
 }

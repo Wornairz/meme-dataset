@@ -16,5 +16,19 @@
       "top": "how it started",
       "bottom": "how it ended"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "Ron Burgundy",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.589,
+          "y": 0.18,
+          "w": 0.132,
+          "h": 0.237
+        }
+      ]
+    }
+  ]
 }

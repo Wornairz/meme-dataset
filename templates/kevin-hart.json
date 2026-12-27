@@ -17,5 +17,20 @@
       "top": "what just happened",
       "bottom": "the disbelief"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "Kevin Hart",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.582,
+          "y": 0.171,
+          "w": 0.344,
+          "h": 0.692,
+          "angle": -15
+        }
+      ]
+    }
+  ]
 }

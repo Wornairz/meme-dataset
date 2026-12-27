@@ -17,5 +17,19 @@
       "top": "the first doge phrase",
       "bottom": "the second doge phrase"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "the dog's head",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.077,
+          "y": 0.123,
+          "w": 0.609,
+          "h": 0.823
+        }
+      ]
+    }
+  ]
 }

@@ -16,5 +16,19 @@
       "top": "the horrible news",
       "bottom": "the scream"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "Michael Scott",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.321,
+          "y": 0.242,
+          "w": 0.19,
+          "h": 0.485
+        }
+      ]
+    }
+  ]
 }

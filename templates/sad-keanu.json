@@ -16,5 +16,19 @@
       "top": "the sad situation",
       "bottom": "the lonely remark"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "Keanu",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.297,
+          "y": 0.15,
+          "w": 0.056,
+          "h": 0.103
+        }
+      ]
+    }
+  ]
 }

@@ -16,5 +16,20 @@
       "top": "the situation",
       "bottom": "the abrupt change"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "Forrest",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.39,
+          "y": 0.181,
+          "w": 0.371,
+          "h": 0.733,
+          "angle": -10
+        }
+      ]
+    }
+  ]
 }

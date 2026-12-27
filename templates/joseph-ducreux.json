@@ -17,5 +17,19 @@
       "top": "the old-fashioned opening",
       "bottom": "the formal rewording"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "Joseph Ducreux",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.365,
+          "y": 0.196,
+          "w": 0.207,
+          "h": 0.202
+        }
+      ]
+    }
+  ]
 }

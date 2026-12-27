@@ -16,5 +16,19 @@
       "top": "the foolish choice",
       "bottom": "the pity"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "Mr. T",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.373,
+          "y": 0.182,
+          "w": 0.29,
+          "h": 0.391
+        }
+      ]
+    }
+  ]
 }

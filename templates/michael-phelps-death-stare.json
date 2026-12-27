@@ -16,5 +16,19 @@
       "top": "what annoys him",
       "bottom": "the death stare"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "the swimmer",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.392,
+          "y": 0.313,
+          "w": 0.179,
+          "h": 0.226
+        }
+      ]
+    }
+  ]
 }

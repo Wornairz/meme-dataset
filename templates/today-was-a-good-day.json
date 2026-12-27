@@ -16,5 +16,19 @@
       "top": "the good things that happened",
       "bottom": "the satisfied comment"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "the driver",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.225,
+          "y": 0.166,
+          "w": 0.193,
+          "h": 0.385
+        }
+      ]
+    }
+  ]
 }

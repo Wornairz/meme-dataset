@@ -17,5 +17,20 @@
       "top": "the problem",
       "bottom": "the too-clever solution"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "the man tapping his head",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.196,
+          "y": 0.217,
+          "w": 0.231,
+          "h": 0.586,
+          "angle": 11
+        }
+      ]
+    }
+  ]
 }

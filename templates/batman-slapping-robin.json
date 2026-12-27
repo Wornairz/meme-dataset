@@ -29,5 +29,31 @@
         "h": 0.16
       }
     ]
-  }
+  },
+  "pictures": [
+    {
+      "role": "Batman, who slaps",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.657,
+          "y": 0.445,
+          "w": 0.143,
+          "h": 0.17
+        }
+      ]
+    },
+    {
+      "role": "Robin, who is slapped",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.32,
+          "y": 0.5,
+          "w": 0.24,
+          "h": 0.28
+        }
+      ]
+    }
+  ]
 }

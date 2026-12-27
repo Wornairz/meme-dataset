@@ -16,5 +16,19 @@
       "top": "what they claim to know",
       "bottom": "the reality"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "Leo",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.424,
+          "y": 0.055,
+          "w": 0.153,
+          "h": 0.096
+        }
+      ]
+    }
+  ]
 }

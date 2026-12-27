@@ -16,5 +16,19 @@
       "top": "the unreasonable request",
       "bottom": "the polite pressure"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "the boss",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.527,
+          "y": 0.114,
+          "w": 0.189,
+          "h": 0.321
+        }
+      ]
+    }
+  ]
 }

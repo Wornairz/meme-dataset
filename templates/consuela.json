@@ -16,5 +16,19 @@
       "top": "the request",
       "bottom": "the stubborn refusal"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "Consuela",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.441,
+          "y": 0.248,
+          "w": 0.166,
+          "h": 0.271
+        }
+      ]
+    }
+  ]
 }

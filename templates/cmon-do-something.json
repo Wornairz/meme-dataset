@@ -29,5 +29,19 @@
         "h": 0.2
       }
     ]
-  }
+  },
+  "pictures": [
+    {
+      "role": "the thing being poked",
+      "kind": "object",
+      "boxes": [
+        {
+          "x": 0.37,
+          "y": 0.69,
+          "w": 0.3,
+          "h": 0.25
+        }
+      ]
+    }
+  ]
 }

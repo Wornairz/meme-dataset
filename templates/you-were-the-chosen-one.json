@@ -16,5 +16,20 @@
       "top": "what you were supposed to do",
       "bottom": "what you did instead"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "Obi-Wan",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.456,
+          "y": 0.242,
+          "w": 0.233,
+          "h": 0.636,
+          "angle": -17
+        }
+      ]
+    }
+  ]
 }

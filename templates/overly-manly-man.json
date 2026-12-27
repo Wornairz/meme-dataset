@@ -17,5 +17,20 @@
       "top": "the tough claim",
       "bottom": "the over-the-top finish"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "the manly man",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.217,
+          "y": 0.061,
+          "w": 0.179,
+          "h": 0.27,
+          "angle": 15
+        }
+      ]
+    }
+  ]
 }

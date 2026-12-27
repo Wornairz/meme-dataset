@@ -16,5 +16,19 @@
       "top": "the situation",
       "bottom": "the friendly advice"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "the dog's head",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.289,
+          "y": 0.26,
+          "w": 0.416,
+          "h": 0.482
+        }
+      ]
+    }
+  ]
 }

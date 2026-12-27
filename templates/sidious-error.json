@@ -16,5 +16,19 @@
       "top": "the plan",
       "bottom": "the smug reveal"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "the emperor",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.343,
+          "y": 0.158,
+          "w": 0.349,
+          "h": 0.5
+        }
+      ]
+    }
+  ]
 }

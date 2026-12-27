@@ -17,5 +17,31 @@
       "top": "the thing that is everywhere",
       "bottom": "the same thing again, repeated"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "Woody",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.226,
+          "y": 0.134,
+          "w": 0.127,
+          "h": 0.285
+        }
+      ]
+    },
+    {
+      "role": "Buzz",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.42,
+          "y": 0.256,
+          "w": 0.111,
+          "h": 0.213
+        }
+      ]
+    }
+  ]
 }

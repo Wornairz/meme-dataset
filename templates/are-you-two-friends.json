@@ -35,5 +35,43 @@
         "h": 0.2
       }
     ]
-  }
+  },
+  "pictures": [
+    {
+      "role": "the woman asking",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.479,
+          "y": 0.068,
+          "w": 0.16,
+          "h": 0.162
+        }
+      ]
+    },
+    {
+      "role": "the officer who says no",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.217,
+          "y": 0.546,
+          "w": 0.122,
+          "h": 0.14
+        }
+      ]
+    },
+    {
+      "role": "the officer who says yes",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.598,
+          "y": 0.587,
+          "w": 0.159,
+          "h": 0.16
+        }
+      ]
+    }
+  ]
 }

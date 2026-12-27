@@ -16,5 +16,19 @@
       "top": "the bad habit",
       "bottom": "the advice"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "the man",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.388,
+          "y": 0.105,
+          "w": 0.215,
+          "h": 0.575
+        }
+      ]
+    }
+  ]
 }

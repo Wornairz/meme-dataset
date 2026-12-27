@@ -16,5 +16,19 @@
       "top": "the odd thing",
       "bottom": "the confused reaction"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "Steve Harvey",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.474,
+          "y": 0.048,
+          "w": 0.184,
+          "h": 0.424
+        }
+      ]
+    }
+  ]
 }

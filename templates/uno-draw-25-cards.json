@@ -29,5 +29,19 @@
         "h": 0.2
       }
     ]
-  }
+  },
+  "pictures": [
+    {
+      "role": "the man holding the cards",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.665,
+          "y": 0.136,
+          "w": 0.125,
+          "h": 0.16
+        }
+      ]
+    }
+  ]
 }

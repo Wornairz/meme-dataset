@@ -48,10 +48,32 @@ Each meme has two files with the same name, lowercase with hyphens: `templates/<
 - They are listed in reading order. `x` and `y` are the top left corner, `w` and `h` the size, all as fractions of the image (0 to 1).
 - `role` says what to write there.
 
+## Pictures
+
+`pictures` is optional. It says where a user's own picture can go, on memes where that makes sense.
+
+```json
+"pictures": [
+  {
+    "role": "Drake",
+    "kind": "face",
+    "boxes": [
+      { "x": 0.08, "y": 0.11, "w": 0.09, "h": 0.14 },
+      { "x": 0.25, "y": 0.6, "w": 0.1, "h": 0.14, "angle": 12 }
+    ]
+  }
+]
+```
+
+- One entry per picture the user can give, with one box for each panel where that character appears.
+- `kind` is `face` (the picture replaces that face) or `object` (the picture is placed in an empty spot, standing on the bottom of the box).
+- A face box goes from the forehead to the chin. `angle` (optional) is how tilted the head is, in degrees, counterclockwise.
+- Coordinates are fractions of the image, like text boxes.
+
 ## Rules
 
 - Name, aliases, description, usage and roles are written in **English**.
-- `aliases` is optional, all the other fields are required.
+- `aliases` and `pictures` are optional, all the other fields are required.
 
 ## What not to include
 

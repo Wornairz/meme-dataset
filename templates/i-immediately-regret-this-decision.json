@@ -16,5 +16,19 @@
       "top": "the bad decision",
       "bottom": "the instant regret"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "Ron",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.438,
+          "y": 0.165,
+          "w": 0.181,
+          "h": 0.311
+        }
+      ]
+    }
+  ]
 }

@@ -16,5 +16,19 @@
       "top": "the obstacle",
       "bottom": "the unstoppable result"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "Dr. Malcolm",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.438,
+          "y": 0.158,
+          "w": 0.195,
+          "h": 0.467
+        }
+      ]
+    }
+  ]
 }

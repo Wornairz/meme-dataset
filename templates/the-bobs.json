@@ -16,5 +16,31 @@
       "top": "the question",
       "bottom": "the awkward answer"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "the man on the left",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.24,
+          "y": 0.04,
+          "w": 0.145,
+          "h": 0.382
+        }
+      ]
+    },
+    {
+      "role": "the man on the right",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.668,
+          "y": 0.037,
+          "w": 0.142,
+          "h": 0.357
+        }
+      ]
+    }
+  ]
 }

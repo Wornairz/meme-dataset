@@ -16,5 +16,19 @@
       "top": "the problem",
       "bottom": "the grim promise"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "the man on the phone",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.238,
+          "y": 0.276,
+          "w": 0.245,
+          "h": 0.362
+        }
+      ]
+    }
+  ]
 }

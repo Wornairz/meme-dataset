@@ -16,5 +16,19 @@
       "top": "the unexpected thing",
       "bottom": "the compliment"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "the man facing us",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.557,
+          "y": 0.219,
+          "w": 0.218,
+          "h": 0.385
+        }
+      ]
+    }
+  ]
 }

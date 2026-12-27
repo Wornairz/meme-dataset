@@ -17,5 +17,20 @@
       "top": "the situation being taken over",
       "bottom": "the declaration of control"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "the pirate",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.449,
+          "y": 0.374,
+          "w": 0.29,
+          "h": 0.44,
+          "angle": -15
+        }
+      ]
+    }
+  ]
 }

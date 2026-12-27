@@ -16,5 +16,19 @@
       "top": "the warning",
       "bottom": "the ominous statement"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "Ned Stark",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.56,
+          "y": 0.179,
+          "w": 0.168,
+          "h": 0.295
+        }
+      ]
+    }
+  ]
 }

@@ -16,5 +16,19 @@
       "top": "the setup",
       "bottom": "the punchline"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "Doug",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.059,
+          "y": 0.063,
+          "w": 0.569,
+          "h": 0.588
+        }
+      ]
+    }
+  ]
 }

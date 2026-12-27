@@ -16,5 +16,19 @@
       "top": "the mistake",
       "bottom": "the angry scolding"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "Dumbledore",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.364,
+          "y": 0.296,
+          "w": 0.193,
+          "h": 0.436
+        }
+      ]
+    }
+  ]
 }

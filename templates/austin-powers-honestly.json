@@ -17,5 +17,19 @@
       "top": "the absurd thing",
       "bottom": "the exasperated comment"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "Austin Powers",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.637,
+          "y": 0.166,
+          "w": 0.163,
+          "h": 0.363
+        }
+      ]
+    }
+  ]
 }

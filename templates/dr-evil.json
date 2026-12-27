@@ -16,5 +16,19 @@
       "top": "the plan",
       "bottom": "the ridiculous detail"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "Dr. Evil",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.475,
+          "y": 0.21,
+          "w": 0.253,
+          "h": 0.262
+        }
+      ]
+    }
+  ]
 }

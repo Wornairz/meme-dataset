@@ -17,5 +17,19 @@
       "top": "the thing others take for granted",
       "bottom": "the confused question"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "the guy",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.38,
+          "y": 0.141,
+          "w": 0.222,
+          "h": 0.414
+        }
+      ]
+    }
+  ]
 }

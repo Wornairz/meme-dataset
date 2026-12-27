@@ -16,5 +16,19 @@
       "top": "the surprising situation",
       "bottom": "the shocked reaction"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "Frodo",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.267,
+          "y": 0.072,
+          "w": 0.367,
+          "h": 0.694
+        }
+      ]
+    }
+  ]
 }

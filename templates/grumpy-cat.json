@@ -16,5 +16,19 @@
       "top": "the question or suggestion",
       "bottom": "the grumpy answer"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "the cat's head",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.323,
+          "y": 0.142,
+          "w": 0.556,
+          "h": 0.572
+        }
+      ]
+    }
+  ]
 }

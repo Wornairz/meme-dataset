@@ -16,5 +16,20 @@
       "top": "the observation",
       "bottom": "the watchful punchline"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "the cat's head",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.301,
+          "y": 0.173,
+          "w": 0.432,
+          "h": 0.433,
+          "angle": -11
+        }
+      ]
+    }
+  ]
 }

@@ -16,5 +16,31 @@
       "top": "what one pirate says",
       "bottom": "what the other answers"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "Barbossa",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.266,
+          "y": 0.125,
+          "w": 0.189,
+          "h": 0.464
+        }
+      ]
+    },
+    {
+      "role": "Jack Sparrow",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.587,
+          "y": 0.193,
+          "w": 0.181,
+          "h": 0.414
+        }
+      ]
+    }
+  ]
 }

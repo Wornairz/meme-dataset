@@ -16,5 +16,19 @@
       "top": "the situation",
       "bottom": "the sideways remark"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "Tom Hardy",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.455,
+          "y": 0.078,
+          "w": 0.391,
+          "h": 0.504
+        }
+      ]
+    }
+  ]
 }

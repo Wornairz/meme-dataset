@@ -16,5 +16,19 @@
       "top": "the setup",
       "bottom": "the punchline"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "Bubbles",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.565,
+          "y": 0.143,
+          "w": 0.122,
+          "h": 0.28
+        }
+      ]
+    }
+  ]
 }

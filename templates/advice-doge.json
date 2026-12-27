@@ -16,5 +16,19 @@
       "top": "the setup",
       "bottom": "the doge advice"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "the dog's head",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.349,
+          "y": 0.26,
+          "w": 0.312,
+          "h": 0.367
+        }
+      ]
+    }
+  ]
 }

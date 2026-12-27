@@ -16,5 +16,20 @@
       "top": "the foolish situation",
       "bottom": "the frustrated reaction"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "Boromir",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.25,
+          "y": 0.262,
+          "w": 0.355,
+          "h": 0.52,
+          "angle": 22
+        }
+      ]
+    }
+  ]
 }

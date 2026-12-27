@@ -29,5 +29,19 @@
         "h": 0.22
       }
     ]
-  }
+  },
+  "pictures": [
+    {
+      "role": "the man posing by the grave",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.485,
+          "y": 0.453,
+          "w": 0.101,
+          "h": 0.113
+        }
+      ]
+    }
+  ]
 }

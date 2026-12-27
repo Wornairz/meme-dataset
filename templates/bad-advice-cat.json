@@ -16,5 +16,19 @@
       "top": "the situation",
       "bottom": "the bad advice"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "the cat's head",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.282,
+          "y": 0.346,
+          "w": 0.414,
+          "h": 0.513
+        }
+      ]
+    }
+  ]
 }

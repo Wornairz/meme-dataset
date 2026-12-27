@@ -16,5 +16,19 @@
       "top": "what's wrong",
       "bottom": "the order"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "the sergeant",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.385,
+          "y": 0.244,
+          "w": 0.245,
+          "h": 0.433
+        }
+      ]
+    }
+  ]
 }

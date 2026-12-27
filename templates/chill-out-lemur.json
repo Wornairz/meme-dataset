@@ -16,5 +16,19 @@
       "top": "the cause of stress",
       "bottom": "the calming advice"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "the lemur's head",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.341,
+          "y": 0.174,
+          "w": 0.291,
+          "h": 0.331
+        }
+      ]
+    }
+  ]
 }

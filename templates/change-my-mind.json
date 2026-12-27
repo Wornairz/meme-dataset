@@ -21,5 +21,19 @@
         "h": 0.2
       }
     ]
-  }
+  },
+  "pictures": [
+    {
+      "role": "the man at the table",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.382,
+          "y": 0.14,
+          "w": 0.056,
+          "h": 0.1
+        }
+      ]
+    }
+  ]
 }

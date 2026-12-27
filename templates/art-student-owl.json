@@ -16,5 +16,19 @@
       "top": "the pretentious statement",
       "bottom": "the artsy follow-up"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "the owl's head",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.279,
+          "y": 0.267,
+          "w": 0.433,
+          "h": 0.583
+        }
+      ]
+    }
+  ]
 }

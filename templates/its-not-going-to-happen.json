@@ -16,5 +16,19 @@
       "top": "the thing being forced",
       "bottom": "the refusal"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "the girl",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.278,
+          "y": 0.195,
+          "w": 0.241,
+          "h": 0.614
+        }
+      ]
+    }
+  ]
 }

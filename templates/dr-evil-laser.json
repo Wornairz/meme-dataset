@@ -16,5 +16,19 @@
       "top": "the ridiculous setup",
       "bottom": "the quoted term"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "Dr. Evil",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.418,
+          "y": 0.251,
+          "w": 0.173,
+          "h": 0.326
+        }
+      ]
+    }
+  ]
 }

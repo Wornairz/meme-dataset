@@ -16,5 +16,19 @@
       "top": "the cute setup",
       "bottom": "the innocent request"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "the cat's head",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.417,
+          "y": 0.101,
+          "w": 0.395,
+          "h": 0.402
+        }
+      ]
+    }
+  ]
 }

@@ -17,5 +17,20 @@
       "top": "the annoying situation",
       "bottom": "the dismissive reaction"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "the man",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.392,
+          "y": 0.079,
+          "w": 0.245,
+          "h": 0.286,
+          "angle": 10
+        }
+      ]
+    }
+  ]
 }

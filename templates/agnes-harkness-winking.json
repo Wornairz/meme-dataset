@@ -16,5 +16,19 @@
       "top": "the setup",
       "bottom": "the cheeky confession"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "Agnes",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.3,
+          "y": 0.104,
+          "w": 0.155,
+          "h": 0.383
+        }
+      ]
+    }
+  ]
 }

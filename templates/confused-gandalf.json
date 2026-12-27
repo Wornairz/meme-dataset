@@ -16,5 +16,25 @@
       "top": "the first statement",
       "bottom": "the confused conclusion"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "Gandalf",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.384,
+          "y": 0.38,
+          "w": 0.134,
+          "h": 0.135
+        },
+        {
+          "x": 0.278,
+          "y": 0.717,
+          "w": 0.256,
+          "h": 0.271
+        }
+      ]
+    }
+  ]
 }

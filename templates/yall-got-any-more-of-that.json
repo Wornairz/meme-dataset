@@ -17,5 +17,19 @@
       "top": "what the character wants",
       "bottom": "the desperate request"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "the man",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.316,
+          "y": 0.172,
+          "w": 0.29,
+          "h": 0.454
+        }
+      ]
+    }
+  ]
 }

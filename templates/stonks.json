@@ -16,5 +16,19 @@
       "top": "the plan",
       "bottom": "the word 'stonks' or the result"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "Meme Man",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.187,
+          "y": 0.069,
+          "w": 0.126,
+          "h": 0.268
+        }
+      ]
+    }
+  ]
 }

@@ -17,5 +17,19 @@
       "top": "what he is laughing at",
       "bottom": "the mocking comment"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "Leo",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.292,
+          "y": 0.123,
+          "w": 0.26,
+          "h": 0.363
+        }
+      ]
+    }
+  ]
 }

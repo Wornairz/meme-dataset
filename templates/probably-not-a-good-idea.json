@@ -16,5 +16,20 @@
       "top": "the reckless thing they did",
       "bottom": "the warning"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "the man",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.655,
+          "y": 0.201,
+          "w": 0.192,
+          "h": 0.475,
+          "angle": -15
+        }
+      ]
+    }
+  ]
 }

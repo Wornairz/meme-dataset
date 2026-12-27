@@ -16,5 +16,19 @@
       "top": "yo dawg, I heard you like something",
       "bottom": "so I put it inside itself"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "Xzibit",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.366,
+          "y": 0.162,
+          "w": 0.277,
+          "h": 0.592
+        }
+      ]
+    }
+  ]
 }

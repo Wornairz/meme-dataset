@@ -16,5 +16,19 @@
       "top": "the start of the confession",
       "bottom": "the guilty twist"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "the bear's head",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.431,
+          "y": 0.174,
+          "w": 0.34,
+          "h": 0.364
+        }
+      ]
+    }
+  ]
 }

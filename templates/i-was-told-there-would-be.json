@@ -16,5 +16,19 @@
       "top": "the promise that was made",
       "bottom": "what is missing"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "Milton",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.479,
+          "y": 0.068,
+          "w": 0.163,
+          "h": 0.288
+        }
+      ]
+    }
+  ]
 }

@@ -17,5 +17,19 @@
       "top": "the claim or accusation",
       "bottom": "the verdict"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "Maury",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.249,
+          "y": 0.293,
+          "w": 0.176,
+          "h": 0.261
+        }
+      ]
+    }
+  ]
 }

@@ -16,5 +16,19 @@
       "top": "the setup",
       "bottom": "the punchline"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "Spider-Man",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.34,
+          "y": 0.215,
+          "w": 0.088,
+          "h": 0.155
+        }
+      ]
+    }
+  ]
 }

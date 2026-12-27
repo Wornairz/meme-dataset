@@ -16,5 +16,19 @@
       "top": "what he chose",
       "bottom": "the regret"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "the man",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.416,
+          "y": 0.111,
+          "w": 0.273,
+          "h": 0.518
+        }
+      ]
+    }
+  ]
 }

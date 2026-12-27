@@ -16,5 +16,19 @@
       "top": "the scary situation",
       "bottom": "the brave solution"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "the wolf's head",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.364,
+          "y": 0.299,
+          "w": 0.313,
+          "h": 0.407
+        }
+      ]
+    }
+  ]
 }

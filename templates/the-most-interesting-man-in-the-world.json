@@ -16,5 +16,19 @@
       "top": "I don't always do something",
       "bottom": "but when I do, I do it this way"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "the man",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.26,
+          "y": 0.191,
+          "w": 0.263,
+          "h": 0.297
+        }
+      ]
+    }
+  ]
 }

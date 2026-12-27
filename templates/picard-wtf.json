@@ -16,5 +16,19 @@
       "top": "the strange situation",
       "bottom": "the baffled question"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "Picard",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.215,
+          "y": 0.145,
+          "w": 0.2,
+          "h": 0.369
+        }
+      ]
+    }
+  ]
 }

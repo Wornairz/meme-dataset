@@ -16,5 +16,19 @@
       "top": "the claim",
       "bottom": "the correction"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "Inigo",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.272,
+          "y": 0.0,
+          "w": 0.299,
+          "h": 0.78
+        }
+      ]
+    }
+  ]
 }

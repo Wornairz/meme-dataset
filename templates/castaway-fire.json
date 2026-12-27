@@ -16,5 +16,20 @@
       "top": "the achievement",
       "bottom": "the triumphant cry"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "the castaway",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.341,
+          "y": 0.14,
+          "w": 0.241,
+          "h": 0.504,
+          "angle": -12
+        }
+      ]
+    }
+  ]
 }

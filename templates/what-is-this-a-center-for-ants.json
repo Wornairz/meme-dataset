@@ -16,5 +16,19 @@
       "top": "what is being complained about",
       "bottom": "the exasperated comparison"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "the man",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.76,
+          "y": 0.137,
+          "w": 0.097,
+          "h": 0.213
+        }
+      ]
+    }
+  ]
 }

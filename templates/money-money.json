@@ -16,5 +16,20 @@
       "top": "the source of the money",
       "bottom": "the excited reaction"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "the man with the money",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.386,
+          "y": 0.183,
+          "w": 0.215,
+          "h": 0.377,
+          "angle": 12
+        }
+      ]
+    }
+  ]
 }

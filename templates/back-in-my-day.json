@@ -16,5 +16,19 @@
       "top": "back in my day",
       "bottom": "the old-fashioned complaint"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "the old man",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.393,
+          "y": 0.134,
+          "w": 0.473,
+          "h": 0.483
+        }
+      ]
+    }
+  ]
 }

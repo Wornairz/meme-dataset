@@ -16,5 +16,19 @@
       "top": "the sarcastic setup",
       "bottom": "the condescending question"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "Wonka",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.315,
+          "y": 0.145,
+          "w": 0.332,
+          "h": 0.585
+        }
+      ]
+    }
+  ]
 }

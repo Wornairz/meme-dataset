@@ -16,5 +16,20 @@
       "top": "the job being done",
       "bottom": "the confession"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "the dog's head",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.581,
+          "y": 0.048,
+          "w": 0.31,
+          "h": 0.529,
+          "angle": 11
+        }
+      ]
+    }
+  ]
 }

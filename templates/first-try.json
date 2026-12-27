@@ -16,5 +16,19 @@
       "top": "the difficult task",
       "bottom": "the proud claim"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "Batman",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.285,
+          "y": 0.283,
+          "w": 0.187,
+          "h": 0.296
+        }
+      ]
+    }
+  ]
 }

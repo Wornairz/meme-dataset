@@ -17,5 +17,20 @@
       "top": "what you do",
       "bottom": "what I do instead"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "Gus",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.409,
+          "y": 0.089,
+          "w": 0.25,
+          "h": 0.269,
+          "angle": -12
+        }
+      ]
+    }
+  ]
 }

@@ -16,5 +16,20 @@
       "top": "the announcement",
       "bottom": "the point"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "Steve Jobs",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.21,
+          "y": 0.157,
+          "w": 0.26,
+          "h": 0.471,
+          "angle": 16
+        }
+      ]
+    }
+  ]
 }

@@ -16,5 +16,19 @@
       "top": "the science claim",
       "bottom": "the stunned reaction"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "Bill Nye",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.305,
+          "y": 0.175,
+          "w": 0.229,
+          "h": 0.324
+        }
+      ]
+    }
+  ]
 }

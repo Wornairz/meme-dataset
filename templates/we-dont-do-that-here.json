@@ -16,5 +16,19 @@
       "top": "the annoying behavior",
       "bottom": "the firm refusal"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "the king",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.407,
+          "y": 0.159,
+          "w": 0.16,
+          "h": 0.243
+        }
+      ]
+    }
+  ]
 }

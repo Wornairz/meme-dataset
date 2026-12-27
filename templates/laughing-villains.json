@@ -16,5 +16,19 @@
       "top": "the ridiculous idea",
       "bottom": "the laughter"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "Dr. Evil",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.485,
+          "y": 0.209,
+          "w": 0.094,
+          "h": 0.182
+        }
+      ]
+    }
+  ]
 }

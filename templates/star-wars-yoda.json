@@ -17,5 +17,19 @@
       "top": "the first part of the wise saying",
       "bottom": "the twist at the end"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "Yoda",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.302,
+          "y": 0.141,
+          "w": 0.382,
+          "h": 0.349
+        }
+      ]
+    }
+  ]
 }

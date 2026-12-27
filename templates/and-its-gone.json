@@ -16,5 +16,19 @@
       "top": "the thing at stake",
       "bottom": "the sudden loss"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "the banker",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.382,
+          "y": 0.22,
+          "w": 0.205,
+          "h": 0.37
+        }
+      ]
+    }
+  ]
 }

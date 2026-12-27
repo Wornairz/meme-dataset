@@ -16,5 +16,20 @@
       "top": "what he missed",
       "bottom": "the shocked question"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "the man",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.471,
+          "y": 0.17,
+          "w": 0.288,
+          "h": 0.53,
+          "angle": -11
+        }
+      ]
+    }
+  ]
 }

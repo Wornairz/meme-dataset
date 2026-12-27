@@ -16,5 +16,19 @@
       "top": "the failed idea",
       "bottom": "the blunt answer"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "the girl",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.253,
+          "y": 0.131,
+          "w": 0.399,
+          "h": 0.676
+        }
+      ]
+    }
+  ]
 }

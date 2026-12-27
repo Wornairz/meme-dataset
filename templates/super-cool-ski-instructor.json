@@ -16,5 +16,19 @@
       "top": "the thing you plan to do",
       "bottom": "the warning"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "the instructor",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.418,
+          "y": 0.268,
+          "w": 0.164,
+          "h": 0.268
+        }
+      ]
+    }
+  ]
 }

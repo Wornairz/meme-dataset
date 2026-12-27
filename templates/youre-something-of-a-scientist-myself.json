@@ -17,5 +17,20 @@
       "top": "the topic you claim to know",
       "bottom": "your 'scientific' credentials"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "the man",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.461,
+          "y": 0.163,
+          "w": 0.204,
+          "h": 0.529,
+          "angle": 10
+        }
+      ]
+    }
+  ]
 }

@@ -16,5 +16,19 @@
       "top": "the setup",
       "bottom": "the punchline"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "Bill Murray",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.241,
+          "y": 0.296,
+          "w": 0.237,
+          "h": 0.454
+        }
+      ]
+    }
+  ]
 }

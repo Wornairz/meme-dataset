@@ -16,5 +16,19 @@
       "top": "the suspicious thing",
       "bottom": "the grudging approval"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "the officer",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.362,
+          "y": 0.18,
+          "w": 0.199,
+          "h": 0.489
+        }
+      ]
+    }
+  ]
 }

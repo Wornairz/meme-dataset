@@ -15,5 +15,19 @@
       "top": "the claim",
       "bottom": "the guarantee"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "the man",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.316,
+          "y": 0.068,
+          "w": 0.371,
+          "h": 0.838
+        }
+      ]
+    }
+  ]
 }

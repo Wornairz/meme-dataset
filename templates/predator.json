@@ -16,5 +16,19 @@
       "top": "the ordeal",
       "bottom": "the survivor's remark"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "the soldier",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.387,
+          "y": 0.103,
+          "w": 0.176,
+          "h": 0.203
+        }
+      ]
+    }
+  ]
 }

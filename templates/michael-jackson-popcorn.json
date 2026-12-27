@@ -16,5 +16,19 @@
       "top": "the drama unfolding",
       "bottom": "the spectator's reaction"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "the man with popcorn",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.269,
+          "y": 0.195,
+          "w": 0.31,
+          "h": 0.508
+        }
+      ]
+    }
+  ]
 }

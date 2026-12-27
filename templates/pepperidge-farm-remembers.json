@@ -15,5 +15,19 @@
       "top": "the nostalgic setup",
       "bottom": "the memory"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "the old man",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.471,
+          "y": 0.229,
+          "w": 0.151,
+          "h": 0.281
+        }
+      ]
+    }
+  ]
 }

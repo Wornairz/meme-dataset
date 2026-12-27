@@ -16,5 +16,20 @@
       "top": "the new design announcement",
       "bottom": "the confident promise"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "the designer",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.426,
+          "y": 0.126,
+          "w": 0.334,
+          "h": 0.503,
+          "angle": -20
+        }
+      ]
+    }
+  ]
 }

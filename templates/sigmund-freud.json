@@ -16,5 +16,19 @@
       "top": "the situation",
       "bottom": "the Freudian reading"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "Freud",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.343,
+          "y": 0.084,
+          "w": 0.399,
+          "h": 0.389
+        }
+      ]
+    }
+  ]
 }

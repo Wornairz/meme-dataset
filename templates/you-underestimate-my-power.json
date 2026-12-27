@@ -16,5 +16,19 @@
       "top": "the overconfident claim",
       "bottom": "the ominous warning"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "Anakin",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.508,
+          "y": 0.217,
+          "w": 0.261,
+          "h": 0.44
+        }
+      ]
+    }
+  ]
 }

@@ -17,5 +17,19 @@
       "top": "the news story",
       "bottom": "the absurd twist"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "Ron Burgundy",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.421,
+          "y": 0.139,
+          "w": 0.147,
+          "h": 0.307
+        }
+      ]
+    }
+  ]
 }

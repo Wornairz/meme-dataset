@@ -17,5 +17,19 @@
       "top": "what we are toasting",
       "bottom": "the punchline of the toast"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "Leo",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.391,
+          "y": 0.164,
+          "w": 0.259,
+          "h": 0.522
+        }
+      ]
+    }
+  ]
 }

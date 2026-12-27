@@ -16,5 +16,19 @@
       "top": "what if I told you",
       "bottom": "the surprising truth"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "Morpheus",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.153,
+          "y": 0.035,
+          "w": 0.393,
+          "h": 0.811
+        }
+      ]
+    }
+  ]
 }

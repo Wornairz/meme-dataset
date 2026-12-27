@@ -16,5 +16,19 @@
       "top": "what was said",
       "bottom": "the regret"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "Hagrid",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.283,
+          "y": 0.13,
+          "w": 0.41,
+          "h": 0.708
+        }
+      ]
+    }
+  ]
 }

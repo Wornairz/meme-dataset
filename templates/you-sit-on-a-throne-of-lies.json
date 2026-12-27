@@ -16,5 +16,19 @@
       "top": "the accusation",
       "bottom": "the dramatic verdict"
     }
-  }
+  },
+  "pictures": [
+    {
+      "role": "Buddy the elf",
+      "kind": "face",
+      "boxes": [
+        {
+          "x": 0.402,
+          "y": 0.244,
+          "w": 0.236,
+          "h": 0.559
+        }
+      ]
+    }
+  ]
 }
