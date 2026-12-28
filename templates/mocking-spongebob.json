@@ -17,5 +17,8 @@
       "top": "what someone said",
       "bottom": "the same line repeated in mocking style"
     }
+  },
+  "origin": {
+    "date": "2017-05-04"
   }
 }

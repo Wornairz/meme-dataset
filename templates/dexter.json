@@ -16,5 +16,9 @@
       "top": "the experiment",
       "bottom": "the result"
     }
+  },
+  "origin": {
+    "date": null,
+    "documentedBy": "2014"
   }
 }

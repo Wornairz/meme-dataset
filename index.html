@@ -65,6 +65,11 @@
 
   /* ---------- browse ---------- */
   .tools { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; margin-bottom: 14px; }
+  .sort { display: flex; align-items: center; gap: 8px; margin-left: auto; }
+  .sort select, #originKind { color: var(--ink); background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 6px 9px; }
+  #originKind { width: 100%; }
+  .origin-value { margin-top: 8px; }
+  .origin-value input { margin-top: 4px; }
   .chips { display: flex; flex-wrap: wrap; gap: 6px; }
   .chip { border: 1px solid var(--line); background: var(--panel); border-radius: 999px; padding: 3px 11px; font-size: 13px; cursor: pointer; }
   .chip[aria-pressed=true] { background: var(--accent-soft); border-color: var(--accent); color: var(--accent); font-weight: 600; }
@@ -126,7 +131,7 @@
     .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
     .brand small { display: none; }
     #addBtn { white-space: nowrap; }
-    .savebar { margin: 12px -12px -12px; }
+    #editor .savebar { margin: 12px -12px -12px; }
   }
 
   /* ---------- editor ---------- */
@@ -212,6 +217,15 @@
         <button class="chip" data-filter="pictures" aria-pressed="false" title="A user's own photo can go inside">Takes a picture</button>
       </div>
       <span class="small" id="resultInfo" aria-live="polite"></span>
+      <label class="sort small">Sort by
+        <select id="sort">
+          <option value="auto" title="Alphabetical unless searching, then best matches first">Automatic</option>
+          <option value="az">Name (A–Z)</option>
+          <option value="za">Name (Z–A)</option>
+          <option value="oldest">Date (oldest first)</option>
+          <option value="newest">Date (newest first)</option>
+        </select>
+      </label>
     </div>
     <div id="state" class="state" hidden></div>
     <div id="grid" class="grid"></div>
@@ -264,6 +278,24 @@
         <div class="field">
           <label for="usage">When to use it</label>
           <textarea id="usage" rows="3" placeholder="The situations it fits, in plain words. Keep it general, not tied to one topic."></textarea>
+        </div>
+        <div class="field">
+          <label for="originKind">Origin</label>
+          <select id="originKind">
+            <option value="unknown">Unknown</option>
+            <option value="date">First documented use</option>
+            <option value="documentedBy">Documented by</option>
+          </select>
+          <div class="origin-value" id="dateFields" hidden>
+            <label for="originDate">Date of first documented use</label>
+            <input id="originDate" type="text" placeholder="YYYY, YYYY-MM or YYYY-MM-DD" aria-describedby="dateHint">
+            <p class="hint" id="dateHint">Use the earliest known example of this meme format. Use YYYY, YYYY-MM or YYYY-MM-DD.</p>
+          </div>
+          <div class="origin-value" id="documentedByFields" hidden>
+            <label for="documentedBy">Year the meme was already in use</label>
+            <input id="documentedBy" type="text" inputmode="numeric" placeholder="YYYY" aria-describedby="byHint">
+            <p class="hint" id="byHint">The meme already existed by this year. Its first use is unknown and may have been earlier.</p>
+          </div>
         </div>
         <fieldset class="field">
           <legend>Where does the text go?</legend>
@@ -321,6 +353,8 @@
     <div class="dinfo">
       <h2 id="dTitle"></h2>
       <div class="chips" id="dAliases" style="margin-top:8px"></div>
+      <h3>Origin</h3>
+      <p id="dOrigin"></p>
       <h3>What it shows</h3>
       <p id="dDesc"></p>
       <h3>When to use it</h3>
@@ -723,6 +757,13 @@ async function loadThumb(img) {
   catch { img.replaceWith(el('span', { class: 'none', text: 'No image' })); }
 }
 
+function originLabel(origin) {
+  const { date, documentedBy } = origin ?? {};
+  if (date) return `First known use · ${date}`;
+  if (documentedBy) return `Documented by ${documentedBy}`;
+  return 'Origin unknown';
+}
+
 function buildCard(m) {
   const ratio = clamp(m.image.width / m.image.height, .8, 1.5);
   const img = el('img', { alt: '', decoding: 'async', 'data-slug': m.slug });
@@ -732,7 +773,8 @@ function buildCard(m) {
   m._use_el = el('p', { class: 'cuse' });
   m._card = el('a', { class: 'card', href: `#meme/${encodeURIComponent(m.slug)}` },
     el('div', { class: 'thumb', style: `aspect-ratio:${ratio}` }, img),
-    el('div', { class: 'cmeta' }, m._name_el, m._use_el,
+    el('div', { class: 'cmeta' }, m._name_el,
+      el('span', { class: 'small', text: originLabel(m.origin) }), m._use_el,
       el('div', { class: 'badges' },
         m.layout.ttbt && el('span', { class: 'badge', text: 'top/bottom' }),
         m.layout.boxes && el('span', { class: 'badge', text: `${m.layout.boxes.length} box${m.layout.boxes.length > 1 ? 'es' : ''}` }),
@@ -747,12 +789,22 @@ function setMemes(list) {
 }
 
 function applyFilter() {
+  const sort = $('sort').value;
   const tokens = words(S.query);
   const phrase = norm(S.query).trim();
   let list = S.memes.filter(m => S.filter === 'all' || (S.filter === 'pictures' ? m.pictures?.length : m.layout[S.filter]));
   if (tokens.length) {
-    list = list.map(m => [m, scoreMeme(m, tokens, tokens.length > 1 ? phrase : '')]).filter(x => x[1] > 0)
-      .sort((a, b) => b[1] - a[1] || a[0].name.localeCompare(b[0].name, 'en')).map(x => x[0]);
+    const matches = list.map(m => [m, scoreMeme(m, tokens, tokens.length > 1 ? phrase : '')]).filter(x => x[1] > 0);
+    if (sort === 'auto') matches.sort((a, b) => b[1] - a[1]);
+    list = matches.map(x => x[0]);
+  }
+  // setMemes starts in A–Z order, so ties stay alphabetical in both date directions.
+  if (sort === 'za') list.reverse();
+  if (sort === 'oldest' || sort === 'newest') {
+    // ISO prefixes sort before more precise dates in the same period. Unknowns come first ascending.
+    const key = m => m.origin?.date || m.origin?.documentedBy || '';
+    const direction = sort === 'oldest' ? 1 : -1;
+    list.sort((a, b) => direction * key(a).localeCompare(key(b), 'en'));
   }
   S.results = list;
   const terms = norm(S.query).split(/[^a-z0-9]+/).filter(Boolean).map(stem);
@@ -899,6 +951,9 @@ async function openDetail(slug) {
   if (!m) { if (dlg.open) dlg.close(); return; }
   current = slug;
   $('dTitle').textContent = m.name;
+  $('dOrigin').textContent = m.origin?.date ? `First documented use · ${m.origin.date}`
+    : m.origin?.documentedBy ? `Documented by ${m.origin.documentedBy}. The meme already existed by then and may have appeared earlier.`
+    : 'Origin unknown';
   $('dAliases').replaceChildren(...(m.aliases || []).map(a => el('span', { class: 'chip static', text: a })));
   $('dDesc').textContent = m.description;
   $('dUse').textContent = m.usage;
@@ -1031,7 +1086,13 @@ function takeFile(file) {
   probe.src = E.blobUrl;
 }
 
+function showOriginFields() {
+  $('dateFields').hidden = $('originKind').value !== 'date';
+  $('documentedByFields').hidden = $('originKind').value !== 'documentedBy';
+}
+
 function resetEditor(m) {
+  $('toast').hidden = true;
   if (E.blobUrl) URL.revokeObjectURL(E.blobUrl);
   Object.assign(E, { slug: m ? m.slug : null, loaded: m, file: null, blobUrl: null, drag: null,
     boxes: (m?.layout.boxes || []).map(b => ({ ...b })), aliases: [...(m?.aliases || [])],
@@ -1043,6 +1104,10 @@ function resetEditor(m) {
   $('aliasIn').value = '';
   $('description').value = m?.description || '';
   $('usage').value = m?.usage || '';
+  $('originDate').value = m?.origin?.date || '';
+  $('documentedBy').value = m?.origin?.documentedBy || '';
+  $('originKind').value = m?.origin?.date ? 'date' : m?.origin?.documentedBy ? 'documentedBy' : 'unknown';
+  showOriginFields();
   $('useTtbt').checked = m ? !!m.layout.ttbt : true;
   $('useBoxes').checked = m ? !!m.layout.boxes : false;
   $('usePics').checked = !!m?.pictures?.length;
@@ -1179,6 +1244,25 @@ function fail(message, field) {
   throw Object.assign(new Error(message), { shown: true });
 }
 
+function collectOrigin() {
+  const kind = $('originKind').value;
+  if (kind === 'documentedBy') {
+    const documentedBy = $('documentedBy').value.trim();
+    if (!/^[1-9]\d{3}$/.test(documentedBy)) fail('Enter a four-digit year.', $('documentedBy'));
+    return { date: null, documentedBy };
+  }
+  if (kind === 'date') {
+    const date = $('originDate').value.trim();
+    const full = date.length === 4 ? date + '-01-01' : date.length === 7 ? date + '-01' : date;
+    const parsed = new Date(full + 'T00:00:00Z');
+    if (!/^[1-9]\d{3}(-\d{2}(-\d{2})?)?$/.test(date) || isNaN(parsed.getTime()) || parsed.toISOString().slice(0, 10) !== full) {
+      fail('Enter a valid date as YYYY, YYYY-MM or YYYY-MM-DD.', $('originDate'));
+    }
+    return { date };
+  }
+  return { date: null };
+}
+
 function collect() {
   for (const e of document.querySelectorAll('#eForm [aria-invalid]')) e.removeAttribute('aria-invalid');
   commitAlias();
@@ -1191,6 +1275,7 @@ function collect() {
   if (!E.file && !E.loaded) fail('Add the image.', $('pickImg'));
   if (!description) fail('Describe what the picture shows.', $('description'));
   if (!usage) fail('Say when to use it.', $('usage'));
+  const origin = collectOrigin();
   const layout = {};
   if ($('useTtbt').checked) {
     layout.ttbt = {};
@@ -1215,6 +1300,7 @@ function collect() {
     if (empty) fail('Say whose face or what object goes in every place.', empty);
     data.pictures = groupPics();
   }
+  data.origin = origin;
   return { slug, data };
 }
 
@@ -1338,6 +1424,8 @@ function route() {
 }
 
 /* ================================================================== wiring */
+$('sort').onchange = applyFilter;
+$('originKind').onchange = showOriginFields;
 $('q').addEventListener('input', () => {
   S.query = $('q').value;
   const url = new URL(location.href);
