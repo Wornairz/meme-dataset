@@ -27,9 +27,35 @@ Each meme has two files with the same name, lowercase with hyphens: `templates/<
       { "role": "the rejected option", "x": 0, "y": 0, "w": 1, "h": 0.2 },
       { "role": "the preferred option", "x": 0, "y": 0.8, "w": 1, "h": 0.2 }
     ]
-  }
+  },
+  "origin": { "date": null }
 }
 ```
+
+## Origin
+
+`origin.date` records the earliest documented use of this particular meme format.
+The source photo, film or illustration may be older, and the meme may have gone viral later.
+Use `YYYY-MM-DD`, `YYYY-MM` or `YYYY` according to the precision the evidence supports.
+
+**`origin.documentedBy` means the meme already existed by the specified year.**
+Use this optional field when a dated record, such as a catalog entry, confirms
+the format existed but its first use is unknown. Keep `date` set to `null`.
+
+| Example | What we know |
+| --- | --- |
+| `"origin": { "date": "2014" }` | The earliest documented use dates to 2014. The month and day are unknown. |
+| `"origin": { "date": null, "documentedBy": "2014" }` | The meme existed in 2014 and may have originated years earlier. |
+| `"origin": { "date": null }` | We have no reliable date or year for the format. |
+
+Use the earliest year you can confirm for `documentedBy` (`YYYY`). For example,
+if a meme appears in catalogs from 2014 and 2019, use `"2014"`. You can include
+it in a search for memes known to exist by the end of 2014. Exclude it from
+counts of memes that originated in 2014.
+
+The editor preserves these values and starts new templates with `"origin": { "date": null }`.
+Edit the JSON file to update the origin. Remove `documentedBy` when you can
+fill in `date` with a documented first use.
 
 ## Layout
 

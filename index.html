@@ -1204,6 +1204,9 @@ function collect() {
     if (empty) fail('Say whose face or what object goes in every place.', empty);
     data.pictures = groupPics();
   }
+  const { date = null, documentedBy } = E.loaded?.origin ?? {};
+  data.origin = { date };
+  if (documentedBy != null) data.origin.documentedBy = documentedBy;
   return { slug, data };
 }
 

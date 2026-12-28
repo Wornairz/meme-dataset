@@ -16,5 +16,9 @@
       "top": "the human statement",
       "bottom": "the robot's reply"
     }
+  },
+  "origin": {
+    "date": null,
+    "documentedBy": "2014"
   }
 }

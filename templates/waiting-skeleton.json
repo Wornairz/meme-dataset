@@ -17,5 +17,8 @@
       "top": "the thing being waited for",
       "bottom": "the result of waiting so long"
     }
+  },
+  "origin": {
+    "date": "2010-07-04"
   }
 }
