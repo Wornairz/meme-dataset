@@ -53,9 +53,14 @@ if a meme appears in catalogs from 2014 and 2019, use `"2014"`. You can include
 it in a search for memes known to exist by the end of 2014. Exclude it from
 counts of memes that originated in 2014.
 
-The editor preserves these values and starts new templates with `"origin": { "date": null }`.
-Edit the JSON file to update the origin. Remove `documentedBy` when you can
-fill in `date` with a documented first use.
+In the editor, choose **First documented use**, **Documented by** or **Unknown**
+under **Origin**. New templates start with **Unknown**. Saving keeps only the
+selected value. When editing JSON by hand, remove `documentedBy` when you fill
+in `date` with a documented first use.
+
+Sorting by date uses `date` when available, otherwise `documentedBy`. Templates
+with neither value count as the oldest. A year sorts before specific dates in
+that year in ascending order, with alphabetical order for ties.
 
 ## Layout
 
