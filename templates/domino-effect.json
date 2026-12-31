@@ -17,16 +17,44 @@
       {
         "role": "the huge result at the end of the chain",
         "x": 0.1,
-        "y": 0.1,
-        "w": 0.16,
-        "h": 0.45
+        "y": 0.075,
+        "w": 0.389,
+        "h": 0.218
       },
       {
-        "role": "the tiny first step",
-        "x": 0.55,
-        "y": 0.03,
-        "w": 0.4,
-        "h": 0.25
+        "role": "the tiny small step",
+        "x": 0.382,
+        "y": 0.832,
+        "w": 0.349,
+        "h": 0.168
+      },
+      {
+        "role": "little second step",
+        "x": 0.304,
+        "y": 0.642,
+        "w": 0.408,
+        "h": 0.183
+      },
+      {
+        "role": "medium third step",
+        "x": 0.084,
+        "y": 0.471,
+        "w": 0.534,
+        "h": 0.169
+      },
+      {
+        "role": "big fourth step",
+        "x": 0.063,
+        "y": 0.295,
+        "w": 0.559,
+        "h": 0.172
+      },
+      {
+        "role": "The person that start the Domino Effect",
+        "x": 0.659,
+        "y": 0.463,
+        "w": 0.333,
+        "h": 0.163
       }
     ]
   },

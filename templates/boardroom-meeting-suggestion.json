@@ -18,13 +18,13 @@
         "role": "the boss's question",
         "x": 0.32,
         "y": 0.015,
-        "w": 0.45,
-        "h": 0.055
+        "w": 0.582,
+        "h": 0.071
       },
       {
         "role": "first employee's answer",
         "x": 0.05,
-        "y": 0.385,
+        "y": 0.377,
         "w": 0.2,
         "h": 0.05
       },
@@ -39,8 +39,8 @@
         "role": "the unwelcome opinion of the third employee",
         "x": 0.61,
         "y": 0.4,
-        "w": 0.27,
-        "h": 0.1
+        "w": 0.268,
+        "h": 0.069
       }
     ]
   },
