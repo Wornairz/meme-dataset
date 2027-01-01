@@ -66,8 +66,8 @@
   /* ---------- browse ---------- */
   .tools { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; margin-bottom: 14px; }
   .sort { display: flex; align-items: center; gap: 8px; margin-left: auto; }
-  .sort select, #originKind { color: var(--ink); background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 6px 9px; }
-  #originKind { width: 100%; }
+  .sort select, #originKind, #language { color: var(--ink); background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 6px 9px; }
+  #originKind, #language { width: 100%; }
   .origin-value { margin-top: 8px; }
   .origin-value input { margin-top: 4px; }
   .chips { display: flex; flex-wrap: wrap; gap: 6px; }
@@ -272,6 +272,19 @@
           <div class="aliasbox" id="aliasBox"><input id="aliasIn" type="text" aria-labelledby="aliasLbl" placeholder="Type a name and press Enter" autocomplete="off"></div>
         </div>
         <div class="field">
+          <label for="language">Language</label>
+          <select id="language" aria-describedby="languageHint">
+            <option value="">All languages</option>
+            <option value="en">English only</option>
+            <option value="fr">French only</option>
+            <option value="de">German only</option>
+            <option value="it">Italian only</option>
+            <option value="pt">Portuguese only</option>
+            <option value="es">Spanish only</option>
+          </select>
+          <p class="hint" id="languageHint">Pick one only if the meme works in that language alone, like a quote. Keep its name and aliases in that language and write everything else in English.</p>
+        </div>
+        <div class="field">
           <label for="description">What the picture shows</label>
           <textarea id="description" rows="3" placeholder="Describe it so someone who can't see it knows what it is."></textarea>
         </div>
@@ -353,6 +366,7 @@
     <div class="dinfo">
       <h2 id="dTitle"></h2>
       <div class="chips" id="dAliases" style="margin-top:8px"></div>
+      <p class="small" id="dLang" hidden></p>
       <h3>Origin</h3>
       <p id="dOrigin"></p>
       <h3>What it shows</h3>
@@ -945,6 +959,10 @@ function overlay(container, layout, pictures) {
   return { boxes: rows, places };
 }
 
+const languageName = code => {
+  try { return new Intl.DisplayNames(['en'], { type: 'language' }).of(code); } catch { return code; }
+};
+
 async function openDetail(slug) {
   const m = S.bySlug.get(slug);
   const dlg = $('detail');
@@ -955,6 +973,8 @@ async function openDetail(slug) {
     : m.origin?.documentedBy ? `Documented by ${m.origin.documentedBy}. The meme already existed by then and may have appeared earlier.`
     : 'Origin unknown';
   $('dAliases').replaceChildren(...(m.aliases || []).map(a => el('span', { class: 'chip static', text: a })));
+  $('dLang').hidden = !m.language;
+  if (m.language) $('dLang').textContent = `Only works in ${languageName(m.language)}`;
   $('dDesc').textContent = m.description;
   $('dUse').textContent = m.usage;
   $('dFile').textContent = `${m.image.width} × ${m.image.height} px · ${m.image.file.split('.').pop().toUpperCase()}`;
@@ -1108,6 +1128,10 @@ function resetEditor(m) {
   $('documentedBy').value = m?.origin?.documentedBy || '';
   $('originKind').value = m?.origin?.date ? 'date' : m?.origin?.documentedBy ? 'documentedBy' : 'unknown';
   showOriginFields();
+  // a file edited by hand may name a language the list doesn't have
+  const language = m?.language || '';
+  if (![...$('language').options].some(o => o.value === language)) $('language').add(new Option(`${languageName(language)} only`, language));
+  $('language').value = language;
   $('useTtbt').checked = m ? !!m.layout.ttbt : true;
   $('useBoxes').checked = m ? !!m.layout.boxes : false;
   $('usePics').checked = !!m?.pictures?.length;
@@ -1301,8 +1325,7 @@ function collect() {
     data.pictures = groupPics();
   }
   data.origin = origin;
-  // the form has no field for it: keep what the template says
-  if (E.loaded?.language) data.language = E.loaded.language;
+  if ($('language').value) data.language = $('language').value;
   return { slug, data };
 }
 

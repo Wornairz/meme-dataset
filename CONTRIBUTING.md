@@ -115,7 +115,7 @@ Some memes only work in one language, usually because they are a quote. They hav
 - `aliases` holds the other ways people call it, in the original language, and an English translation of the name.
 - `description`, `usage` and roles are in English, like everywhere else.
 
-Memes known across languages have no `language` field.
+In the page's editor, choose it under **Language**. Memes known across languages have no `language` field: leave **All languages**.
 
 ## What not to include
 
