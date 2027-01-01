@@ -1,0 +1,26 @@
+{
+  "name": "L'accendiamo?",
+  "aliases": [
+    "la accendiamo",
+    "Gerry Scotti",
+    "Shall we lock it in?",
+    "Final answer?"
+  ],
+  "description": "A bald TV quiz host in a grey suit and dark tie leans in and looks across the desk with a sly half smile.",
+  "usage": "To ask someone if they are really sure of their answer or choice.",
+  "image": {
+    "file": "images/l-accendiamo.jpg",
+    "width": 314,
+    "height": 293
+  },
+  "layout": {
+    "ttbt": {
+      "top": "the risky answer or choice",
+      "bottom": "are you really sure about it"
+    }
+  },
+  "origin": {
+    "date": null
+  },
+  "language": "it"
+}

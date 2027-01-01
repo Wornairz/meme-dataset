@@ -1,0 +1,25 @@
+{
+  "name": "Bora, Bill!",
+  "aliases": [
+    "bora bil",
+    "bora fi do Bill",
+    "Let's go, Bill!"
+  ],
+  "description": "Seen from behind, a man with a cap and a shirt that says BILL watches an amateur football match among other people on a dirt pitch.",
+  "usage": "To push someone to get moving.",
+  "image": {
+    "file": "images/bora-bill.jpg",
+    "width": 640,
+    "height": 356
+  },
+  "layout": {
+    "ttbt": {
+      "top": "who is dragging their feet",
+      "bottom": "the shout to get moving"
+    }
+  },
+  "origin": {
+    "date": null
+  },
+  "language": "pt"
+}

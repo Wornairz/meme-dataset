@@ -1,0 +1,25 @@
+{
+  "name": "Mi si nota di più se vengo o se non vengo?",
+  "aliases": [
+    "Nanni Moretti",
+    "Ecce bombo",
+    "Will I be noticed more if I come or if I don't?"
+  ],
+  "description": "A young man with long curly hair, a beard and a blue shirt talks on the phone, looking down and lost in thought.",
+  "usage": "When you cannot decide whether to show up somewhere because you care about how you will look.",
+  "image": {
+    "file": "images/mi-si-nota-di-piu-se-vengo-o-se-non-vengo.jpg",
+    "width": 488,
+    "height": 338
+  },
+  "layout": {
+    "ttbt": {
+      "top": "the invitation",
+      "bottom": "your overthinking"
+    }
+  },
+  "origin": {
+    "date": null
+  },
+  "language": "it"
+}

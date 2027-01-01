@@ -1,0 +1,25 @@
+{
+  "name": "Acabou, é tetra!",
+  "aliases": [
+    "é tetra",
+    "Galvão Bueno",
+    "It's over, four time champions!"
+  ],
+  "description": "Pelé and two colleagues in jackets and ties hug and shout with joy in the commentary box of a stadium.",
+  "usage": "To celebrate a final victory after a long effort.",
+  "image": {
+    "file": "images/acabou-e-tetra.jpg",
+    "width": 398,
+    "height": 303
+  },
+  "layout": {
+    "ttbt": {
+      "top": "what is finally over",
+      "bottom": "the shout of victory"
+    }
+  },
+  "origin": {
+    "date": null
+  },
+  "language": "pt"
+}

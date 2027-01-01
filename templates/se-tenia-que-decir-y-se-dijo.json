@@ -1,0 +1,25 @@
+{
+  "name": "Se tenía que decir y se dijo",
+  "aliases": [
+    "se tenía que decir",
+    "pollito",
+    "It had to be said and it was said"
+  ],
+  "description": "A round yellow cartoon chick leans on a table with one wing forward, against pink diagonal stripes.",
+  "usage": "After saying out loud an uncomfortable truth that nobody dared to say.",
+  "image": {
+    "file": "images/se-tenia-que-decir-y-se-dijo.jpg",
+    "width": 1280,
+    "height": 720
+  },
+  "layout": {
+    "ttbt": {
+      "top": "the uncomfortable truth",
+      "bottom": "it had to be said"
+    }
+  },
+  "origin": {
+    "date": null
+  },
+  "language": "es"
+}

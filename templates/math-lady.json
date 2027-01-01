@@ -1,0 +1,25 @@
+{
+  "name": "Math Lady",
+  "aliases": [
+    "confused lady",
+    "confused math lady",
+    "Nazaré confusa",
+    "Nazaré Tedesco"
+  ],
+  "description": "A blonde woman looks around puzzled in four panels while maths formulas and diagrams float over her.",
+  "usage": "When you are trying to work something out and it makes no sense.",
+  "image": {
+    "file": "images/math-lady.jpg",
+    "width": 681,
+    "height": 445
+  },
+  "layout": {
+    "ttbt": {
+      "top": "what you are trying to understand",
+      "bottom": "your confusion"
+    }
+  },
+  "origin": {
+    "date": null
+  }
+}

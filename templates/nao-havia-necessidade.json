@@ -1,0 +1,25 @@
+{
+  "name": "Não havia necessidade",
+  "aliases": [
+    "Diácono Remédios",
+    "Herman Enciclopédia",
+    "There was no need"
+  ],
+  "description": "A man in a dark suit, thick glasses and a moustache sits at a desk in front of bookshelves and looks up with a reproachful face.",
+  "usage": "To scold someone who went too far.",
+  "image": {
+    "file": "images/nao-havia-necessidade.jpg",
+    "width": 637,
+    "height": 480
+  },
+  "layout": {
+    "ttbt": {
+      "top": "what they did",
+      "bottom": "the prim reproach"
+    }
+  },
+  "origin": {
+    "date": null
+  },
+  "language": "pt"
+}

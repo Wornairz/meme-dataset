@@ -1,0 +1,25 @@
+{
+  "name": "Fue sin querer queriendo",
+  "aliases": [
+    "El Chavo del ocho",
+    "sin querer queriendo",
+    "It was by accident on purpose"
+  ],
+  "description": "El Chavo, in his cap with ear flaps and striped shirt, puts both hands on his chest and looks up with a sorry face.",
+  "usage": "To apologise for something you did half on purpose.",
+  "image": {
+    "file": "images/fue-sin-querer-queriendo.jpg",
+    "width": 402,
+    "height": 716
+  },
+  "layout": {
+    "ttbt": {
+      "top": "what you did",
+      "bottom": "the weak excuse"
+    }
+  },
+  "origin": {
+    "date": null
+  },
+  "language": "es"
+}

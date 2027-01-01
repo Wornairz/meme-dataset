@@ -1,0 +1,25 @@
+{
+  "name": "Ti piace vincere facile?",
+  "aliases": [
+    "bonci bonci bo bo bo",
+    "Gratta e Vinci",
+    "Do you like easy wins?"
+  ],
+  "description": "Before a football match the two captains shake hands, and behind one of them stand dozens of teammates in yellow shirts, far more than a team can field.",
+  "usage": "To mock someone who takes an unfair advantage over a much weaker opponent.",
+  "image": {
+    "file": "images/ti-piace-vincere-facile.jpg",
+    "width": 440,
+    "height": 360
+  },
+  "layout": {
+    "ttbt": {
+      "top": "the unfair advantage",
+      "bottom": "the mocking question"
+    }
+  },
+  "origin": {
+    "date": null
+  },
+  "language": "it"
+}

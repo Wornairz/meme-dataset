@@ -1,0 +1,25 @@
+{
+  "name": "Ma che ne sanno i 2000",
+  "aliases": [
+    "che ne sanno i duemila",
+    "musicassetta e matita",
+    "What do kids born after 2000 know"
+  ],
+  "description": "A hand holds an audio cassette and rewinds its tape with a pencil, in front of an old stereo.",
+  "usage": "To feel nostalgic about things that people born after 2000 have never seen.",
+  "image": {
+    "file": "images/ma-che-ne-sanno-i-2000.jpg",
+    "width": 1280,
+    "height": 720
+  },
+  "layout": {
+    "ttbt": {
+      "top": "what the younger ones never lived through",
+      "bottom": "the nostalgic punchline"
+    }
+  },
+  "origin": {
+    "date": null
+  },
+  "language": "it"
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Não sei, só sei que foi assim",
+  "aliases": [
+    "só sei que foi assim",
+    "Chicó",
+    "Auto da Compadecida",
+    "I don't know, I only know it was like that"
+  ],
+  "description": "A young man with dark curly hair tilts his head with a sly, innocent smile, in a dry landscape with cacti.",
+  "usage": "When you tell an unbelievable story and cannot explain it.",
+  "image": {
+    "file": "images/nao-sei-so-sei-que-foi-assim.jpg",
+    "width": 480,
+    "height": 360
+  },
+  "layout": {
+    "ttbt": {
+      "top": "the unbelievable story",
+      "bottom": "your non explanation"
+    }
+  },
+  "origin": {
+    "date": null
+  },
+  "language": "pt"
+}

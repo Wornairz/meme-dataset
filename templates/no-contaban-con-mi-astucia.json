@@ -1,0 +1,25 @@
+{
+  "name": "¡No contaban con mi astucia!",
+  "aliases": [
+    "Chapulín Colorado",
+    "Chespirito",
+    "They didn't count on my cleverness!"
+  ],
+  "description": "El Chapulín Colorado, a clumsy superhero in a red suit with antennae and CH on a yellow heart on his chest, speaks proudly.",
+  "usage": "When you outsmart everyone with a plan they did not see coming.",
+  "image": {
+    "file": "images/no-contaban-con-mi-astucia.jpg",
+    "width": 948,
+    "height": 720
+  },
+  "layout": {
+    "ttbt": {
+      "top": "what they tried",
+      "bottom": "your clever trick"
+    }
+  },
+  "origin": {
+    "date": null
+  },
+  "language": "es"
+}

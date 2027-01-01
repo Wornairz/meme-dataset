@@ -1,0 +1,24 @@
+{
+  "name": "Tá pegando fogo, bicho!",
+  "aliases": [
+    "Faustão",
+    "It's on fire, man!"
+  ],
+  "description": "A large TV host with a microphone talks on stage next to a barbecue grill swallowed by tall flames.",
+  "usage": "When a situation gets very heated or goes out of control.",
+  "image": {
+    "file": "images/ta-pegando-fogo-bicho.jpg",
+    "width": 640,
+    "height": 356
+  },
+  "layout": {
+    "ttbt": {
+      "top": "the situation",
+      "bottom": "how heated it got"
+    }
+  },
+  "origin": {
+    "date": null
+  },
+  "language": "pt"
+}

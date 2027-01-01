@@ -1301,6 +1301,8 @@ function collect() {
     data.pictures = groupPics();
   }
   data.origin = origin;
+  // the form has no field for it: keep what the template says
+  if (E.loaded?.language) data.language = E.loaded.language;
   return { slug, data };
 }
 

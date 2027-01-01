@@ -1,0 +1,25 @@
+{
+  "name": "Spanish Laughing Guy",
+  "aliases": [
+    "El Risitas",
+    "KEKW",
+    "Juan Joya Borja",
+    "cuñao"
+  ],
+  "description": "An older man with a moustache and missing teeth laughs so hard that his eyes close, during a TV interview against a pink curtain.",
+  "usage": "When something is so funny that you cannot stop laughing.",
+  "image": {
+    "file": "images/spanish-laughing-guy.jpg",
+    "width": 431,
+    "height": 360
+  },
+  "layout": {
+    "ttbt": {
+      "top": "what happened",
+      "bottom": "why it is hilarious"
+    }
+  },
+  "origin": {
+    "date": null
+  }
+}

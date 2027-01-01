@@ -1,0 +1,26 @@
+{
+  "name": "Supercazzola",
+  "aliases": [
+    "come se fosse antani",
+    "conte Mascetti",
+    "Amici miei",
+    "nonsense talk"
+  ],
+  "description": "In a city street, a man in a hat and trench coat and another in a camel coat talk earnestly to a traffic policeman with a white helmet.",
+  "usage": "To confuse someone by talking complete nonsense with a straight face.",
+  "image": {
+    "file": "images/supercazzola.jpg",
+    "width": 480,
+    "height": 360
+  },
+  "layout": {
+    "ttbt": {
+      "top": "who you are trying to confuse",
+      "bottom": "the confident nonsense"
+    }
+  },
+  "origin": {
+    "date": null
+  },
+  "language": "it"
+}

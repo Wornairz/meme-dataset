@@ -1,0 +1,25 @@
+{
+  "name": "Allegria!",
+  "aliases": [
+    "Mike Bongiorno",
+    "allegriaaa",
+    "Cheer up!"
+  ],
+  "description": "A TV host in a grey suit and red tie raises one hand and calls out to the audience in a studio with coloured panels.",
+  "usage": "To greet good news, or bad news with irony.",
+  "image": {
+    "file": "images/allegria.jpg",
+    "width": 1275,
+    "height": 705
+  },
+  "layout": {
+    "ttbt": {
+      "top": "the news",
+      "bottom": "the cheerful exclamation"
+    }
+  },
+  "origin": {
+    "date": null
+  },
+  "language": "it"
+}

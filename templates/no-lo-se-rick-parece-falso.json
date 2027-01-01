@@ -1,0 +1,25 @@
+{
+  "name": "No lo sé Rick, parece falso",
+  "aliases": [
+    "parece falso",
+    "el precio de la historia",
+    "I don't know Rick, it looks fake"
+  ],
+  "description": "A bald man in a black polo shirt talks doubtfully across the counter of a pawn shop, with an electric guitar behind him.",
+  "usage": "When something does not look real and you do not trust it.",
+  "image": {
+    "file": "images/no-lo-se-rick-parece-falso.jpg",
+    "width": 625,
+    "height": 324
+  },
+  "layout": {
+    "ttbt": {
+      "top": "the suspicious claim",
+      "bottom": "your doubt"
+    }
+  },
+  "origin": {
+    "date": null
+  },
+  "language": "es"
+}

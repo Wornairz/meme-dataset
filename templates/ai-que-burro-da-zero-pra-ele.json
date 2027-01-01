@@ -1,0 +1,25 @@
+{
+  "name": "Ai, que burro! Dá zero pra ele!",
+  "aliases": [
+    "dá zero pra ele",
+    "Chaves",
+    "How stupid! Give him a zero!"
+  ],
+  "description": "In a classroom, Chaves, a boy in a cap with ear flaps, laughs and points at a chubby classmate dressed in green.",
+  "usage": "To mock someone who gives an obviously wrong answer.",
+  "image": {
+    "file": "images/ai-que-burro-da-zero-pra-ele.jpg",
+    "width": 936,
+    "height": 720
+  },
+  "layout": {
+    "ttbt": {
+      "top": "the obviously wrong answer",
+      "bottom": "the mockery"
+    }
+  },
+  "origin": {
+    "date": null
+  },
+  "language": "pt"
+}

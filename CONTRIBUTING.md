@@ -104,8 +104,18 @@ that year in ascending order, with alphabetical order for ties.
 
 ## Rules
 
-- Name, aliases, description, usage and roles are written in **English**.
-- `aliases` and `pictures` are optional, all the other fields are required.
+- Name, aliases, description, usage and roles are written in **English**. The one exception is the name and aliases of a local meme: see below.
+- `aliases`, `pictures` and `language` are optional, all the other fields are required.
+
+## Local memes
+
+Some memes only work in one language, usually because they are a quote. They have a `language` field with its two-letter code (`it`, `es`, `pt`, ...), and they keep their original words:
+
+- `name` is the original one, as people write it (`No lo sé Rick, parece falso`). The file name is the same name without accents or punctuation.
+- `aliases` holds the other ways people call it, in the original language, and an English translation of the name.
+- `description`, `usage` and roles are in English, like everywhere else.
+
+Memes known across languages have no `language` field.
 
 ## What not to include
 

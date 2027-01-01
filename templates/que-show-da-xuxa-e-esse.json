@@ -1,0 +1,25 @@
+{
+  "name": "Que show da Xuxa é esse?",
+  "aliases": [
+    "show da xuxa",
+    "que xou da Xuxa é esse",
+    "What kind of Xuxa show is this?"
+  ],
+  "description": "A little girl in a crowd of children shouts into a reporter's microphone with an outraged face.",
+  "usage": "To ask what on earth is going on when you see absurd chaos.",
+  "image": {
+    "file": "images/que-show-da-xuxa-e-esse.jpg",
+    "width": 954,
+    "height": 720
+  },
+  "layout": {
+    "ttbt": {
+      "top": "the absurd scene",
+      "bottom": "the outraged question"
+    }
+  },
+  "origin": {
+    "date": null
+  },
+  "language": "pt"
+}

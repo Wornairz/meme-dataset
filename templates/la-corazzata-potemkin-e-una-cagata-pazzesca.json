@@ -1,0 +1,25 @@
+{
+  "name": "La corazzata Potëmkin è una cagata pazzesca",
+  "aliases": [
+    "Fantozzi",
+    "92 minuti di applausi",
+    "The Battleship Potemkin is total crap"
+  ],
+  "description": "On a stage with yellow curtains, Fantozzi, a chubby office worker in a brown suit, speaks out with all his might while a colleague in glasses and a bow tie watches him.",
+  "usage": "To finally say out loud that something everyone pretends to admire is terrible.",
+  "image": {
+    "file": "images/la-corazzata-potemkin-e-una-cagata-pazzesca.jpg",
+    "width": 640,
+    "height": 346
+  },
+  "layout": {
+    "ttbt": {
+      "top": "the thing everyone pretends to admire",
+      "bottom": "your blunt verdict"
+    }
+  },
+  "origin": {
+    "date": null
+  },
+  "language": "it"
+}

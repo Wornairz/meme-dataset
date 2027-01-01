@@ -1,0 +1,25 @@
+{
+  "name": "Receba!",
+  "aliases": [
+    "Luva de Pedreiro",
+    "graças a Deus pai",
+    "Take that!"
+  ],
+  "description": "A young man in Brazil's yellow shirt holds up both hands in black gloves with the fingers spread, on an open field.",
+  "usage": "To celebrate after pulling off something spectacular.",
+  "image": {
+    "file": "images/receba.jpg",
+    "width": 1270,
+    "height": 636
+  },
+  "layout": {
+    "ttbt": {
+      "top": "what you just pulled off",
+      "bottom": "the celebration"
+    }
+  },
+  "origin": {
+    "date": null
+  },
+  "language": "pt"
+}

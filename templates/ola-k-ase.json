@@ -1,0 +1,26 @@
+{
+  "name": "Ola k ase",
+  "aliases": [
+    "ola ke ase",
+    "hola que hace",
+    "la llama",
+    "Hi, what are you doing?"
+  ],
+  "description": "A white llama with a straw in its mouth looks at the camera in front of a wooden wall.",
+  "usage": "To greet someone in a silly way and ask them something obvious.",
+  "image": {
+    "file": "images/ola-k-ase.jpg",
+    "width": 640,
+    "height": 286
+  },
+  "layout": {
+    "ttbt": {
+      "top": "the silly greeting",
+      "bottom": "the obvious question"
+    }
+  },
+  "origin": {
+    "date": null
+  },
+  "language": "es"
+}

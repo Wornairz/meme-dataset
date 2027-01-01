@@ -1,0 +1,26 @@
+{
+  "name": "Eh, volevi!",
+  "aliases": [
+    "eeeh volevi",
+    "volevi",
+    "guarda che faccia",
+    "You wish!"
+  ],
+  "description": "A long haired man with a beard and dark swimming goggles grins and points at the camera, in front of an ivy covered wall.",
+  "usage": "To taunt someone who wanted something and is not going to get it.",
+  "image": {
+    "file": "images/eh-volevi.jpg",
+    "width": 1280,
+    "height": 720
+  },
+  "layout": {
+    "ttbt": {
+      "top": "what they wanted",
+      "bottom": "the taunt"
+    }
+  },
+  "origin": {
+    "date": null
+  },
+  "language": "it"
+}

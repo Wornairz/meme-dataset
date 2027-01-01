@@ -1,0 +1,25 @@
+{
+  "name": "Buongiornissimo, kaffè?!",
+  "aliases": [
+    "buongiornissimo caffè",
+    "buongiorno con il caffè",
+    "Very good morning, coffee?"
+  ],
+  "description": "A greeting card picture: a steaming cup of coffee with a heart on it, red roses, hearts and glitter on a pink background.",
+  "usage": "To make fun of the over the top good morning pictures that older relatives send on social media.",
+  "image": {
+    "file": "images/buongiornissimo-kaffe.jpg",
+    "width": 800,
+    "height": 800
+  },
+  "layout": {
+    "ttbt": {
+      "top": "the cheerful greeting",
+      "bottom": "the wish or the coffee"
+    }
+  },
+  "origin": {
+    "date": null
+  },
+  "language": "it"
+}

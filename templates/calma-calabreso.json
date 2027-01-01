@@ -1,0 +1,25 @@
+{
+  "name": "Calma, calabreso",
+  "aliases": [
+    "calabreso",
+    "BBB",
+    "Calm down, sausage"
+  ],
+  "description": "A man with a yellow bucket hat, round glasses, a goatee and a red tank top talks animatedly in a reality show house.",
+  "usage": "To tell someone who is getting angry to relax.",
+  "image": {
+    "file": "images/calma-calabreso.jpg",
+    "width": 1280,
+    "height": 720
+  },
+  "layout": {
+    "ttbt": {
+      "top": "why they are getting angry",
+      "bottom": "the call to calm down"
+    }
+  },
+  "origin": {
+    "date": null
+  },
+  "language": "pt"
+}

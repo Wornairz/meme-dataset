@@ -1,0 +1,26 @@
+{
+  "name": "Dai dai dai!",
+  "aliases": [
+    "Boris",
+    "René Ferretti",
+    "daje",
+    "Come on, come on, come on!"
+  ],
+  "description": "A TV director with a moustache shouts with his whole face and raises his fist to urge the crew on.",
+  "usage": "To cheer everyone on while rushing a job and doing it badly.",
+  "image": {
+    "file": "images/dai-dai-dai.jpg",
+    "width": 640,
+    "height": 356
+  },
+  "layout": {
+    "ttbt": {
+      "top": "the rushed job",
+      "bottom": "the rallying cry"
+    }
+  },
+  "origin": {
+    "date": null
+  },
+  "language": "it"
+}

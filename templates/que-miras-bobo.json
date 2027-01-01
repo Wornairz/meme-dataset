@@ -1,0 +1,25 @@
+{
+  "name": "¿Qué mirás, bobo?",
+  "aliases": [
+    "andá pa' allá",
+    "Messi",
+    "What are you looking at, fool?"
+  ],
+  "description": "Messi, in Argentina's light blue and white shirt, turns his head during a post match interview and glares at someone off camera.",
+  "usage": "To send away someone who is staring at you or bothering you.",
+  "image": {
+    "file": "images/que-miras-bobo.jpg",
+    "width": 1280,
+    "height": 720
+  },
+  "layout": {
+    "ttbt": {
+      "top": "who is bothering you",
+      "bottom": "what you snap back"
+    }
+  },
+  "origin": {
+    "date": null
+  },
+  "language": "es"
+}

@@ -1,0 +1,25 @@
+{
+  "name": "Vamo a calmarno",
+  "aliases": [
+    "vamos a calmarnos",
+    "Squirtle",
+    "Let's calm down"
+  ],
+  "description": "Squirtle, the small blue turtle from Pokémon, stands on a white background with one arm stretched out and the other against its chest.",
+  "usage": "To ask everybody to calm down during an argument.",
+  "image": {
+    "file": "images/vamo-a-calmarno.jpg",
+    "width": 395,
+    "height": 500
+  },
+  "layout": {
+    "ttbt": {
+      "top": "what everyone is fighting about",
+      "bottom": "the call for calm"
+    }
+  },
+  "origin": {
+    "date": null
+  },
+  "language": "es"
+}
