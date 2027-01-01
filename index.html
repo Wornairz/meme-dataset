@@ -65,7 +65,8 @@
 
   /* ---------- browse ---------- */
   .tools { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; margin-bottom: 14px; }
-  .sort { display: flex; align-items: center; gap: 8px; margin-left: auto; }
+  .sort { display: flex; align-items: center; gap: 8px; }
+  .sort:first-of-type { margin-left: auto; }
   .sort select, #originKind, #language { color: var(--ink); background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 6px 9px; }
   #originKind, #language { width: 100%; }
   .origin-value { margin-top: 8px; }
@@ -217,6 +218,11 @@
         <button class="chip" data-filter="pictures" aria-pressed="false" title="A user's own photo can go inside">Takes a picture</button>
       </div>
       <span class="small" id="resultInfo" aria-live="polite"></span>
+      <label class="sort small">Language
+        <select id="langFilter">
+          <option value="">Any</option>
+        </select>
+      </label>
       <label class="sort small">Sort by
         <select id="sort">
           <option value="auto" title="Alphabetical unless searching, then best matches first">Automatic</option>
@@ -456,6 +462,7 @@ const S = {
   memes: [],
   bySlug: new Map(),
   results: [],
+  language: '',         // language filter: '' any, '-' multilingual, else a two-letter code
   query: '',
   filter: 'all',
   view: 'browse',       // browse | editor
@@ -800,6 +807,18 @@ function setMemes(list) {
   S.memes = list.sort((a, b) => a.name.localeCompare(b.name, 'en'));
   S.bySlug = new Map(S.memes.map(m => [m.slug, m]));
   for (const m of S.memes) { indexMeme(m); buildCard(m); }
+  buildLanguageFilter();
+}
+
+// one entry per language in the dataset; "-" stands for the memes with none, which work in every language
+function buildLanguageFilter() {
+  const count = new Map();
+  for (const m of S.memes) count.set(m.language || '-', (count.get(m.language || '-') || 0) + 1);
+  if (S.language && !count.has(S.language)) S.language = '';
+  const label = code => code === '-' ? 'Multilingual' : `${languageName(code)} only`;
+  const codes = [...count.keys()].sort((a, b) => (b === '-') - (a === '-') || label(a).localeCompare(label(b), 'en'));
+  $('langFilter').replaceChildren(new Option('Any', ''), ...codes.map(c => new Option(`${label(c)} (${count.get(c)})`, c)));
+  $('langFilter').value = S.language;
 }
 
 function applyFilter() {
@@ -807,6 +826,7 @@ function applyFilter() {
   const tokens = words(S.query);
   const phrase = norm(S.query).trim();
   let list = S.memes.filter(m => S.filter === 'all' || (S.filter === 'pictures' ? m.pictures?.length : m.layout[S.filter]));
+  if (S.language) list = list.filter(m => (m.language || '-') === S.language);
   if (tokens.length) {
     const matches = list.map(m => [m, scoreMeme(m, tokens, tokens.length > 1 ? phrase : '')]).filter(x => x[1] > 0);
     if (sort === 'auto') matches.sort((a, b) => b[1] - a[1]);
@@ -859,7 +879,7 @@ function renderState() {
   } else if (none) {
     show(S.query ? `No memes match “${S.query.trim()}”` : 'No memes here',
       S.query ? 'Try fewer or different words, or clear the filter.' : 'The dataset is empty.',
-      el('button', { onclick: () => { $('q').value = ''; S.query = ''; S.filter = 'all'; syncChips(); applyFilter(); }, text: 'Clear search' }));
+      el('button', { onclick: () => { $('q').value = ''; S.query = ''; S.filter = 'all'; S.language = ''; $('langFilter').value = ''; syncChips(); applyFilter(); }, text: 'Clear search' }));
   }
 }
 
@@ -1450,6 +1470,7 @@ function route() {
 
 /* ================================================================== wiring */
 $('sort').onchange = applyFilter;
+$('langFilter').onchange = () => { S.language = $('langFilter').value; applyFilter(); };
 $('originKind').onchange = showOriginFields;
 $('q').addEventListener('input', () => {
   S.query = $('q').value;
